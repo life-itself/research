@@ -4,8 +4,9 @@ type: project
 description: Make sense of what is happening with AI, what futures it could produce, and how to respond, as part of the wider metacrisis; publish the results.
 created: '2026-10-26'
 owner: rufus
-status: in-progress
-phase: shaping
+status: done
+phase: sharing
+done_when: "v0.1: the Wise AI briefing and question tree are finished, and the essays and site are published."
 parent: life-itself-research
 tracker: beads
 github: https://github.com/life-itself/ai-wise
@@ -15,6 +16,7 @@ beads:
 - ais-rpq
 status_notes:
 - "2026-10-26 — Record created in research from the project candidates note (planning `lip-tqk.75`), per Rufus: the project was held in his personal planning repo (initiative `ai-sense-making`) and belongs under Life Itself Research. Work lives in life-itself/ai-wise (small projects plus a site), tracked in its Beads (`ais-*`). The website is a later phase of this project, not its own project. Way Into AI is a child project ([2625](https://github.com/life-itself/wayintoai/blob/main/projects/2625-way-into-ai.md)); Reason Commons sits beside it ([2623](2623-reason-commons.md))."
+- "2026-11-07 — Rufus (weekly review gap list, `lip-tqk.76.5`): v0.1 done, all done_when met. A v0.2 (marketing and improvements) is needed as a follow-up."
 ---
 
 # AI Sensemaking — Wise AI

@@ -13,6 +13,7 @@ beads:
 - reasoncommons-bnl
 status_notes:
 - "2026-10-26 — Record created from the project candidates note (planning `lip-tqk.75`); Rufus placed it under Life Itself Research. One record covers three repositories, all active this autumn. Owner set to Rufus as the repositories' author; confirm."
+- "2026-11-07 — Rufus (weekly review gap list, `lip-tqk.76.5`): done_when not set: unclear what this record covers and when it is done; needs clarity."
 ---
 
 # Reason Commons
