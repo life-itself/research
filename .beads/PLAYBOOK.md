@@ -61,5 +61,5 @@ git status --short --branch
 Then retry: `git pull`, `bd dolt pull`, `bd dolt push`. Do not delete
 `.beads/`, remove the remote, or force-reinit as a first response.
 
-See `~/src/rufuspollock/agent-skills/beads-sync-playbook.md` for the
+See `~/src/rufuspollock/skills/beads-sync-playbook.md` for the
 general playbook this was set up from.
