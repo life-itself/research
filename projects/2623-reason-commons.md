@@ -4,14 +4,16 @@ type: project
 description: Tools and models for reasoning through shared goals with AI, using the Logical Thinking Process and issue trees.
 created: '2026-10-26'
 owner: rufus
-status: in-progress
+status: done
 phase: shaping
 parent: incubator
 tracker: beads
 github: https://github.com/life-itself/reasoncommons
 beads:
 - reasoncommons-bnl
+completed: 2026-11-30
 status_notes:
+- "2026-11-30 — Done: Reason Commons is up and running and Rufus has used it (Rufus, record cleanup)."
 - "2026-11-30 — Moved under the incubator initiative: active for Rufus but mostly outside Life Itself's core work (Rufus, record cleanup)."
 - "2026-10-26 — Record created from the project candidates note (planning `lip-tqk.75`); Rufus placed it under Life Itself Research. One record covers three repositories, all active this autumn. Owner set to Rufus as the repositories' author; confirm."
 - "2026-11-07 — Rufus (weekly review gap list, `lip-tqk.76.5`): done_when not set: unclear what this record covers and when it is done; needs clarity."
