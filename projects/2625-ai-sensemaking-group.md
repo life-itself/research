@@ -34,7 +34,7 @@ Co-led by Rufus Pollock and Akhil Puri. **Kick-off call: Wed 9 December, 16:30鈥
 
 **Question.** How can a small group of volunteers make real sense of a question like this together, with enough rigour but without over-constraining people, and move from there towards wise action?
 
-**Working papers:** [plan for the kick-off call](2625-ai-sensemaking-group/kickoff-2026-12-09.md) 路 [note on ephemeral group process](2625-ai-sensemaking-group/ephemeral-group-process.md) 路 research on good sense-making (under way; will be `good-sensemaking-research.md` in the same folder)
+**Working papers:** [plan for the kick-off call](2625-ai-sensemaking-group/kickoff-2026-12-09.md) 路 [note on ephemeral group process](2625-ai-sensemaking-group/ephemeral-group-process.md) 路 [research on good sense-making](2625-ai-sensemaking-group/good-sensemaking-research.md)
 
 ## Rigour without over-constraining
 
