@@ -6,6 +6,8 @@ status: research note, for the kick-off call on 9 December and after
 
 # Good sense-making: rigour without over-constraining people
 
+**This is a quick first pass,** mostly from abstracts. A full literature review is under way: see the [research brief](sensemaking-research-brief.md).
+
 **Question:** how can a group make sense of a hard, contested question together with enough rigour, without over-constraining people? And what should our [AI sense-making group](../2625-ai-sensemaking-group.md) try?
 
 ## The answer in a few lines
