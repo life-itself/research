@@ -1,7 +1,7 @@
 ---
 title: "Research brief: what makes a group think well together"
 date: 2026-12-07
-status: brief; research started 7 December 2026
+status: brief; research done, see sensemaking-research-report.md
 ---
 
 # Research brief: what makes a group think well together

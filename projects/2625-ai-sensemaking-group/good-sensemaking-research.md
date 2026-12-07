@@ -6,7 +6,7 @@ status: research note, for the kick-off call on 9 December and after
 
 # Good sense-making: rigour without over-constraining people
 
-**This is a quick first pass,** mostly from abstracts. A full literature review is under way: see the [research brief](sensemaking-research-brief.md).
+**This is a quick first pass,** mostly from abstracts. The full review is now done: start with the [guide](sensemaking-guide.md) or the [report](sensemaking-research-report.md), which win where they differ. Two claims below are too firm: the benefit of a critical norm rests on 42 groups and has no replication we could find, and whether real dissent beats an appointed critic is contested.
 
 **Question:** how can a group make sense of a hard, contested question together with enough rigour, without over-constraining people? And what should our [AI sense-making group](../2625-ai-sensemaking-group.md) try?
 
