@@ -68,7 +68,7 @@ Rufus asked how a group works through a complex matter, why some people reason b
 
 ## Is "mostly brainstorming" fair?
 
-Half fair. The [forum post](forum-post.md) leads with brainstorming, and of the three findings the report grades Strong (3, 18 and 20), none concerns reasoning about a contested question. The evidence table is broader: 88 of its 181 rows are marked "no" for a checkable answer, and 2 contain the word "brainstorm". The deeper criticism holds: the [brief's](brief.md) tree is organised by lever (size, process, roles), so the review never asks what separates better reasoners or what closes a dispute.
+Half fair. The [forum post](https://github.com/life-itself/research/blob/main/projects/2626-thinking-well-together/forum-post.md) leads with brainstorming, and of the three findings the report grades Strong (3, 18 and 20), none concerns reasoning about a contested question. The evidence table is broader: 88 of its 181 rows are marked "no" for a checkable answer, and 2 contain the word "brainstorm". The deeper criticism holds: the [brief's](brief.md) tree is organised by lever (size, process, roles), so the review never asks what separates better reasoners or what closes a dispute.
 
 ## The tree in full
 
