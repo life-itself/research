@@ -5,7 +5,7 @@ date: 2026-12-07
 
 # Annotated bibliography
 
-135 entries behind the [research report](sensemaking-research-report.md). The [evidence table](sensemaking-evidence.csv) has 181 sources in fixed fields.
+135 entries behind the [research report](report.md). The [evidence table](evidence.csv) has 181 sources in fixed fields.
 
 **FULL** means the main text was read in full, usually without supplements. **PART** means methods and results or substantial parts. **ABSTRACT** means abstract, summary or second-hand account; no advice rests on these alone. Each field was covered by its own AI research agent, called a "strand" below, and "I" in an entry is that agent. A work found by two agents is listed once, under the one that read it most closely. Section 7 gathers studies that are null, negative or in dispute.
 

@@ -1,12 +1,12 @@
 ---
 title: "Research brief: what makes a group think well together"
 date: 2026-12-07
-status: brief; research done, see sensemaking-research-report.md
+status: brief; research done, see report.md
 ---
 
 # Research brief: what makes a group think well together
 
-This specifies a literature review that research agents will carry out. The [first-pass note](good-sensemaking-research.md) becomes a source of leads for it.
+This specifies a literature review that research agents will carry out. The [first-pass note](first-pass.md) becomes a source of leads for it.
 
 ## The plan on one screen
 
@@ -16,10 +16,10 @@ This specifies a literature review that research agents will carry out. The [fir
 
 | File | What | Length | For |
 |---|---|---|---|
-| `sensemaking-research-report.md` | The findings, graded, with what to do | 6,000 to 8,000 words | Hosts; anyone who wants the reasoning |
-| `sensemaking-guide.md` | A practical guide for anyone running a group | 1,200 words at most | Hosts of any sense-making group |
-| `sensemaking-bibliography.md` | Annotated bibliography, plus the search log | About 120 entries, 60 to 100 words each | Checking and further reading |
-| `sensemaking-evidence.csv` | One row per study, in fixed fields | About 200 rows | Re-use and audit |
+| `report.md` | The findings, graded, with what to do | 6,000 to 8,000 words | Hosts; anyone who wants the reasoning |
+| `guide.md` | A practical guide for anyone running a group | 1,200 words at most | Hosts of any sense-making group |
+| `bibliography.md` | Annotated bibliography, plus the search log | About 120 entries, 60 to 100 words each | Checking and further reading |
+| `evidence.csv` | One row per study, in fixed fields | About 200 rows | Re-use and audit |
 
 **Size.** About 700 titles and abstracts screened, 150 read at methods-and-results level, 60 read in full, 120 annotated. Eight agents. About 8 to 10 hours of agent time, spread over two or three days.
 

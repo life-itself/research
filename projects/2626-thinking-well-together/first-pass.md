@@ -1,12 +1,12 @@
 ---
 title: "Good sense-making: rigour without over-constraining people"
 date: 2026-12-07
-status: research note, for the kick-off call on 9 December and after
+status: quick first pass, written for the AI sense-making group's kick-off call on 9 December
 ---
 
 # Good sense-making: rigour without over-constraining people
 
-**This is a quick first pass,** mostly from abstracts. The full review is now done: start with the [guide](sensemaking-guide.md) or the [report](sensemaking-research-report.md), which win where they differ. Two claims below are too firm: the benefit of a critical norm rests on 42 groups and has no replication we could find, and whether real dissent beats an appointed critic is contested.
+**This is a quick first pass,** mostly from abstracts. The full review is now done: start with the [guide](guide.md) or the [report](report.md), which win where they differ. Two claims below are too firm: the benefit of a critical norm rests on 42 groups and has no replication we could find, and whether real dissent beats an appointed critic is contested.
 
 **Question:** how can a group make sense of a hard, contested question together with enough rigour, without over-constraining people? And what should our [AI sense-making group](../2625-ai-sensemaking-group.md) try?
 
@@ -133,7 +133,7 @@ Send a one-minute form in the chat after each call, with no names. Ask: Did you 
 
 ### Where the evidence is thin or goes against us
 
-- **Agreeing on the questions first:** we found no test of whether this helps a divided group. The nearest is a study of the Question Formulation Technique in schools: [students reported more curiosity](https://doi.org/10.1016/j.adolescence.2019.07.007), especially where teachers used it fully. [Ephemeral group process](ephemeral-group-process.md) has no outside evaluation that we could find.
+- **Agreeing on the questions first:** we found no test of whether this helps a divided group. The nearest is a study of the Question Formulation Technique in schools: [students reported more curiosity](https://doi.org/10.1016/j.adolescence.2019.07.007), especially where teachers used it fully. [Ephemeral group process](../2625-ai-sensemaking-group/ephemeral-group-process.md) has no outside evaluation that we could find.
 - **Structured ways of estimating:** the gains are small or disputed. One lab comparison found [no overall difference in accuracy](https://ideas.repec.org/a/eee/intfor/v27yi1p183-195.html) between ordinary meetings and three structured methods, including Delphi (rounds of private estimates with feedback). Small-group discussion did [improve a crowd's estimates](https://arxiv.org/abs/1703.00045) of checkable facts. A well-known result that [teams and training improve forecasts](https://doi.org/10.1177/0956797614524255) has been [challenged](https://doi.org/10.1177/09567976241266481).
 - **"What would have to happen in between?"** is our own wording. Asking people to explain how a policy works made them [realise they understood it less well, but not become more moderate](https://doi.org/10.1177/0956797620972367). The same study confirmed that justifying a view makes people hold it more firmly. So ask "how would that happen?" as well as "why?", and expect humility, not changed minds.
 - **Who gets shut out:** we found little on whether trees put off people who don't think in an analytic way. Watch for it.

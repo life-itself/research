@@ -117,7 +117,7 @@ build: design repo `slides/make-a-deck-fs.md` with look card `slides/looks/sor.m
 
 **Beneath:** That was in 2021. By May 2022 he said more than 10%.
 
-**Note:** One minute, no discussion. Each number assumes the steps before it have happened. He's answering a different question: by 2070, and losing control for good counts, not only everyone dying. He worried that splitting it into steps makes the total too low. Others disagree strongly with him, in both directions. What to borrow is the openness: each step is there to argue with. We won't multiply up our own tree, because small errors pile up ([guide](sensemaking-guide.md)).
+**Note:** One minute, no discussion. Each number assumes the steps before it have happened. He's answering a different question: by 2070, and losing control for good counts, not only everyone dying. He worried that splitting it into steps makes the total too low. Others disagree strongly with him, in both directions. What to borrow is the openness: each step is there to argue with. We won't multiply up our own tree, because small errors pile up ([guide](../2626-thinking-well-together/guide.md)).
 **Source:** Joe Carlsmith, [Is Power-Seeking AI an Existential Risk?](https://arxiv.org/abs/2206.13353) (April 2021, updated May 2022), step wording simplified; his [talk and slides](https://forum.effectivealtruism.org/posts/ChuABPEXmRumcJY57/video-and-transcript-of-presentation-on-existential-risk).
 
 ## 9: How the next call works

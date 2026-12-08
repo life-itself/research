@@ -6,7 +6,7 @@ status: findings of a scoping review
 
 # What makes a group think well together
 
-Short version to run from: [the guide](sensemaking-guide.md). Sources: [annotated bibliography](sensemaking-bibliography.md) and [evidence table](sensemaking-evidence.csv). What we set out to do: [the brief](sensemaking-research-brief.md).
+Short version to run from: [the guide](guide.md). Sources: [annotated bibliography](bibliography.md) and [evidence table](evidence.csv). What we set out to do: [the brief](brief.md).
 
 ## The answer in one page
 
@@ -32,6 +32,10 @@ Short version to run from: [the guide](sensemaking-guide.md). Sources: [annotate
 **On AI risk in particular,** expect a clearer map of why people differ, not agreement. After eight weeks of careful exchange among 22 paid forecasters and specialists, they could mostly state each other's case, but sceptics' typical estimate of catastrophe by 2100 went from 0.10% to 0.12%, and worried people's from 25% to 20%.
 
 **Several famous ideas have weaker evidence than their reputation suggests:** groupthink, equal turn-taking as the key to "group intelligence", diversity as a performance booster, analysis of competing hypotheses, argument mapping, and the idea that deliberation changes minds for good. [Reasons below](#what-is-contested-or-weaker-than-its-reputation).
+
+## Who this is for
+
+Anyone who runs or joins a group that thinks hard questions through together. The first group to use it is our [AI sense-making group](../2625-ai-sensemaking-group.md): volunteers, online, meeting over several weeks, on a question nobody can check. "A group like ours" means that kind of group.
 
 ## How to read the grades
 
@@ -352,7 +356,7 @@ Across 53 studies and 5,616 learners working together online, giving groups a sc
 
 ## What practitioners say, and what it rests on
 
-We went through 36 methods, from Liberating Structures to Quaker clearness committees; the [full table](sensemaking-bibliography.md#methods-practitioners-use) says what each asks of a group and what testing we found. Hardly any has had a fair test as a whole method.
+We went through 36 methods, from Liberating Structures to Quaker clearness committees; the [full table](bibliography.md#methods-practitioners-use) says what each asks of a group and what testing we found. Hardly any has had a fair test as a whole method.
 
 **Where separate traditions agree:** think alone first; ask questions before giving answers; say a point back before replying; pin down key words early; state the rules aloud; keep a record everyone can see; expect the middle to feel uncomfortable. These are not independent confirmations, since many facilitators trained in the same places.
 
@@ -381,7 +385,7 @@ We went through 36 methods, from Liberating Structures to Quaker clearness commi
 3. **What helps?** Findings 1 to 19. Best supported: collecting ideas separately. Small groups and a shared record are promising, but not shown to improve conclusions.
 4. **What does structure cost?** Finding 20 and the list under it. The right dose for volunteers is not known.
 5. **What transfers?** Little directly. The AI-risk exchanges are nearest, followed by online deliberation experiments.
-6. **What should a group do?** [The guide](sensemaking-guide.md).
+6. **What should a group do?** [The guide](guide.md).
 
 ## The five biggest gaps
 
@@ -399,4 +403,4 @@ This is a scoping review, not a systematic one. On 7 December 2026, six AI resea
 
 The agents screened roughly 700 titles and abstracts. The evidence table holds 181 sources: 71 read in full, 62 in part and 48 as abstracts or second-hand. About ten of those read in full are short practitioner essays or notes, so the count of full research papers and reports is nearer 60. The brief aimed for 60 in full, which we met, and 150 read at least in part, which we missed (133).
 
-**Limits.** Screening counts are estimates, and several fields were still turning up useful work when searching stopped. A shared web-search allowance ran out, so some planned searches for contrary evidence were not run, including for finding 3. Publisher paywalls kept important papers at abstract level, among them Schulz-Hardt and others 2006 on dissent, Minson 2018 and Baccaro 2016. Full reading usually excluded online supplements. Work not in English was hardly covered, and group model-building was not searched. AI agents read, graded and summarised the sources; two further agents then checked the claims here and in the guide against passages of the source texts, and the sceptic attacked the draft. They found about 30 errors or overstatements, which we corrected. For a few A sources, such as Schwenk 1990 and Gabelica 2014, they could not see even an abstract. The [annotated bibliography](sensemaking-bibliography.md) did not get that line-by-line check.
+**Limits.** Screening counts are estimates, and several fields were still turning up useful work when searching stopped. A shared web-search allowance ran out, so some planned searches for contrary evidence were not run, including for finding 3. Publisher paywalls kept important papers at abstract level, among them Schulz-Hardt and others 2006 on dissent, Minson 2018 and Baccaro 2016. Full reading usually excluded online supplements. Work not in English was hardly covered, and group model-building was not searched. AI agents read, graded and summarised the sources; two further agents then checked the claims here and in the guide against passages of the source texts, and the sceptic attacked the draft. They found about 30 errors or overstatements, which we corrected. For a few A sources, such as Schwenk 1990 and Gabelica 2014, they could not see even an abstract. The [annotated bibliography](bibliography.md) did not get that line-by-line check.

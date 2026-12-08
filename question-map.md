@@ -113,7 +113,7 @@ Our 2023 "spine", in the language of [domains, maps and rafts](https://lifeitsel
 - [What does good collective sensemaking require?](https://rufuspollock.com/What+does+adequate+collective+sensemaking+require%3F)
 - Where does collective will fail, even when we know what to do?
 
-*So far:* [Collective Intelligence](publications/collective-intelligence.md); the 2026 paper [Wisdom and Wanting What's Good](https://seedsofrenaissance.org/papers/wisdom); the [literature review on group thinking](projects/2625-ai-sensemaking-group/sensemaking-research-report.md).
+*So far:* [Collective Intelligence](publications/collective-intelligence.md); the 2026 paper [Wisdom and Wanting What's Good](https://seedsofrenaissance.org/papers/wisdom); the [literature review on group thinking](projects/2626-thinking-well-together/report.md).
 
 ### 8. What has to change in institutions, economy and technology?
 

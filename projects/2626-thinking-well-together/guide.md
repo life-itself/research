@@ -5,7 +5,7 @@ date: 2026-12-07
 
 # How to help a group think well together
 
-For anyone hosting 4 to 20 people on a hard, contested question. You can run from this page alone. Tags like [F3] point to graded findings in the [research report](sensemaking-research-report.md).
+For anyone hosting 4 to 20 people on a hard, contested question. You can run from this page alone. Tags like [F3] point to graded findings in the [research report](report.md).
 
 **The short version:** write first, talk in fours, keep everything in view, sum up before moving on. Be firm about time and who speaks when, and relaxed about what they say (our judgement).
 
