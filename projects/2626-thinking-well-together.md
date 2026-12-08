@@ -28,6 +28,10 @@ status_notes:
 - [Guide for hosts](2626-thinking-well-together/guide.md): six habits and a 90-minute session plan.
 - [Full report](2626-thinking-well-together/report.md): 20 graded findings; the first page stands alone.
 
+**The deeper question (proposal)**
+
+- [Question tree: thinking well about contested questions](2626-thinking-well-together/question-tree.md): how well people reason about questions such as "how dangerous is AI?", what has been tested, and what to research next.
+
 **Behind it**
 
 - [Annotated bibliography](2626-thinking-well-together/bibliography.md): 135 entries, 36 practitioner methods and the search log.
