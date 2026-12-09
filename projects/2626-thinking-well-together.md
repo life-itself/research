@@ -24,7 +24,7 @@ status_notes:
 
 **Start here**
 
-- [Forum post](https://github.com/life-itself/research/blob/main/projects/2626-thinking-well-together/forum-post.md): the readable version, with stories and footnotes (draft).
+- [Forum post](2626-thinking-well-together/forum-post.md): the readable version, with stories and footnotes (draft).
 - [Guide for hosts](2626-thinking-well-together/guide.md): six habits and a 90-minute session plan.
 - [Full report](2626-thinking-well-together/report.md): 20 graded findings; the first page stands alone.
 
