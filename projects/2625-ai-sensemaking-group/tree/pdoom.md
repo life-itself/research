@@ -1,0 +1,51 @@
+# How likely is AI doom?
+
+- How likely is AI doom, by when, and why?
+  - **Right question?** What doom is, what a number means
+    - What counts as doom?
+      - Only AI acting, or AI as a tool too?
+      - How is AI tyranny unlike older tyrannies?
+    - What does a probability mean here?
+      - Whatever we do, or if we carry on?
+      - World's uncertainty, or our ignorance?
+    - Is a number useful at all?
+    - By when?
+  - **Powerful enough?** Speed, skills, reach
+    - How fast is AI improving?
+      - Can we trust the labs' reports?
+      - Can we extrapolate, or spot jumps?
+      - Could AI speed up its own progress?
+    - Which capabilities matter, and how much?
+      - Out-planning and manipulating us?
+      - Are we close?
+    - Can it act in the physical world?
+      - Robots and infrastructure
+      - Energy and chip limits
+  - **Goals against ours?** Agency, alignment, control
+    - Will AI have agency of its own?
+      - Can it set its own goals?
+      - Its agency, or ours magnified?
+    - Will AI be good, wise or aligned?
+      - Intelligent without wise?
+      - Do AI constitutions work?
+      - Whose values?
+    - Would it seek power?
+    - Could we notice and stop it?
+      - How much do humans control?
+      - Could we switch it off?
+  - **Human misuse?** Power, weapons, war
+    - Who has the most powerful AI?
+    - Could a few seize lasting power?
+    - Bioweapons and cyberattacks?
+    - Arms race and geopolitics?
+  - **Brakes in time?** Slowing, steering, stopping
+    - Will it slow on its own?
+    - Can labs and states coordinate?
+      - Who would block rules?
+      - A third axis of middle powers?
+    - Which rules would actually work?
+    - Can ordinary people influence it?
+  - **Could it go fine?** Stalls, easy alignment, defence
+    - Progress stalls short of danger?
+    - Alignment easier than feared?
+    - AI defends against AI?

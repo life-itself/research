@@ -2,6 +2,12 @@
 
 Built from the group's questions in the [working doc](https://docs.google.com/document/d/1yBgFiPWo4s5_x2uSYjnyijR6rYdMXP6m8x1184T_18Y/edit?tab=t.0) (Your questions, Pair picks, The tree). Root plus up to three levels. (+) marks a question no one asked that fills a gap.
 
+## Picture
+
+![The p(doom) question tree drawn with tree-render: the root question on the left, six coloured branches to the right](tree/pdoom.png)
+
+Short-label source: [tree/pdoom.md](tree/pdoom.md). Redraw with `npx -y github:reasoncommons/tree-render tree/pdoom.md --style coggle-exact --out tree`, then rename the outputs to `pdoom.*`.
+
 ## Tree
 
 - **How likely is it that AI leads to doom, by when, and why?**
