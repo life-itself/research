@@ -48,8 +48,10 @@ reliably makes it go better?
 |
 |- 4 What does a group add?
 |  |- 4.1 How does it go by default?
-|  `- 4.2 Which designs beat reading
-|         the same material alone? [C]
+|  |- 4.2 Which designs beat reading
+|  |      the same material alone? [C]
+|  `- 4.3 Do different thinking
+|         styles mix well?
 |
 `- 5 When did a field or society get
    | one more right, and what did it?
@@ -114,6 +116,9 @@ Candidates: smoking and cancer, climate, the Soviet economy. We found no study b
 
 **4.2 Which ways of running a group beat the same people reading the same material alone?** `open` **[C]**
 *Found:* random assignment to teams that shared reasons improved forecasts (Mellers and others 2014). On open questions, groups that paused to recap for each newcomer wrote more complex positions than people alone: 3.75 against 3.00 on a seven-point scale, scored blind, with 12 groups whose make-up depended on prior opinions (Brodbeck and others 2021). Repeated discussions in pairs improved reasoning about capital punishment over a control group (Kuhn and others 1997), and a multi-year school programme of dialogues beat essay practice (Kuhn and Crowell 2011). Seven minutes of AI questioning before discussion raised discourse quality, in a preprint with a language model as judge (Li and others 2026). Where the comparison was reading alone, talk added little: replying to comments gave no more complexity than reading (Maier and Bächtiger 2024), and a citizens' jury moved more in its information phase than in discussion (Goodin and Niemeyer 2003). Adversarial collaboration, where opponents design a test together, has been completed 14 times by one review's count (Seyr and others 2026); about a third of 29 participants said their beliefs changed (Isch and others 2025). On consciousness, its first results in 2023 were followed by an open letter calling one theory pseudoscience (Cogitate Consortium 2023 and 2025; IIT-Concerned 2023). *Gap:* such tests exist but are few, small and short. We found none replicated, and none able to show that people end up right.
+
+**4.3 Do different thinking styles mix well?** `open`
+Some people like structure (question trees, maps, templates) and some can't stand it. *Found:* groups high in "need for closure" (wanting a firm answer and order, disliking ambiguity) push for uniform opinions, defer to a few dominant members and reject deviants, whether the need comes from temperament or time pressure (Kruglanski and others 2006; Pierro and others 2003; mostly one research group). Mixed thinking styles showed an inverted U with a team's collective intelligence: some mix helped, a lot hurt (Aggarwal, Woolley and Chabris 2019, 98 teams), and in 112 student teams a mix of styles both helped and hindered how the team thought together (Aggarwal and Woolley 2019). Diversity paid off only in teams that enjoyed effortful thinking (Kearney and others 2009). Structured group software helped when it fitted the task and people had training or a facilitator (Dennis and others 2001), but that is fit to task, not to person. *Against:* there is no good evidence that matching methods to people's preferred style helps them learn (Pashler and others 2008). *Gap:* nobody seems to have studied people who love and hate structure in the same group using a structured method, for what they say, how satisfied they are, or who stays. All sources here were read as abstracts.
 
 ### 5. When did a field or society get one more right, and what did it?
 
@@ -219,6 +224,16 @@ None of these is agreement or a change of mind. Signs 1 to 4 have well-tested me
 - Cogitate Consortium 2023, "An adversarial collaboration to critically evaluate theories of consciousness", preprint of the first results. [doi](https://doi.org/10.1101/2023.06.23.546249). A
 - Cogitate Consortium 2025, "Adversarial testing of global neuronal workspace and integrated information theories of consciousness". [doi](https://doi.org/10.1038/s41586-025-08888-1). A
 - IIT-Concerned and others 2023, "The integrated information theory of consciousness as pseudoscience", preprint. [doi](https://doi.org/10.31234/osf.io/zsr78_v1). A
+
+**Leaf 4.3 (thinking styles; all A)**
+
+- Kruglanski and others 2006, "Groups as epistemic providers". [doi](https://doi.org/10.1037/0033-295x.113.1.84). A
+- Pierro and others 2003, "Autocracy bias in informal groups under need for closure". [doi](https://doi.org/10.1177/0146167203251191). A
+- Aggarwal, Woolley, Chabris and Malone 2019, "The impact of cognitive style diversity on implicit learning in teams". [doi](https://doi.org/10.3389/fpsyg.2019.00112). A
+- Aggarwal and Woolley 2019, "Team creativity, cognition, and cognitive style diversity". [doi](https://doi.org/10.1287/mnsc.2017.3001). A
+- Kearney, Gebert and Voelpel 2009, "When and how diversity benefits teams: the importance of team members' need for cognition". [doi](https://doi.org/10.5465/amj.2009.41331431). A
+- Dennis, Wixom and Vandenberg 2001, "Understanding fit and appropriation effects in group support systems via meta-analysis". [doi](https://doi.org/10.2307/3250928). A
+- Pashler and others 2008, "Learning styles: concepts and evidence". [doi](https://doi.org/10.1111/j.1539-6053.2009.01038.x). A
 
 **Branch 5**
 
