@@ -6,7 +6,7 @@ Built from the group's questions in the [working doc](https://docs.google.com/do
 
 ![The p(doom) question tree drawn with tree-render: the root question on the left, six coloured branches to the right](tree/pdoom.png)
 
-Short-label source: [tree/pdoom.md](tree/pdoom.md). Redraw with `npx -y github:reasoncommons/tree-render tree/pdoom.md --style coggle-exact --out tree`, then rename the outputs to `pdoom.*`.
+[Full-width view](/projects/2625-ai-sensemaking-group/tree). Short-label source: [tree/pdoom.md](tree/pdoom.md). Redraw with `npx -y github:reasoncommons/tree-render tree/pdoom.md --style coggle-exact --out tree`, then rename the outputs to `pdoom.*`.
 
 ## Tree
 
