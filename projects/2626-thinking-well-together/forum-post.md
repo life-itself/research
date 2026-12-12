@@ -1,97 +1,79 @@
 ---
-title: "How to think about AI risk together"
+title: "How to argue usefully about AI risk"
 author: Rufus Pollock
-date: 2026-12-09
+date: 2026-12-12
 status: "draft preview: not yet posted on the forum"
 venue: forum.seedsofrenaissance.org
 ---
 
-# How to think about AI risk together
+# How to argue usefully about AI risk
 
-This week a group of us starts meeting online to work out how dangerous AI is. At some point someone will say catastrophe is "a serious possibility", heads will nod, and it will feel like agreement.
+In 2022, superforecasters – people with proven records of accuracy on near-term questions – were asked when an AI would win gold at the International Mathematical Olympiad. Their median answer was 2035, and their forecasts implied a 2.3% chance of it happening by 2025. Domain experts' forecasts implied 8.6%. In July 2025 two AI labs reported gold-medal performance.[^xpt] The experts did little better than the superforecasters overall, and being right in the short run didn't go with any particular view of long-run risk.
 
-In 1951 a board of senior US intelligence officials agreed on exactly that phrase, about a Soviet attack on Yugoslavia. When Sherman Kent, one of them, asked the others what odds they'd meant, the answers ran from 20% to 80%.[^kent] They'd agreed on the words, and not on what they meant.
+We've just started a group to make sense of AI risk, and our questions run to 2100. If the best forecasters miss this badly over 3 years, I don't trust anyone's number for the next 75 – mine included.
 
-So before we start, we went through 181 sources on how groups think together, with AI agents doing most of the searching and first reading.[^how] Here's what I take from them. What a group can realistically come away with is a clear picture of where its members differ and why. It probably won't come away agreeing – 22 specialists who argued about AI risk for 8 weeks barely moved. On open questions, the best experiment we found had free talk doing no better than thinking alone. 6 cheap habits look like sensible bets, though none is proven for a group like ours.
+Daniel Kahneman and Gary Klein spent years as intellectual opponents – Kahneman on the errors of intuition, Klein on the expertise of firefighters and intensive-care nurses – before agreeing on when an expert's judgment can be trusted. Two things must hold: the world must be regular enough to be predictable, and the person must get feedback on their calls.[^kk] Long-run AI risk has neither. Nobody has seen the end of this story, and nobody gets graded until it's over.
+
+So I don't think a group can hope to find the right number. What it can do is find where it disagrees and why, and turn that into things the world will reveal, so that in a few years we can see who was looking at it the right way. That creates a little of the feedback the subject lacks. The best evidence I know on how to do it comes from an experiment in which 22 people argued about exactly this for 8 weeks.
 
 > **In short**
 >
-> - **The habits:** write alone first; ask "what makes this hard?" before "where do you stand?"; talk in fours or fives with people who disagree; keep every point in view; sum up before moving on; and if you're hosting, keep your own view back.
-> - **What to expect:** a better map of the disagreement, not an end to it.
-> - **How sure we are:** not very. Most good experiments use puzzles with answers. The [full report](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/report) grades every finding and gives the evidence against it.
+> - On AI risk, nobody's judgment is backed by feedback, superforecasters' included. Aim to understand the disagreement.
+> - When skeptics and worriers argued for 8 weeks, they understood each other well and barely moved. But they agreed on far more than their headline numbers suggested. The real split was over *when*, and over basic assumptions about how the world works.
+> - What our group will try: write before talking; separate "whether" from "when"; ask what evidence would move each person; watch for arguments that cut both ways; write the cruxes down and check back.
 
-## What happened when specialists tried
+## 22 people, 8 weeks
 
-In 2023 researchers brought together 11 people who were very worried about AI and 11 who weren't, all of them paid forecasters or specialists. They spent 8 weeks reading, arguing and questioning each other. At the start, the typical skeptic put the chance of an AI catastrophe by 2100 at 0.10%, and the typical worrier at 25%. At the end it was 0.12% and 20%.[^roots]
+In spring 2023, just after GPT-4 came out, the Forecasting Research Institute brought together 11 "skeptics" and 11 "concerned" people.[^roots] Most of the skeptics were superforecasters; the concerned were AI researchers and others who study AI risk. They read background material, argued on an online forum, and had a one-to-one video call with someone from the other side every two weeks, where each had to summarize the other's view before looking for what the researchers call "cruxes": questions that, once answered, would change someone's mind. The skeptics put in a median of 80 hours; the concerned, 31.
 
-I don't count that a failure. By the end, in the researchers' judgment, they could mostly state each other's case, and they'd found out something about *where* they differed. Asked whether explosive economic growth would make an AI catastrophe more likely or less, 10 said more, 8 said less and 4 said neither, and the split ran through both camps. Two people can agree on a fact and disagree about which way it points, and you won't find that by comparing bottom lines. That's the kind of thing our group can realistically hope to find.
+At the start, the typical skeptic put the chance of an AI-caused catastrophe by 2100 at 0.10%, and the typical concerned participant at 25%. At the end it was 0.12% and 20%. Six of the concerned lowered their numbers, and half of those said it was because of how governments and the public had reacted to GPT-4, not because of anything argued in the project.
 
-## When talking works, and when it doesn't
+It wasn't for lack of understanding. At the end, each side was asked to list the other side's three best arguments, and their lists closely matched what the other side said about itself.
 
-When someone can show the answer, talk works brilliantly. At science fairs in France, researchers gave crowds a logic puzzle. Alone, 12% got it right; after people had chatted with their neighbors, 84% did.[^fair] Somebody nearby had the answer and could *show* why it was right, and it spread.
+## They agreed on more than you'd think
 
-Nobody on our call will be able to prove what AI will do. The best experiment we found on a question like that asked German students to write a position on workfare (making people work for their benefits). Judges scored, without knowing who wrote what, how well each text saw different sides and connected them. Groups who disagreed and talked it over did no better than people working alone, and groups who already agreed did worse. One version did better: people joined one at a time, and the group stopped to sum up for each newcomer. Those groups scored 3.75 out of 7 against 3.0 for people alone.[^brodbeck] It's one small study, so I hold it loosely, but it suggests *how* a group talks matters.
+The headline gap – a tenth of a percent against a fifth – hides a lot of common ground. Both groups put about 90% on AI out-thinking humans in over 95% of economically relevant domains by 2100. Asked about the next thousand years, they gave similar odds of something severely bad happening because of AI: 30% from the skeptics, 40% from the concerned. Many skeptics regarded their own numbers as worryingly high. One said that for them a 1% risk *is* a high risk.
 
-## 6 habits, and what each one fixes
+Where they really split was timing. Asked when, if ever, AI will displace humans as the main force shaping the future, the typical concerned participant said 2045. The typical skeptic said 2450 – four centuries later.
 
-Each habit answers a way that groups ordinarily go wrong. Most of this evidence comes from tasks with right answers, so carrying it over to AI is a judgment call.
+## Where the disagreement lived
 
-**1. Write alone first.** Only one person can speak at a time, and while you wait you forget, or decide your point no longer fits. In 18 of 22 experiments, people working separately came up with more ideas than the same number talking together.[^brainstorm] So give everyone a few silent minutes, then share it all at once. Nobody has shown that the conversation afterward is better, but you start with more on the table.
+Underneath the timing were different starting points. The skeptics assumed the world usually changes slowly, which makes a sudden end unlikely. The concerned started from the history of species: when a more intelligent one has arrived, less intelligent ones have often gone extinct. The concerned were willing to trust long chains of theoretical argument. The skeptics weren't, and said what would move them was a real demonstration – for instance, independent testers finding an AI that can copy itself and resist being shut down.
 
-**2. Ask "what makes this hard?" before "where do you stand?"** First views stick. People who chose between options on part of the facts, then saw all of them, ended up with the right choice 25% of the time, against 78% for people who saw the same facts without choosing first.[^first] Benjamin Franklin was on to this in 1727, when he started a club in Philadelphia called the Junto. Every member had to bring questions, and debates were to be held "in the sincere spirit of inquiry after truth, without fondness for dispute, or desire of victory."[^junto] If you want numbers, say exactly what they measure (remember Kent) and keep them private at first.
+One concerned participant summed up the skeptics' case as "extinction looks conjunctive" (many things must all go wrong) and her own side's as "non-extinction looks conjunctive" (many things must all go right). The reasoning is the same and the conclusions are opposite, so arguing harder about the reasoning gets nowhere. The question is which list is really the long one.
 
-**3. Talk in fours or fives, with people who disagree.** Students discussed a plagiarism case in groups of five or ten. In the fives, people's views moved toward whoever they had actually talked *with*; in the tens, toward whoever talked most.[^fay] And in the workfare study, groups that started out disagreeing wrote better statements than groups that already agreed.[^finland]
+The researchers also checked whether any question answerable by 2030 would close the gap. The best one would close about 5% of it. The questions most informative for each side were different ones, so settling one side's doubts often wouldn't touch the other's. And one of the most telling cruxes for both groups was whether *their own peers* would change their minds.
 
-**4. Keep every point in view.** Groups pooling facts found the best candidate 12 times out of 12 when they could keep their fact sheets, and 2 times out of 18 from memory.[^lightle] Have one person keep a simple shared picture on screen; managers using a visual template got more down, and remembered more an hour later, than managers using a flipchart.[^visual] Keep it simple, with a box for things that don't fit. When an Italian political party tried a carefully structured argument map, it got 78 ideas against 290 from an ordinary forum.[^klein]
+## What our group will try
 
-**5. Sum up before moving on.** This is the step that seemed to lift the workfare groups. Take one minute: what we think, where we differ, how the two connect, and let others correct it. It's also a cheap check on the Abilene problem. One hot afternoon in Texas, Jerry Harvey's family drove 53 miles for a bad dinner that, it turned out, none of them had wanted, each going along because they thought the others were keen.[^abilene]
+None of this is a recipe, but it points to some practical habits.
 
-**6. If you're hosting, keep your own view back.** The Mishnah, compiled about 1,800 years ago, has a version of this: when a life is at stake, the judges give their views starting with the junior ones.[^mishnah] The modern evidence is thin, and I'd do it anyway, out of fairness. Be careful, too, about what a facilitator, human or AI, actually improves. In a trial with 281 online groups, an AI facilitator got people to share more of what they knew, but the groups chose no better.[^ai]
+**Write before you talk.** Kahneman was surprised that informed groups don't start with everyone writing their conclusion on a slip of paper. If they don't, he said, the discussion breeds conformity, and errors that should cancel out reinforce each other instead.[^kk]
 
-## What we don't know
+**Separate "whether" from "when".** A lot of what sounds like a fight about danger may be a fight about timing. Ask both questions, and keep the answers apart.
 
-Plenty. Nobody has tested whether these habits help a group of volunteers on a question like AI risk, or whether any gain lasts. And we found almost nothing on something I suspect matters a lot: some people love structure – question trees, maps, templates – and others can't stand it. Studies of groups that crave certainty suggest they push everyone toward one view, and a moderate mix of thinking styles seems to help a team more than none or a lot.[^styles] But nobody seems to have studied structure-lovers and structure-haters working through a hard question together.
+**Ask each person what would move them.** The skeptics wanted demonstrations; several of the concerned were moved by how governments reacted. Knowing what evidence someone would accept tells you more than their number does.
+
+**Watch for arguments that cut both ways.** When the same move proves opposite things, as with "conjunctive", stop arguing the move and look at the specifics underneath it.
+
+**Write the cruxes down and check back.** The 2023 group named questions that will resolve by 2030, such as whether testers find AI that can replicate itself or avoid shutdown. A group that keeps a list of its cruxes, and returns to them, gets the feedback a forecast about 2100 never will.
+
+**Be curious about the odd view.** Klein's advice for meetings is that when someone takes a position that makes no sense to you, ask why they hold it rather than what's wrong with them.[^kk]
 
 ## Over to you
 
-We'll be trying these habits in our own group, and I'd love to hear from people who've run or joined groups like this:
+We'll report back on how this goes. Meanwhile:
 
-- How have you seen people who love structure and people who hate it work well together, or not?
-- When has a group you were in thought better than its best member? What was going on?
-- Which of the 6 habits would you drop, and what's missing?
+- What do you think is the real crux in AI risk, the question that would move you most if it were answered?
+- Has anyone kept a list of cruxes in a group and come back to it years later?
+- The superforecasters underestimated AI badly in the short run. Should that change how much weight we give their low long-run numbers?
 
-If you run a group, there's a [short guide for hosts](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/guide) with a 90-minute session plan. If you know a study that contradicts any of this, please post it.
+The wider review behind this, of 181 sources on how groups think together, is [here](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/report), with a [short guide for hosts](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/guide). The [notes on the three sources above](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/close-reading-notes) give page references.[^how]
 
-[^kent]: Sherman Kent, ["Words of Estimative Probability"](https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf), *Studies in Intelligence*, 1964. Kent says the board's odds ran from about 20 to 80 up to 80 to 20.
+[^xpt]: Simas Kučinskas and others, [*Assessing Near-Term Accuracy in the Existential Risk Persuasion Tournament*](https://forecastingresearch.org/near-term-xpt-accuracy), Forecasting Research Institute, 2025. The forecasts were made in June–October 2022, before ChatGPT. The question asked by what year an AI would win gold; the 2.3% and 8.6% are the probabilities for 2025 implied by each group's forecasts, and about 30 superforecasters answered each AI question. The question was not formally resolved when the report came out. Across four AI benchmarks, superforecasters gave an average of 9.7% to what actually happened, and experts 24.6%. Both groups were too optimistic about green technology. Being accurate on the short-term questions did not go with any particular view of long-term risk.
 
-[^how]: AI research agents did most of the searching, reading and first drafting, working to a [written brief](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/brief); other agents then checked the citations and argued against the findings. Of the 181 sources, 71 were read in full, 62 in part and 48 only as an abstract or summary; the report marks which. Some errors have surely survived, so do tell us. Everything is in the [annotated bibliography](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/bibliography).
+[^kk]: Daniel Kahneman and Gary Klein, "Conditions for intuitive expertise: a failure to disagree," *American Psychologist*, 2009 ([doi](https://doi.org/10.1037/a0016755)); and their joint interview, ["Strategic decisions: when can you trust your gut?"](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/strategic-decisions-when-can-you-trust-your-gut), *McKinsey Quarterly*, March 2010. The advice on slips of paper and on curiosity is from the interview. They still disagreed on some things, such as whether checklists help in unpredictable situations.
 
-[^fair]: Hugo Mercier and Nicolas Claidière, ["Does discussion make crowds any wiser?"](https://doi.org/10.1016/j.cognition.2021.104912), *Cognition*, 2022. The jump from 12% to 84% is for one logic puzzle. Their open questions didn't allow a strong conclusion.
+[^roots]: Josh Rosenberg and others, [*Roots of Disagreement on AI Risk*](https://forecastingresearch.org/pdf/roots-of-disagreement-on-ai-risk.pdf), Forecasting Research Institute, 2024. The figures are medians. "Catastrophe" here means extinction or an unrecoverable collapse. The 1,000-year question covered extinction, a halving of the population, or a collapse in well-being caused by AI. The "conjunctive" summaries are from the end-of-project survey (pages 20–21). The 5% figure is for the median pair: 1.2 of 22.7 percentage points.
 
-[^brodbeck]: Felix Brodbeck and others, ["Group-level integrative complexity"](https://doi.org/10.1177/1368430219892698), *Group Processes & Intergroup Relations*, 2021. The sum-up version came bundled with joining one at a time, and was tested by the people who adapted the method. An older study (Gruenfeld and Hollingshead 1993, known to us only through this paper) found group essays more complex than individual ones. The best of four people working alone scored 3.92. Seeing more sides isn't the same as being right.
-
-[^abilene]: Jerry B. Harvey, "The Abilene Paradox: The Management of Agreement," *Organizational Dynamics*, 1974, reprinted 1988.
-
-[^brainstorm]: Michael Diehl and Wolfgang Stroebe, ["Productivity loss in brainstorming groups"](https://doi.org/10.1037/0022-3514.53.3.497), *Journal of Personality and Social Psychology*, 1987. The first test was in 1958, of the advertising executive Alex Osborn's claim that people produce twice as many ideas in a brainstorming group; it found the reverse. The four exceptions all involved groups of two. Sets of four had 38 and 46 ideas when working separately but taking turns, and 56 in an ordinary group, against 103 and 106 with no turn-taking (three sets of four per condition). In their first experiment more ideas meant more good ones, but the average idea was no better.
-
-[^fay]: Nicolas Fay, Simon Garrod and Jean Carletta, ["Group discussion as interactive dialogue or as serial monologue"](https://doi.org/10.1111/1467-9280.00292), *Psychological Science*, 2000. Ten groups of each size, in person, for 20 minutes. It measured influence, not quality, so "fours or fives" is a bet about fairness as much as about thinking.
-
-[^first]: Nadira Faulmüller and others, ["Beyond group-level explanations for the failure of groups to solve hidden profiles"](https://doi.org/10.1177/1368430210369143), *Group Processes & Intergroup Relations*, 2010. There's evidence the other way on whether to state a view first; see [finding 4](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/report) in the report.
-
-[^lightle]: John Lightle, John Kagel and Hal Arkes, ["Information exchange in group decision making"](https://doi.org/10.1287/mnsc.1080.0975), *Management Science*, 2009. The same 24 students did both, always with the sheets last, so practice may have helped. Very small samples: trust the direction and not the size.
-
-[^mishnah]: [Mishnah Sanhedrin 4:2](https://en.wikisource.org/wiki/Translation:Mishnah/Seder_Nezikin/Tractate_Sanhedrin/Chapter_4). The usual explanation is that junior judges would be reluctant to contradict a senior one who had already spoken.
-
-[^junto]: Benjamin Franklin, [*Autobiography*](https://www.gutenberg.org/ebooks/20203). Following the Junto's old rules, he dropped words like "certainly" and "undoubtedly" from his own speech, and said his conversations went better for it.
-
-[^finland]: In the workfare study, which groups people joined depended on their prior views, so it isn't a clean test of mixing. In Finland, people who discussed immigration in mixed, facilitated groups of eight changed their views more than people who didn't discuss it; people in like-minded groups didn't. See Staffan Himmelroos and Henrik Serup Christensen, [study of opinion change in discussion groups](https://doi.org/10.1057/s41269-018-0103-3), *Acta Politica*, 2020; and Kimmo Grönlund and others, [on the same experiment](https://doi.org/10.1007/s11109-015-9304-x), *Political Behavior*, 2015. Both kinds of group learned the same amount, and in the mixed groups only the anti-immigration side shifted. Anti-immigration people in like-minded groups softened too, but less. Changing your view isn't the same as improving it. Diversity in general is no shortcut either: across 615 reports its link with team performance is about .02 ([Wallrich and others 2024](https://doi.org/10.1007/s10869-024-09977-0)).
-
-[^visual]: Sabrina Bresciani and Martin Eppler, ["The benefits of synchronous collaborative information visualization"](https://doi.org/10.1109/tvcg.2009.188), *IEEE TVCG*, 2009. 26 groups of five. They tried two templates; on items written down, only one was clearly better than the flipchart by itself, and it was the one judged a poorer fit for the task. Every group had a note-taker, so having one is itself untested.
-
-[^klein]: Mark Klein and others, [chapter on a three-week trial with an Italian party](https://doi.org/10.4324/9781003215929-14), 2023. Tidying up later isn't free: turning the forum into a map took 160 hours. The map did have more arguments per idea and about half the toxicity.
-
-[^ai]: Mohammed Alsobay and others, [trial of AI and human facilitators](https://doi.org/10.1145/3816907), 2026. A differently designed AI facilitator did improve choices in a [preprint](https://arxiv.org/abs/2611.19652) the same year, so this isn't settled.
-
-[^roots]: Josh Rosenberg and others, [*Roots of Disagreement on AI Risk*](https://forecastingresearch.org/pdf/roots-of-disagreement-on-ai-risk.pdf), Forecasting Research Institute, 2024. The figures are medians, and the best single question they found would close only about 5% of the gap between a typical pair. Many participants didn't credit the project's arguments for their shifts. How well people could state the other side's case was judged by the authors, without a blind test or control group.
-
-[^styles]: Arie Kruglanski and others, ["Groups as epistemic providers"](https://doi.org/10.1037/0033-295x.113.1.84), *Psychological Review*, 2006, mostly the work of one research group; and Ishani Aggarwal, Anita Woolley, Christopher Chabris and Thomas Malone, [on cognitive style diversity in 98 teams](https://doi.org/10.3389/fpsyg.2019.00112), *Frontiers in Psychology*, 2019. We read only the abstracts. More in our [question tree](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/question-tree).
+[^how]: These three sources were read in full for this post. The wider review was done largely by AI research agents, working to a [written brief](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/brief), with other agents checking citations; about a quarter of its 181 sources were seen only as an abstract or summary.
