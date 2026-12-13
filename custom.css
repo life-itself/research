@@ -372,6 +372,13 @@ html[data-tr-js] .tr-share-menu hr.tr-js-only { display: block; }
 html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
 @media (max-width: 640px) { .tr-share-menu { left: auto; right: -8px; transform: none; } }
 
+/* Phones only: the drawing from the root's dot, with the question as text above it (built in build_tree_page.py) */
+.rmap-phone { display: none; margin-top: 28px; }
+.rmap p.rmap-phone-q { font-family: var(--rmap-plex); font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0 0 4px; text-wrap: balance; }
+.rmap-phone svg { display: block; width: 100%; height: auto; }
+.rmap-phone svg text { font-family: var(--rmap-plex); }
+.rmap-phone svg a.tr-link, .rmap-phone svg a.tr-link * { text-decoration: none !important; }
+
 /* Below the map: the six branches with their full questions */
 .rmap-branches { border-bottom: 0; }
 .rmap-branches .rmap-in { max-width: 920px; }
@@ -398,7 +405,8 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .rmap { font-size: 16.5px; }
   .rmap-in { padding: 0 16px; }
   .rmap-hero { padding: 32px 0 40px; }
-  .rmap-hero-map { display: none; }   /* the drawn labels drop to about 7px; the six branches listed below do the job */
+  .rmap-hero-map { display: none; }   /* the full drawing's labels drop to about 7px: the cropped .rmap-phone takes over */
+  .rmap-phone { display: block; }
   .rmap ul.rmap-list a { grid-template-columns: 1.8em minmax(0, 1fr); }
   .rmap-list .rmap-full { grid-column: 2; font-size: 17.5px; }
 }

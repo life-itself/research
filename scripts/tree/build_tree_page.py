@@ -31,6 +31,20 @@ figure = figure.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '',
 figure = figure.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
 assert figure.count('class="tr-link"') == 6, 'expected six linked branches in the hero tree'
 
+# Phones: the same drawing cropped to start at the root's dot, with the root question set as text above it, so the
+# branch labels stay about 14px at 375px wide. No logo or share menu there.
+import re
+psvg = open(ROOT + 'tree/img/research-map-top.svg').read()
+psvg = psvg.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '', 1)
+psvg = re.sub(r'<text style="--i:\d+"[^>]*text-anchor="end">.*?</text>', '', psvg)           # the root label
+tx = float(re.search(r'<g transform="translate\(([\d.]+) ', psvg).group(1))
+vbw, vbh = [float(v) for v in re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', psvg).groups()]
+x0 = tx + 15.5 - 6                                                                           # just left of the dot
+psvg = psvg.replace(f'viewBox="0 0 {vbw:g} {vbh:g}"', f'viewBox="{x0:.1f} 0 {vbw - x0:.1f} {vbh:g}"', 1)
+psvg = psvg.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
+assert psvg.count('class="tr-link"') == 6 and 'text-anchor="end"' not in psvg
+phone = '<div class="rmap-phone"><p class="rmap-phone-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</p>\n' + '\n'.join(l for l in psvg.split('\n') if l.strip()) + '\n</div>'
+
 # The six branches, full wording (projects/2627-research-map/thesis-and-tree.md)
 branches = [
     ('a', 'Why', 'Is this civilisation in a crisis that goes down to its foundations?'),
@@ -64,6 +78,7 @@ syntaxMode: md
 <div class="rmap-hero-map">
 {figure}
 </div>
+{phone}
 </div>
 </div>
 <div class="rmap-band rmap-branches">
