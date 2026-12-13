@@ -26,7 +26,7 @@ status_notes:
 
 # Seeds of Renaissance research map
 
-Planning: brief (draft 2026-12-13) > SCQ polish (signed off 2026-12-13 by Rufus) > form chosen: nested question tree, no LTP first ([survey](2627-research-map/good-research-maps.md)) > [thesis page and top of the tree](2627-research-map/thesis-and-tree.md) (top agreed by Rufus 2026-12-13: six branches, 35 questions, [picture](2627-research-map/tree/research-map.png)) > level 3 per branch (AI drafts 2026-12-13, 203 questions, unreviewed) > [live at /tree](https://research.seedsofrenaissance.org/tree): animated tree and 41 question pages (2026-12-13); v0.2: one-level hero tree on tree-render's own --animate and share kit > human review of level 3, newcomer test, steward review, forum and wiki decision (next)
+Planning: brief (draft 2026-12-13) > SCQ polish (signed off 2026-12-13 by Rufus) > form chosen: nested question tree, no LTP first ([survey](2627-research-map/good-research-maps.md)) > [thesis page and top of the tree](2627-research-map/thesis-and-tree.md) (top agreed by Rufus 2026-12-13: six branches, 35 questions, [picture](2627-research-map/tree/research-map.png)) > level 3 per branch (AI drafts 2026-12-13, 203 questions, unreviewed) > [live at /tree](https://research.seedsofrenaissance.org/tree): animated tree and 41 question pages (2026-12-13); v0.2: one-level hero tree on tree-render's own --animate and share kit; v0.3: five branches (why, what, how, path, share), people and cultures under how (2026-12-13) > human review of level 3, newcomer test, steward review, forum and wiki decision (next)
 
 ## SCQ
 
