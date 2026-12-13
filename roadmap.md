@@ -29,11 +29,11 @@ layout: plain
         <a class="kb-card" data-bead="sorr-0mu" href="/tree"><b>The research map</b><span>What we need to find out for a civilisational rebirth: six branches, 35 questions. First draft is up.</span><em class="q">All branches</em><em>From 13 Dec</em></a>
         <a class="kb-card" data-bead="sorr-fq9" href="/projects/2629-dialogue-to-research"><b>From dialogue to research</b><span>How talk on calls, the forum and Discord gets harvested, mostly by AI, so it actually moves the research on. Led by David.</span><em class="q">Share</em><em>From 13 Dec</em></a>
         <div class="kb-card" data-bead="sorr-l57.17"><b>An outputs crew</b><span>A small, partly paid crew that turns calls into finished posts.</span><em class="q">Share</em></div>
-        <div class="kb-card" data-bead="sorr-l57.7"><b>Forum on Forum Magnum</b><span>Moving the forum so good posts and comments rise.</span></div>
         <a class="kb-card" data-bead="sorr-4jw" href="/projects/2628-research-site-redesign"><b>This website</b><span>A clearer home: what we're for, what we've shipped, and how to join in.</span><em>From 13 Dec</em></a>
       </div>
       <div class="kb-col kb-done">
         <div class="kb-h" role="heading" aria-level="2"><img src="/assets/img/roadmap/field.svg" alt="Plants flowering in a field" /><span>Shipped</span><small>Done</small></div>
+        <a class="kb-card" data-bead="sorr-l57.7" href="https://forum.seedsofrenaissance.org"><b>Forum on Forum Magnum</b><span>Our forum, now with voting and threaded comments, so good posts and comments rise.</span><em>Dec 2026</em></a>
         <a class="kb-card" href="https://seedsofrenaissance.org/papers/wisdom"><img class="cv" src="/assets/img/papers/wisdom.jpg" alt="" /><b>Paper 6: Wisdom and Wanting What's Good</b><span>Collective wisdom for a time of crisis and renewal.</span><em class="q">Path</em><em>Oct 2026</em></a>
         <a class="kb-card" data-bead="sorr-l57.21" href="/purpose-ltp/"><b>Our purpose, agreed</b><span>What the group is for, what holds it back, and what we'll do. Substack chosen as our front of house.</span><em>Oct 2026</em></a>
         <a class="kb-card" href="/pattern"><b>Our charter, signed</b><span>Stewards, membership, and how we decide.</span><em>Apr 2026</em></a>
