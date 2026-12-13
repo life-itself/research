@@ -26,7 +26,7 @@ status_notes:
 
 # Seeds of Renaissance research map
 
-Planning: brief (draft 2026-12-13) > SCQ polish (signed off 2026-12-13 by Rufus) > form chosen: nested question tree, no LTP first ([survey](2627-research-map/good-research-maps.md)) > thesis page and top of the tree (next, this thread)
+Planning: brief (draft 2026-12-13) > SCQ polish (signed off 2026-12-13 by Rufus) > form chosen: nested question tree, no LTP first ([survey](2627-research-map/good-research-maps.md)) > [thesis page and top of the tree](2627-research-map/thesis-and-tree.md) (draft 2026-12-13, with Rufus and David for review) > level 3 and node files (next)
 
 ## SCQ
 
