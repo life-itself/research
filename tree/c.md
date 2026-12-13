@@ -10,8 +10,6 @@ syntaxMode: md
 
 [Research map](/tree) › C Culture
 
-*First draft, made with AI on 13 December 2026, not yet reviewed.*
-
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
 | [C1](/tree/c1) | How do cultures change over time? Are "paradigms" and "stages" real, or stories told afterwards? | argued | 6 |
@@ -51,3 +49,5 @@ Level three of the [research map](/projects/2627-research-map/thesis-and-tree). 
 ---
 
 [← B What](/tree/b) · [Research map](/tree) · [D People →](/tree/d)
+
+*Draft v0.2 · 2026-12-13*

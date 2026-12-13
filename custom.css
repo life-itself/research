@@ -312,103 +312,67 @@ a.kb-card:hover { border-color: var(--ink-3); }
 
 /* =======================
    RESEARCH MAP (/tree), everything under .rmap
-   The landing page tree/index.md is written by scripts/tree/build_tree_page.py. Ported from the web3 site's
-   homepage hero (.mks-* there): the tree draws itself in with CSS only, a text tree replaces it on phones,
-   and the logo and share menu sit in the map's bottom-left corner. Light only. Headings, text and colours
-   come from the theme's variables; the tree itself is set in IBM Plex Sans, the face it was measured in
-   (the @import above must stay the first rule in this file). The prefix is rmap- because Flowershow
-   compiles UnoCSS from class names, so a class that reads as a utility would get styled.
+   The landing page tree/index.md is written by scripts/tree/build_tree_page.py. The hero tree is drawn and animated
+   by tree-render (--animate --inline); its logo and share menu are tree-render's share kit: the .tr-* rules below are
+   copied from skills/tree-render/share/tree-share.css, with js/tree-share.js loaded through "head" in config.json.
+   The prefix is rmap- because Flowershow compiles UnoCSS from class names.
 ========================== */
-.rmap { --rmap-ink: var(--color-foreground, #252113); --rmap-accent: var(--color-accent, #327e09); --rmap-muted: #6b665a; --rmap-rule: #dcd6ca; --rmap-paper-2: #efeae1; --rmap-plex: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; --rmap-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.rmap { --rmap-ink: var(--color-foreground, #252113); --rmap-accent: var(--color-accent, #327e09); --rmap-muted: #6b665a; --rmap-rule: #dcd6ca; --rmap-plex: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif; --rmap-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .rmap, .rmap * { box-sizing: border-box; }
 .rmap { color: var(--rmap-ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
 .rmap p { margin: 0; }
-.rmap img { display: block; max-width: 100%; height: auto; }
 .rendered-mdx.is-plain:has(> .rmap) { width: 100%; min-width: 0; }
 .rmap-band { padding: 72px 0; border-bottom: 1px solid var(--rmap-rule); }
-.rmap-in { max-width: 1480px; margin: 0 auto; padding: 0 32px; }
-.rmap p.rmap-label { font-family: var(--rmap-mono); font-size: 12.5px; line-height: 1.6; letter-spacing: 0.02em; color: var(--rmap-muted); }
+.rmap-in { max-width: 1320px; margin: 0 auto; padding: 0 32px; }
+.rmap p.rmap-label { font-family: var(--rmap-mono); font-size: 12.5px; letter-spacing: 0.02em; color: var(--rmap-muted); margin-bottom: 18px; }
 
-/* Hero: title on the left, the map on the right */
-.rmap-hero { padding: 28px 0 40px; }
-.rmap-split { display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+/* Hero: title on the left, the one-level tree on the right */
+.rmap-hero { padding: 56px 0 64px; }
+.rmap-split { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); gap: 56px; align-items: center; }
 .rmap-split > * { min-width: 0; }
-.rmap-hero-text { padding-top: clamp(24px, 16vh, 200px); }
-.rmap .rmap-h1 { display: block; font-family: var(--font-heading); font-weight: 500; font-size: clamp(38px, 3.6vw, 60px); letter-spacing: -0.015em; line-height: 1.04; margin: 0 0 20px; padding: 0; border: 0; text-wrap: balance; color: var(--rmap-ink); }
-.rmap-hero .rmap-h1 { white-space: nowrap; }
+.rmap .rmap-h1 { display: block; font-family: var(--font-heading); font-weight: 500; font-size: clamp(38px, 4vw, 64px); letter-spacing: -0.015em; line-height: 1.04; margin: 0 0 20px; }
 .rmap p.rmap-lede { font-size: 21px; line-height: 1.5; color: var(--rmap-muted); max-width: 30ch; text-wrap: pretty; }
-.rmap p.rmap-draft { margin-top: 28px; max-width: 40ch; }
-.rmap p.rmap-hint { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--rmap-rule); max-width: 40ch; color: var(--rmap-ink); }
+.rmap-hero-map { max-width: 780px; }
+.rmap .tr-figure { --tr-accent: var(--rmap-accent); }
+.rmap .tr-figure svg text { font-family: var(--rmap-plex); }
+.rmap .tr-figure svg a.tr-link, .rmap .tr-figure svg a.tr-link * { text-decoration: none !important; }
 
-/* The map box is exactly the SVG (its aspect ratio set inline), so the logo can be placed in map units.
-   It is taller than wide, so it fills the first screen on a big display and runs a little past it on a laptop:
-   never under 940px tall where the column allows, which keeps the questions near 11px. */
-.rmap-map { position: relative; width: min(100%, calc(max(940px, 100vh - 110px) * var(--rmap-ar, 1))); margin: 0 auto; }
-.rmap-map > svg { display: block; width: 100%; height: auto; }
-.rmap-map svg text { font-family: var(--rmap-plex); }
-.rmap-map svg a.tr-link text { fill: var(--rmap-ink); }
-.rmap-map svg a.tr-link, .rmap-map svg a.tr-link * { text-decoration: none !important; }
-.rmap-map svg a.tr-link:hover text, .rmap-map svg a.tr-link:hover tspan, .rmap-map svg a.tr-link:focus-visible text, .rmap-map svg a.tr-link:focus-visible tspan { fill: var(--rmap-accent); }
-.rmap-map svg a.tr-link:focus { outline: none; }
-
-/* Draws itself on load: thick branches from the root, then the elbows, then each label in turn */
-@keyframes rmap-draw { to { stroke-dashoffset: 0; } }
-@keyframes rmap-in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
-@keyframes rmap-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: no-preference) {
-  .rmap-map svg path[stroke-width="2.5"] { stroke-dasharray: 1100; stroke-dashoffset: 1100; animation: rmap-draw 1.5s cubic-bezier(.5,0,.2,1) 0.25s forwards; }
-  .rmap-map svg path[stroke-width="1.25"] { stroke-dasharray: 500; stroke-dashoffset: 500; animation: rmap-draw 1.2s ease-out 1.5s forwards; }
-  .rmap-map svg g > text { opacity: 0; animation: rmap-in 0.5s ease-out forwards; }
-  .rmap-map svg a.tr-link { opacity: 0; animation: rmap-in 0.5s ease-out forwards; animation-delay: calc(0.9s + var(--i, 1) * 45ms); }
-  .rmap-hero-text > * { opacity: 0; animation: rmap-rise 0.7s ease-out forwards; }
-  .rmap-hero-text > :nth-child(2) { animation-delay: 0.08s; }
-  .rmap-hero-text > :nth-child(3) { animation-delay: 0.16s; }
-  .rmap-hero-text > :nth-child(4) { animation-delay: 2.4s; }
-  .rmap-foot { opacity: 0; animation: rmap-rise .7s ease-out 2.9s forwards; }
-}
-
-/* Small screens: the tree as a text tree (the SVG labels get too small); switched on in the media query at the end */
-.rmap-text { display: none; font-family: var(--rmap-mono); font-size: 12.5px; line-height: 1.5; background: var(--rmap-paper-2); border: 1px solid var(--rmap-rule); padding: 14px 16px; }
-.rmap-text div { white-space: pre-wrap; padding-left: 6ch; text-indent: -6ch; margin: 0 0 4px; }
-.rmap-text div.rmap-b { padding-left: 3ch; text-indent: -3ch; margin-top: 6px; }
-.rmap-text .rmap-q { font-weight: 500; padding-left: 0; text-indent: 0; margin-bottom: 8px; }
-.rmap .rmap-text a { color: var(--rmap-ink); text-decoration: none; }
-.rmap .rmap-text a:hover { color: var(--rmap-accent); }
-
-/* On the map, bottom-left: the logo, starting at the root label's left edge and sitting on the baseline of the
-   tree's last line; then a bare share icon that opens a menu. Positions come from build_tree_page.py. */
-.rmap-foot { position: absolute; right: 0; display: flex; align-items: center; }
-.rmap-logo { display: block; flex: none; line-height: 0; min-width: 182px; } /* never below the logo's 32px minimum height */
-.rmap-logo img { display: block; width: 100%; height: auto; }
+/* tree-render share kit (copied; keep in step with skills/tree-render/share/tree-share.css) */
+/* tree-share.css: the figure, the credit row (logos + share icon) and the share menu. Theme with the variables. */
+.tr-figure { --tr-ink: #363737; --tr-muted: #868787; --tr-menu-bg: #fff; --tr-hover-bg: #f0f0f0; --tr-accent: #2c6a3b; --tr-logo-h: 32px;
+  position: relative; margin: 0; }
+.tr-figure > svg { display: block; width: 100%; height: auto; }
+.tr-credit { display: flex; align-items: center; gap: 24px; margin-top: 16px; }
+html[data-tr-js] .tr-figure.is-placed .tr-credit { position: absolute; margin: 0; }
+.tr-credit > a { display: block; line-height: 0; flex: none; }
+.tr-credit img { display: block; height: var(--tr-logo-h); width: auto; }
 /* The share icon and menu copy Substack's (measured on a Substack post, 2026-12-06): a 14px icon on a 26x24 button; a 200px
    menu with 4px padding, inset 36px rows that round on hover, 24px icon boxes and 13px system-ui text. */
-.rmap-share { position: relative; margin-left: 12px; }
-.rmap-share > summary { list-style: none; display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 26px; height: 24px; padding: 4px 6px; border-radius: 4px; color: #868787; cursor: pointer; user-select: none; transition: background-color .15s; }
-.rmap-share > summary svg { display: block; flex: none; }
-.rmap-share > summary::-webkit-details-marker { display: none; }
-.rmap-share > summary::marker { content: ""; }
-.rmap-share > summary:hover, .rmap-share[open] > summary { background: rgb(0 0 0 / .06); }
-.rmap-share > summary:focus-visible { outline: 2px solid var(--rmap-accent); outline-offset: 2px; }
-.rmap-share-menu { position: absolute; left: 50%; bottom: calc(100% + 4px); z-index: 30; display: flex; flex-direction: column; gap: 2px; box-sizing: border-box; width: 200px; padding: 4px; background: #fff; border: 1px solid #e6e6e6; border-radius: 8px; box-shadow: rgb(0 0 0 / .1) 0 4px 6px -1px, rgb(0 0 0 / .06) 0 2px 4px -1px; transform: translateX(-50%); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
-.rmap-share[open] .rmap-share-menu { animation: rmap-pop .12s ease-out; }
-@keyframes rmap-pop { from { opacity: 0; transform: translateX(-50%) translateY(2px); } to { opacity: 1; transform: translateX(-50%); } }
-.rmap .rmap-share-menu a, .rmap .rmap-share-menu button { display: flex; align-items: center; gap: 12px; box-sizing: border-box; width: 100%; height: 36px; flex: none; margin: 0; padding: 6px; border: 0; border-radius: 4px; background: none; font: 500 13px/20px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; letter-spacing: normal; color: #363737; text-align: left; text-decoration: none; white-space: nowrap; cursor: pointer; }
-.rmap .rmap-share-menu a:hover, .rmap .rmap-share-menu button:hover, .rmap .rmap-share-menu a:focus-visible, .rmap .rmap-share-menu button:focus-visible { background: #f0f0f0; color: #363737; outline: none; }
-.rmap .rmap-share-menu span { flex: 1 1 1px; }
-.rmap-share-menu .rmap-ico { display: flex; flex: none; align-items: center; justify-content: center; width: 24px; height: 24px; font-style: normal; color: #363737; }
-.rmap-share-menu .rmap-ico svg { display: block; width: 16px; height: 16px; }
-.rmap .rmap-share-menu .is-done, .rmap .rmap-share-menu .is-done .rmap-ico { color: var(--rmap-accent); }
-.rmap .rmap-share-menu hr { flex: none; height: 0; margin: 4px -4px; border: 0; border-top: 1px solid #e6e6e6; }
-/* Copy and download need the share script (js/rmap-share.js, via config head); the phone's share sheet only where it can take files */
-.rmap .rmap-share-menu .rmap-js-only, .rmap .rmap-share-menu .rmap-js-native { display: none; }
-html[data-rmap-js] .rmap .rmap-share-menu .rmap-js-only { display: flex; }
-html[data-rmap-js] .rmap .rmap-share-menu hr.rmap-js-only { display: block; }
-html[data-rmap-native] .rmap .rmap-share-menu .rmap-js-native { display: flex; }
+.tr-share { position: relative; margin-left: -12px; }
+.tr-share > summary { list-style: none; display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 26px; height: 24px; padding: 4px 6px; border-radius: 4px; color: var(--tr-muted); cursor: pointer; user-select: none; transition: background-color .15s; }
+.tr-share > summary svg { display: block; flex: none; }
+.tr-share > summary::-webkit-details-marker { display: none; }
+.tr-share > summary::marker { content: ""; }
+.tr-share > summary:hover, .tr-share[open] > summary { background: rgb(0 0 0 / .06); }
+.tr-share > summary:focus-visible { outline: 2px solid var(--tr-accent); outline-offset: 2px; }
+.tr-share-menu { position: absolute; left: 50%; bottom: calc(100% + 4px); z-index: 30; display: flex; flex-direction: column; gap: 2px; box-sizing: border-box; width: 200px; padding: 4px; background: var(--tr-menu-bg); border: 1px solid #e6e6e6; border-radius: 8px; box-shadow: rgb(0 0 0 / .1) 0 4px 6px -1px, rgb(0 0 0 / .06) 0 2px 4px -1px; transform: translateX(-50%); -webkit-font-smoothing: antialiased; }
+.tr-share-menu a, .tr-share-menu button { display: flex; align-items: center; gap: 12px; box-sizing: border-box; width: 100%; height: 36px; flex: none; margin: 0; padding: 6px; border: 0; border-radius: 4px; background: none; font: 500 13px/20px system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; letter-spacing: normal; color: var(--tr-ink); text-align: left; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.tr-share-menu a:hover, .tr-share-menu button:hover, .tr-share-menu a:focus-visible, .tr-share-menu button:focus-visible { background: var(--tr-hover-bg); outline: none; }
+.tr-share-menu span { flex: 1 1 1px; }
+.tr-share-menu .tr-ico { display: flex; flex: none; align-items: center; justify-content: center; width: 24px; height: 24px; font-style: normal; }
+.tr-share-menu .tr-ico svg { display: block; width: 16px; height: 16px; }
+.tr-share-menu .is-done { color: var(--tr-accent); }
+.tr-share-menu hr { flex: none; height: 0; margin: 4px -4px; border: 0; border-top: 1px solid #e6e6e6; }
+.tr-share-menu .tr-js-only, .tr-share-menu .tr-js-native { display: none; }
+html[data-tr-js] .tr-share-menu .tr-js-only { display: flex; }
+html[data-tr-js] .tr-share-menu hr.tr-js-only { display: block; }
+html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
+@media (max-width: 640px) { .tr-share-menu { left: auto; right: -8px; transform: none; } }
 
 /* Below the map: the six branches with their full questions */
 .rmap-branches { border-bottom: 0; }
 .rmap-branches .rmap-in { max-width: 920px; }
-.rmap .rmap-h2 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; letter-spacing: -0.008em; margin: 0 0 20px; padding: 0; border: 0; color: var(--rmap-ink); }
+.rmap .rmap-h2 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; letter-spacing: -0.008em; margin: 0 0 20px; padding: 0; border: 0; }
 .rmap ul.rmap-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rmap-rule); }
 .rmap ul.rmap-list li { margin: 0; padding: 0; border-bottom: 1px solid var(--rmap-rule); }
 .rmap ul.rmap-list li::before { content: none; }
@@ -417,33 +381,20 @@ html[data-rmap-native] .rmap .rmap-share-menu .rmap-js-native { display: flex; }
 .rmap-list .rmap-name { font-weight: 600; }
 .rmap-list .rmap-full { font-size: 19px; line-height: 1.4; }
 .rmap ul.rmap-list a:hover .rmap-full, .rmap ul.rmap-list a:hover .rmap-name { color: var(--rmap-accent); }
-.rmap p.rmap-more { margin-top: 28px; font-family: var(--rmap-mono); font-size: 13.5px; }
+.rmap p.rmap-more { margin-top: 28px; font-family: var(--rmap-mono); font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 8px 32px; }
 .rmap p.rmap-more a { color: var(--rmap-accent); text-decoration: none; }
 .rmap p.rmap-more a::after { content: " →"; }
 .rmap p.rmap-more a:hover { text-decoration: underline; }
 
-@media (max-width: 1100px) {
+@media (max-width: 1000px) {
   .rmap-split { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .rmap-hero-text { padding-top: 12px; }
-  .rmap p.rmap-lede, .rmap p.rmap-draft, .rmap p.rmap-hint { max-width: 56ch; }
-  .rmap-band { padding: 56px 0; }
-  .rmap-hero { padding: 28px 0 40px; }
-}
-/* Phones and small tablets: the text tree replaces the drawing (below about 860px its questions drop under 10px) */
-@media (max-width: 860px) {
-  .rmap-map { width: 100%; margin-top: 20px; }
-  .rmap-map > svg { display: none; }
-  .rmap-foot { position: static; }
-  .rmap-logo { width: 190px !important; }
-  .rmap-share-menu { left: auto; right: -8px; transform: none; }
-  .rmap-share[open] .rmap-share-menu { animation: none; }
-  .rmap-text { display: block; max-width: 620px; }
+  .rmap p.rmap-lede { max-width: 48ch; }
+  .rmap-band { padding: 48px 0; }
 }
 @media (max-width: 640px) {
   .rmap { font-size: 16.5px; }
   .rmap-in { padding: 0 16px; }
-  .rmap-band { padding: 44px 0; }
-  .rmap-hero { padding: 24px 0 36px; }
+  .rmap-hero { padding: 32px 0 40px; }
   .rmap ul.rmap-list a { grid-template-columns: 1.8em minmax(0, 1fr); }
   .rmap-list .rmap-full { grid-column: 2; font-size: 17.5px; }
 }

@@ -61,5 +61,5 @@
   ],
   "showSidebar": true,
   "showEditLink": true,
-  "head": "<script defer src=\"/js/rmap-share.js\"></script><script defer src=\"/js/house.js\"></script>"
+  "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>"
 }

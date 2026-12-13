@@ -10,8 +10,6 @@ syntaxMode: md
 
 [Research map](/tree) › A Why
 
-*First draft, made with AI on 13 December 2026, not yet reviewed.*
-
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
 | [A1](/tree/a1) | What is going wrong, is it getting worse, and how are the crises linked? | argued | 6 |
@@ -44,3 +42,5 @@ None needed. One watch point: A4 holds two jobs, the odds of breakdown (A4.1 to 
 ---
 
 [Research map](/tree) · [B What →](/tree/b)
+
+*Draft v0.2 · 2026-12-13*

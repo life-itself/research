@@ -10,8 +10,6 @@ syntaxMode: md
 
 [Research map](/tree) › D People
 
-*First draft, made with AI on 13 December 2026, not yet reviewed.*
-
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
 | [D1](/tree/d1) | What is inner development in a person? Are there stages, and can we measure it? | evidence gathered | 6 |
@@ -48,3 +46,5 @@ Level three of the [research map](/projects/2627-research-map/thesis-and-tree). 
 ---
 
 [← C Culture](/tree/c) · [Research map](/tree) · [E Path →](/tree/e)
+
+*Draft v0.2 · 2026-12-13*

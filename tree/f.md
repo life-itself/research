@@ -10,8 +10,6 @@ syntaxMode: md
 
 [Research map](/tree) › F Share
 
-*First draft, made with AI on 13 December 2026, not yet reviewed.*
-
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
 | [F1](/tree/f1) | Why do big visions get dismissed as pie in the sky or too far off, and what answers that? | untouched | 5 |
@@ -50,3 +48,5 @@ The aim is to study sharing, not only to do it. People often hear these ideas as
 ---
 
 [← E Path](/tree/e) · [Research map](/tree)
+
+*Draft v0.2 · 2026-12-13*

@@ -10,8 +10,6 @@ syntaxMode: md
 
 [Research map](/tree) › B What
 
-*First draft, made with AI on 13 December 2026, not yet reviewed.*
-
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
 | [B1](/tree/b1) | What is a civilisational rebirth, and how would it differ from the first Renaissance? | argued | 5 |
@@ -43,3 +41,5 @@ None needed. Two watch points: B3 covers three fields and will need its sub-tree
 ---
 
 [← A Why](/tree/a) · [Research map](/tree) · [C Culture →](/tree/c)
+
+*Draft v0.2 · 2026-12-13*

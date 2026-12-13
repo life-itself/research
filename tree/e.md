@@ -10,8 +10,6 @@ syntaxMode: md
 
 [Research map](/tree) › E Path
 
-*First draft, made with AI on 13 December 2026, not yet reviewed.*
-
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
 | [E1](/tree/e1) | What are the stepping stones from here, and what is worth doing if breakdown comes first? | argued | 6 |
@@ -47,3 +45,5 @@ Level three of the [research map](/projects/2627-research-map/thesis-and-tree). 
 ---
 
 [← D People](/tree/d) · [Research map](/tree) · [F Share →](/tree/f)
+
+*Draft v0.2 · 2026-12-13*

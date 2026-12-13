@@ -38,7 +38,7 @@ BRANCHES = [
 ]
 STARRED = {"C2", "C3", "D4"}
 STATUSES = ["untouched", "argued", "evidence gathered", "settled for now"]
-DRAFT_NOTICE = "*First draft, made with AI on 13 December 2026, not yet reviewed.*"
+VERSION = "Draft v0.2 · 2026-12-13"
 MARK = r"(?:\(\+\)|★|↳(?: [a-z][a-z ]*)?)"
 TRAIL_MARKS = re.compile(r"(?:^|\s)(" + MARK + r"(?:\s+" + MARK + r")*)\s*$")
 BOX = "│├└─"
@@ -412,7 +412,7 @@ def node_page(b, n, idx, l2_all, node, tests):
     lines += ["description: " + yq("Research map question %s, branch %s." % (nid, bname)),
               "created: " + CREATED, "syntaxMode: md", "---", "", gen_comment(fname), "",
               "[Research map](/tree) › [%s %s](/tree/%s) › %s" % (letter, bname, letter.lower(), nid), "",
-              DRAFT_NOTICE, ""]
+              ]
     lines += ["**Status:** " + fix_links(node["status_text"]), ""]
     if nid in STARRED:
         lines += ["★ One of the three questions most else hangs on.", ""]
@@ -440,6 +440,7 @@ def node_page(b, n, idx, l2_all, node, tests):
         nx = l2_all[idx + 1]["id"]
         nav.append("[%s →](/tree/%s)" % (nx, nx.lower()))
     lines.append(" · ".join(nav))
+    lines += ["", "*" + VERSION + "*"]
     return "\n".join(lines) + "\n"
 
 
@@ -452,7 +453,7 @@ def branch_page(b, bi, branches, bq, l2, nodes, intro, notes):
     lines = ["---", "title: " + yq(bq), "id: " + letter,
              "description: " + yq("Research map branch %s, %s: %s" % (letter, bname, bq)),
              "created: " + CREATED, "syntaxMode: md", "---", "", gen_comment(fname), "",
-             "[Research map](/tree) › %s %s" % (letter, bname), "", DRAFT_NOTICE, "",
+             "[Research map](/tree) › %s %s" % (letter, bname), "",
              "| ID | Question | Status | Sub-questions |", "|---|---|---|---|"]
     for n in l2:
         lines.append("| [%s](/tree/%s) | %s | %s | %d |" % (n["id"], n["id"].lower(), n["text"],
@@ -476,6 +477,7 @@ def branch_page(b, bi, branches, bq, l2, nodes, intro, notes):
         nx = branches[bi + 1]
         nav.append("[%s %s →](/tree/%s)" % (nx["letter"], nx["name"], nx["letter"].lower()))
     lines.append(" · ".join(nav))
+    lines += ["", "*" + VERSION + "*"]
     return "\n".join(lines) + "\n"
 
 
