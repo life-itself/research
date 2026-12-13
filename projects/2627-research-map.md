@@ -13,9 +13,11 @@ beads:
 - sorr-l57.14
 start: 2026-12-13
 done_when:
-- item: "We have a short written answer to 'what does a good research map look like?', drawn from examples elsewhere, and have chosen the map's form from it (working lean: an issue or hypothesis tree)."
-- item: "A published first map covers the whole second renaissance inquiry in that form, with its top levels traced to the second renaissance vision and how, as set out in the first two white papers. (guess)"
-- item: "A newcomer, unaided, can go from the map to an area and find its open questions, what is known so far and a way to contribute; tested with at least two people outside the core team. (guess)"
+- item: "We have a short written answer to 'what does a good research map look like?', drawn from examples elsewhere, and have chosen the map's form from it: a question tree, nested into linked sub-trees where a branch gets deep. (Rufus, 2026-12-13)"
+- item: "A published first map covers the whole second renaissance inquiry in that form, with its top levels traced to the second renaissance thesis as set out in the first two white papers, and every node traceable back to the root question."
+- item: "Progress shows on the map: each node carries a status, so anyone can see which branches are done, in progress or untouched. (Rufus, 2026-12-13)"
+- item: "A newcomer, unaided, can find a question of a size that suits them, see what is known so far and claim it; tested with at least two people outside the core team. (test is a guess)"
+- item: "There is at least one picture of the map good enough to post on LinkedIn or X. (Rufus, 2026-12-13; can come after the first version)"
 - item: "The stewards have reviewed the map, the core team has marked its priority areas, and there is a written decision on how the forum and the wiki follow it. (guess)"
 status_notes:
 - "2026-12-13 — Created by Rufus as a major sub-goal of the research purpose LTP (injection 5, 'living question map'). Brief drafted by AI from Rufus's spoken notes; not yet signed off. SCQ polishing handed to its own session."
@@ -55,15 +57,19 @@ Status: draft, second play-back to Rufus 2026-12-13, not yet signed off
 
 Criteria:
 
-- Complete: covers the whole inquiry, so gaps are visible.
-- A map, not a line: areas connect and any branch can be picked up first; it need not be a sequenced agenda.
-- Traced to the second renaissance vision and how (building the map is, in part, researching that vision).
-- Works for both audiences: priorities for the core team, entry points for drop-in volunteers.
+- Complete and fairly deep: covers the whole inquiry, so gaps are visible. Depth comes from nesting: where a branch gets deep it points to its own tree, so no single tree runs to six levels. (Rufus, 2026-12-13)
+- A map, not a line: any branch can be picked up first; it need not be a sequenced agenda.
+- Traceable: every question traces back to the whole we are trying to answer, and the top traces to the second renaissance vision and how. Building the map is, in part, researching that thesis: confirming, deepening or falsifying it.
+- Open at the edges: areas beyond "how does deep civilisational change come about?" can enter. (Rufus, 2026-12-13)
+- Shows progress: a branch can be seen to be done, in progress or untouched.
+- Easy to pick from and claim: core team and community members alike can take a small or large piece quickly.
+- More than one view: the tree is the main form; the same questions can also be shown clustered by theme (for example how people change, how culture changes).
+- Striking: a picture of it that people want to share. Can come after the first version.
 - Can give the forum and the wiki their structure.
 - Living: cheap to keep up to date with AI help.
 - By when: a first version in days, by 2026-12-17 (date is a guess; Rufus said "today or in the next few days").
-- Effort: Rufus plus AI sessions, with steward review; no budget. (guess)
-- Off the table: a full, detailed LTP of the second renaissance as a precondition. (guess)
+- Effort: Rufus and David plus AI sessions, with steward review; no budget. (guess)
+- Off the table: an LTP for making the map (Rufus, 2026-12-13). A new LTP of the second renaissance as a precondition (recommended; to confirm).
 
 ## Question tree
 
@@ -75,8 +81,9 @@ What research map lets us and volunteers pursue the 2R inquiry?
  │     what each node shows
  │     (survey: 2627-research-map/good-research-maps.md)
  ├─ 2 What does it have to be built on?
- │     do we need a 2R theory of change or hypothesis tree first,
- │     and how detailed? or straight to the map from the white papers?
+ │     recommended: a one-page statement of the 2R thesis as claims,
+ │     from the first two white papers; no new LTP first.
+ │     The SoR strategy LTP is a check and a source of questions.
  ├─ 3 What does each audience need from it?
  │     core team priorities vs. newcomer entry points
  ├─ 4 How does it plug into forum, wiki and harvest, and stay alive?
@@ -105,4 +112,6 @@ Full list with a take on each and how far it should shape the map: [inputs note]
 - The map structures the forum (categories/tags) and the wiki (one page per area).
 - Use the research map partly as a way of researching the second renaissance LTP itself.
 - An issue tree or hypothesis tree as the map's structure, possibly with sub-trees (Rufus, 2026-12-13).
+- A thematic view in big circles of areas, like an SVG Rufus made two or three years ago (not yet found), with clusters such as how people change and how culture changes.
+- A research library, on Rufus's new library system (an aside, later).
 - A two-layer map: a short top tree to steer by, a fuller map beneath (from the inputs note).
