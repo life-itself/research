@@ -42,4 +42,4 @@ None needed. Two watch points: B3 covers three fields and will need its sub-tree
 
 [← A Why](/tree/a) · [Research map](/tree) · [C How →](/tree/c)
 
-*Draft v0.3 · 2026-12-13*
+*Draft v0.4 · 2026-12-13*

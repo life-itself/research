@@ -8,7 +8,7 @@ status: draft
 
 Level three of the [research map](../thesis-and-tree.md). The branch question is **E: How do we share these ideas so that they spread and land?** This branch is new, so the [long list](../../../raw/research-questions-long-list.md) has little on it and many questions below are `(+)`: nobody asked them, but the branch needs them. Most of the group's questions here came up as asides on calls ("why does it not land?"), not as research.
 
-The aim is to study sharing, not only to do it. People often hear these ideas as pie in the sky: too visionary, too far off or not about now. Roberto Unger's point is that a big vision gets dismissed when no route to it is visible. So E1 meets [D1](d-path.md) (the stepping stones) head on, and E1 asks what else answers the charge. E draws on C9 (how new views spread) and feeds every other branch.
+The aim is to study sharing, not only to do it. People often hear these ideas as pie in the sky: too visionary, too far off or not about now. Roberto Unger's point is that a big vision gets dismissed when no route to it is visible. So E1 meets [D1](d-path.md) (the stepping stones) head on, and E1 asks what else answers the charge. E draws on C2.2 (how new views spread) and feeds every other branch.
 
 `↳` marks a node that needs its own sub-tree later.
 

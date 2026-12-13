@@ -1,5 +1,5 @@
 # Builds the research map on the site. Run from anywhere: python3 scripts/tree/build_tree_page.py
-#   - tree/index.md (/tree): the whole map (35 questions, 40 links) in the hero, animated, with logo and share menu.
+#   - tree/index.md (/tree): the whole map (29 questions, 34 links) in the hero, animated, with logo and share menu.
 #   - README.md (home page): the one-level tree (root and five branches), animated and shareable, between the
 #     research-map:start/end markers; on phones a still copy cropped at the root's dot, with the question above it.
 # NEVER hand-edit tree/index.md or the README block: change this file (or tree/_src/*.md) and run it again.
@@ -18,7 +18,7 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 TREE_RENDER = os.environ.get('TREE_RENDER', os.path.expanduser('~/src/reasoncommons/tree-render'))
 SITE = 'https://research.seedsofrenaissance.org'
 PAGE = SITE + '/tree'
-VERSION = 'Draft v0.3 · 2026-12-13'
+VERSION = 'Draft v0.4 · 2026-12-13'
 SHARE_IMG = '/tree/img/research-map-card.png'
 SHARE_TITLE = 'Seeds of Renaissance research map'
 SHARE_TEXT = 'Is a civilisational rebirth needed, what would it be, and how could it come about? The Seeds of Renaissance research map.'
@@ -50,7 +50,7 @@ def phone_crop(svg_file, links):
     return ('<div class="rmap-phone"><p class="rmap-phone-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</p>\n'
             + '\n'.join(l for l in s.split('\n') if l.strip()) + '\n</div>')
 
-full = share_figure('tree/img/research-map.svg', 40)        # /tree: the whole map, 35 questions
+full = share_figure('tree/img/research-map.svg', 34)        # /tree: the whole map, 29 questions
 top = share_figure('tree/img/research-map-top.svg', 5)      # home page hero: one level
 top_phone = phone_crop('tree/img/research-map-top.svg', 5)
 
@@ -65,7 +65,7 @@ open(ROOT + 'README.md', 'w').write(home)
 branches = [
     ('a', 'Why', 'What crises do we face, and why is a civilisational rebirth needed?'),
     ('b', 'What', 'What would the emerging paradigm, or paradigms, look like?'),
-    ('c', 'How', 'How do new civilisational paradigms come about? First how people change, then how cultures change.'),
+    ('c', 'How', 'How do new civilisational paradigms come about? How people, cultures and social systems change, and how they shift together.'),
     ('d', 'Path', 'What is the path from where we are to the emerging paradigm?'),
     ('e', 'Share', 'How do we share these ideas so that they spread and land?'),
 ]
@@ -74,7 +74,7 @@ brows = '\n'.join(f'<li><a href="/tree/{i}"><span class="rmap-id">{i.upper()}</s
 # Bands are <div>, not <section>: the lessflowery theme hides an h1 that is the first child of a page's first <section>.
 page = f'''---
 title: The research map
-description: "Is a civilisational rebirth needed, what would it be, and how could it come about? The Seeds of Renaissance research map: five branches, 35 questions, and where you can help."
+description: "Is a civilisational rebirth needed, what would it be, and how could it come about? The Seeds of Renaissance research map: five branches, 29 questions, and where you can help."
 image: {SHARE_IMG}
 layout: plain
 showToc: false
@@ -90,7 +90,7 @@ syntaxMode: md
 <p class="rmap-label">{VERSION}</p>
 <h1 class="rmap-h1">The research map</h1>
 </div>
-<p class="rmap-lede">Five lines of inquiry into a civilisational rebirth, and the 35 questions under them. Click any question to see what we know so far and where you can help.</p>
+<p class="rmap-lede">Five lines of inquiry into a civilisational rebirth, and the 29 questions under them. Click any question to see what we know so far and where you can help.</p>
 </div>
 <div class="rmap-map">
 {full}

@@ -16,16 +16,10 @@
     - What is wisdom, and who decides?
     - How could it go wrong?
   - **How?** How do new paradigms come about?
-    - What is inner development? Can we measure it?
-    - What moves it?
-    - Can it reach millions, not a few?
-    - ★ Does inner growth change how people act?
-    - Must inner change come first?
-    - Are paradigms and stages real?
-    - ★ Do views and values drive, or follow?
-    - ★ Have small groups ever turned a culture?
-    - How do new views spread?
-    - On purpose, or only lived through?
+    - How do people change?
+    - How do cultures change?
+    - How do social systems change?
+    - How do all four move together?
   - **Path.** How do we get there, starting from here?
     - What are the stepping stones?
     - Where should effort go first?

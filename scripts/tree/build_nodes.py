@@ -6,8 +6,14 @@ e-share.md) and the claim table in projects/2627-research-map/thesis-and-tree.md
 THE BRANCH FILES ARE THE SOURCE FOR NOW: edit them, not the generated pages.
 
 Writes (relative to the repo root):
-  tree/<id>.md      one page per level-two question (a1 ... e6), 35 pages
+  tree/<id>.md      one page per level-two question (a1 ... e6), 29 pages
   tree/<letter>.md  one page per branch (a ... e), 5 pages
+
+Branch C is one level deeper than the others (see DEEP): its level-two questions
+(C1 ... C4, one per quadrant) hold level-three questions (C1.1 ...) that can have
+level-four questions of their own (C1.1.1 ...). On the C pages each sub-question is
+listed with its own sub-questions nested beneath it. A level-three question that
+has level-four questions also has its own "### C1.1: ..." block in the draft.
 
 Does not touch tree/index.md or anything else in tree/ (built elsewhere).
 Standard library only. Re-runnable. If a branch file does not parse into the
@@ -31,13 +37,14 @@ BRANCHES = [
     # letter, name, source file, level-two count, expected level-three count
     ("A", "Why", "a-why.md", 5, 29),
     ("B", "What", "b-what.md", 7, 39),
-    ("C", "How", "c-how.md", 10, 59),
+    ("C", "How", "c-how.md", 4, 18),
     ("D", "Path", "d-path.md", 7, 42),
     ("E", "Share", "e-share.md", 6, 34),
 ]
-STARRED = {"C4", "C7", "C8"}
+DEEP = {"C": 59}  # branches with a fourth level: letter -> expected level-four count
+STARRED = {"C1.4", "C4.1", "C4.2"}
 STATUSES = ["untouched", "argued", "evidence gathered", "settled for now"]
-VERSION = "Draft v0.3 · 2026-12-13"
+VERSION = "Draft v0.4 · 2026-12-13"
 MARK = r"(?:\(\+\)|★|↳(?: [a-z][a-z ]*)?)"
 TRAIL_MARKS = re.compile(r"(?:^|\s)(" + MARK + r"(?:\s+" + MARK + r")*)\s*$")
 BOX = "│├└─"
@@ -125,9 +132,16 @@ def parse_tree(letter, lines, expected_l2):
         stripped = s.lstrip(" " + BOX)
         if not stripped:
             continue
+        m4 = re.match(r"^([A-E]\d+\.\d+\.\d+) (.*)$", stripped)
         m3 = re.match(r"^([A-E]\d+\.\d+) (.*)$", stripped)
         m2 = re.match(r"^([A-E]\d+) (.*)$", stripped)
-        if m3:
+        if m4:
+            if letter not in DEEP:
+                fail("%s: level-four id %s in a branch that has three levels" % (letter, m4.group(1)))
+            cur = {"id": m4.group(1), "level": 4, "parts": [], "marks": []}
+            items.append(cur)
+            seg = m4.group(2)
+        elif m3:
             cur = {"id": m3.group(1), "level": 3, "parts": [], "marks": []}
             items.append(cur)
             seg = m3.group(2)
@@ -153,13 +167,17 @@ def parse_tree(letter, lines, expected_l2):
         if not text:
             fail("%s: empty question text for %s" % (letter, it["id"]))
         it["text"] = text
+        it["children"] = []
         if it["level"] == 2:
-            it["children"] = []
             l2.append(it)
         else:
             if not l2:
-                fail("%s: level-three %s before any level-two" % (letter, it["id"]))
+                fail("%s: %s before any level-two" % (letter, it["id"]))
             parent = l2[-1]
+            if it["level"] == 4:
+                if not parent["children"]:
+                    fail("%s: level-four %s before any level-three" % (letter, it["id"]))
+                parent = parent["children"][-1]
             if not it["id"].startswith(parent["id"] + "."):
                 fail("%s: %s sits under %s" % (letter, it["id"], parent["id"]))
             parent["children"].append(it)
@@ -168,14 +186,18 @@ def parse_tree(letter, lines, expected_l2):
     want = ["%s%d" % (letter, n) for n in range(1, expected_l2 + 1)]
     if ids != want:
         fail("%s: level-two ids %s, expected %s" % (letter, ids, want))
-    for x in l2:
+    def check_kids(x, required):
         kids = [c["id"] for c in x["children"]]
         want_k = ["%s.%d" % (x["id"], n) for n in range(1, len(kids) + 1)]
-        if not kids or kids != want_k:
+        if (required and not kids) or kids != want_k:
             fail("%s: sub-question ids %s are not 1..n" % (x["id"], kids))
         for c in x["children"]:
             if not c["text"].endswith("?"):
                 warnings.append("%s does not end with a question mark: %r" % (c["id"], c["text"]))
+            check_kids(c, False)  # level four is optional, and only parsed in DEEP branches
+
+    for x in l2:
+        check_kids(x, True)
     return bq, l2
 
 
@@ -226,11 +248,11 @@ def inline_first(text):
 
 
 def bold_id(item):
-    return re.sub(r"^([A-E]\d+\.\d+):", r"**\1:**", item)
+    return re.sub(r"^([A-E]\d+(?:\.\d+)+):", r"**\1:**", item)
 
 
 def parse_blocks(letter, lines):
-    """Return (intro_lines, nodes dict, notes dict) from the branch file."""
+    """Return (intro_lines, nodes dict, notes dict, titles dict) from the branch file."""
     text_lines = [l.rstrip("\n") for l in lines]
     # drop frontmatter
     if text_lines and text_lines[0] == "---":
@@ -240,7 +262,8 @@ def parse_blocks(letter, lines):
     intro, i, n = [], 0, len(text_lines)
     seen_h1 = False
     in_fence = False
-    nodes, notes = {}, {}
+    nodes, notes, titles = {}, {}, {}
+    id_re = r"^(%s\d+%s)(?![.\d])[:\s]*(.*)$" % (letter, r"(?:\.\d+)?" if letter in DEEP else "")
     section = None  # ("node", id) / ("note", title)
     buf = []
 
@@ -266,9 +289,10 @@ def parse_blocks(letter, lines):
             flush()
             buf = []
             title = hm.group(1).strip()
-            nm = re.match(r"^(%s\d+)\b" % letter, title)
+            nm = re.match(id_re, title)
             if nm:
                 section = ("node", nm.group(1))
+                titles[nm.group(1)] = re.sub(r"\s*★\s*$", "", nm.group(2)).strip()
             elif title.lower().startswith("long-list questions"):
                 section = ("note", "Long-list questions with no home")
             elif title.lower().startswith("suggested changes"):
@@ -283,11 +307,14 @@ def parse_blocks(letter, lines):
         elif section is not None:
             buf.append(ln)
     flush()
-    return intro, nodes, notes
+    return intro, nodes, notes, titles
 
 
-def parse_node(nid, lines):
-    """Parse the status / known / first-questions fields of one node block."""
+def parse_node(nid, lines, status_only_ok=False):
+    """Parse the status / known / first-questions fields of one node block.
+
+    status_only_ok: a level-two question in a DEEP branch may give only its status,
+    since what is known and the first questions sit with its sub-questions."""
     fields = {"Status": [], "What is known": [], "Good first questions": []}
     cur = None
     for ln in lines:
@@ -305,7 +332,7 @@ def parse_node(nid, lines):
             continue
         fail("%s: cannot parse line %r" % (nid, ln))
     for k, v in fields.items():
-        if not v:
+        if not v and not (status_only_ok and k != "Status"):
             fail("%s: no %s found" % (nid, k))
     st = " ".join(t for _, t in fields["Status"]).strip()
     status = next((s for s in STATUSES if st.lower().startswith(s)), None)
@@ -326,7 +353,9 @@ def parse_node(nid, lines):
 # --------------------------------------------------------------- thesis
 
 def parse_tests(expected):
-    """claim -> list of question ids, from the 'which questions test which claim' table."""
+    """claim -> list of question ids, from the 'which questions test which claim' table.
+
+    expected holds the level-two ids and, for DEEP branches, the level-three ids."""
     text = read(THESIS)
     m = re.search(r"Which questions test which claim:\s*\n(.*?)\n\n", text, re.S)
     if not m:
@@ -342,7 +371,7 @@ def parse_tests(expected):
         claim = cm.group(1)
         for tok in [t.strip() for t in cells[1].split(",")]:
             rng = re.match(r"^([A-E])(\d+) to \1(\d+)$", tok)
-            one = re.match(r"^([A-E])(\d+)$", tok)
+            one = re.match(r"^([A-E])(\d+)(\.\d+)?$", tok)
             whole = re.match(r"^([A-E])$", tok)
             ids = []
             if rng:
@@ -350,7 +379,7 @@ def parse_tests(expected):
             elif one:
                 ids = [tok]
             elif whole:
-                ids = [i for i in expected if i.startswith(tok)]
+                ids = [i for i in expected if i.startswith(tok) and "." not in i]
             else:
                 fail("thesis: cannot read claim cell %r" % tok)
             for i in ids:
@@ -363,7 +392,7 @@ def parse_tests(expected):
 
 
 def thesis_l2_wording():
-    """Level-two wording in the thesis tree, for a consistency warning."""
+    """Wording in the thesis tree (level two, and level three where drawn), for a consistency warning."""
     text = read(THESIS)
     m = re.search(r"## 2\. The full tree.*?```\n(.*?)```", text, re.S)
     out = {}
@@ -372,7 +401,7 @@ def thesis_l2_wording():
     cur = None
     for ln in m.group(1).splitlines():
         s = ln.lstrip(" " + BOX)
-        mm = re.match(r"^([A-E]\d+) (.*)$", s)
+        mm = re.match(r"^([A-E]\d+(?:\.\d+)?) (.*)$", s)
         if mm:
             cur = mm.group(1)
             out[cur] = mm.group(2)
@@ -398,10 +427,51 @@ def gen_comment(fname):
             % fname)
 
 
-def node_page(b, n, idx, l2_all, node, tests):
+CLAIMS_LINK = "(see [the claims](/projects/2627-research-map/thesis-and-tree#3-our-current-answers-as-claims))"
+LEGEND = "(+) marks a new question nobody had asked before; ↳ marks a question that needs its own tree."
+
+
+def sub_line(c, indent=""):
+    tail = " ".join(c["marks"])
+    return "%s- **%s** %s%s" % (indent, c["id"], c["text"], (" " + tail) if tail else "")
+
+
+def deep_sections(n, nodes, titles, tests):
+    """For a level-two question in a DEEP branch: the sub-question list with the next
+    level nested beneath, then what is known and how to help, by sub-question."""
+    lines = ["## Sub-questions", ""]
+    for c in n["children"]:
+        lines.append(sub_line(c))
+        lines += [sub_line(g, "  ") for g in c["children"]]
+    own = nodes[n["id"]]
+    lines += ["", LEGEND + " ★ marks the questions most else hangs on.", "", "## What is known", ""]
+    if own["known"]:
+        lines += ["- " + fix_links(k) for k in own["known"]] + [""]
+    first = list(own["first"])
+    for c in n["children"]:
+        if c["id"] not in nodes:
+            continue
+        sub = nodes[c["id"]]
+        star = " ★" if c["id"] in STARRED else ""
+        lines += ["### %s %s%s" % (c["id"], titles.get(c["id"]) or c["text"], star), "",
+                  "**Status:** " + fix_links(sub["status_text"]), ""]
+        if c["id"] in STARRED:
+            lines += ["★ One of the three questions most else hangs on.", ""]
+        t = sorted(set(tests.get(c["id"], [])))
+        if t:
+            lines += ["**Tests claims:** " + ", ".join(t) + ".", ""]
+        lines += ["- " + fix_links(k) for k in sub["known"]] + [""]
+        first += sub["first"]
+    lines += ["## How to help", ""]
+    lines += ["- " + fix_links(bold_id(f)) for f in first]
+    return lines
+
+
+def node_page(b, n, idx, l2_all, node, tests, nodes=None, titles=None, all_tests=None):
     letter, bname, fname = b["letter"], b["name"], b["file"]
     nid = n["id"]
     q = n["text"]
+    deep = letter in DEEP
     lines = ["---", "title: " + yq(q), "id: " + nid, "parent: " + letter, "branch: " + bname,
              "status: " + node["status"]]
     if tests:
@@ -418,16 +488,16 @@ def node_page(b, n, idx, l2_all, node, tests):
     if "↳" in " ".join(n["marks"]):
         lines += ["↳ This question needs its own sub-tree.", ""]
     if tests:
-        lines += ["**Tests claims:** " + ", ".join(tests) + " (see [the claims](/projects/2627-research-map/thesis-and-tree#3-our-current-answers-as-claims)).", ""]
-    lines += ["## Sub-questions", ""]
-    for c in n["children"]:
-        tail = " ".join(c["marks"])
-        lines.append("- **%s** %s%s" % (c["id"], c["text"], (" " + tail) if tail else ""))
-    lines += ["", "(+) marks a new question nobody had asked before; ↳ marks a question that needs its own tree.", "",
-              "## What is known", ""]
-    lines += ["- " + fix_links(k) for k in node["known"]]
-    lines += ["", "## How to help", ""]
-    lines += ["- " + fix_links(bold_id(f)) for f in node["first"]]
+        lines += ["**Tests claims:** " + ", ".join(tests) + " " + CLAIMS_LINK + ".", ""]
+    if deep:
+        lines += deep_sections(n, nodes, titles, all_tests)
+    else:
+        lines += ["## Sub-questions", ""]
+        lines += [sub_line(c) for c in n["children"]]
+        lines += ["", LEGEND, "", "## What is known", ""]
+        lines += ["- " + fix_links(k) for k in node["known"]]
+        lines += ["", "## How to help", ""]
+        lines += ["- " + fix_links(bold_id(f)) for f in node["first"]]
     lines += ["", "To take one on, say so on the [forum](https://forum.seedsofrenaissance.org/) or tell a steward.", "",
               "---", ""]
     nav = []
@@ -455,9 +525,17 @@ def branch_page(b, bi, branches, bq, l2, nodes, intro, notes):
              "[Research map](/tree) › %s %s" % (letter, bname), "",
              "| ID | Question | Status | Sub-questions |", "|---|---|---|---|"]
     for n in l2:
-        lines.append("| [%s](/tree/%s) | %s | %s | %d |" % (n["id"], n["id"].lower(), n["text"],
-                                                          nodes[n["id"]]["status"], len(n["children"])))
+        deeper = sum(len(c["children"]) for c in n["children"])
+        subs = "%d" % len(n["children"]) + (", with %d beneath" % deeper if deeper else "")
+        lines.append("| [%s](/tree/%s) | %s | %s | %s |" % (n["id"], n["id"].lower(), n["text"],
+                                                          nodes[n["id"]]["status"], subs))
     lines += ["", "%d questions: %s." % (len(l2), count_line), ""]
+    if letter in DEEP:
+        lines += ["## One level down", ""]
+        for n in l2:
+            lines.append("- **[%s](/tree/%s)** %s" % (n["id"], n["id"].lower(), n["text"]))
+            lines += [sub_line(c, "  ") for c in n["children"]]
+        lines += ["", LEGEND + " ★ marks the questions most else hangs on.", ""]
     intro_text = "\n".join(intro).strip()
     if intro_text:
         intro_text = re.sub(r" \(Beads `[^`]+`\)", "", intro_text)
@@ -484,7 +562,7 @@ def branch_page(b, bi, branches, bq, l2, nodes, intro, notes):
 
 def build():
     branches = [dict(letter=l, name=nm, file=f, n2=n2, n3=n3) for l, nm, f, n2, n3 in BRANCHES]
-    all_ids = []
+    all_ids, deep_ids = [], []
     parsed = []
     for b in branches:
         rel = "%s/%s" % (SRC_DIR, b["file"])
@@ -493,46 +571,59 @@ def build():
         except OSError as e:
             fail("cannot read %s: %s" % (rel, e))
         bq, l2 = parse_tree(b["letter"], lines, b["n2"])
-        intro, blocks, notes = parse_blocks(b["letter"], lines)
+        intro, blocks, notes, titles = parse_blocks(b["letter"], lines)
+        deep = b["letter"] in DEEP
         for title in ("Long-list questions with no home", "Suggested changes to level two"):
             if title not in notes or not "".join(notes[title]).strip():
                 fail("%s: section %r missing" % (b["letter"], title))
         want = [n["id"] for n in l2]
-        if sorted(blocks) != sorted(want):
-            fail("%s: node blocks %s do not match tree ids %s" % (b["letter"], sorted(blocks), want))
-        nodes = {nid: parse_node(nid, blocks[nid]) for nid in want}
+        # in a DEEP branch a level-three question with sub-questions has its own block
+        want3 = [c["id"] for n in l2 for c in n["children"] if c["children"]]
+        if sorted(blocks) != sorted(want + want3):
+            fail("%s: node blocks %s do not match tree ids %s" % (b["letter"], sorted(blocks), want + want3))
+        nodes = {nid: parse_node(nid, blocks[nid], status_only_ok=deep) for nid in want}
+        nodes.update({nid: parse_node(nid, blocks[nid]) for nid in want3})
         n3 = sum(len(n["children"]) for n in l2)
         if n3 != b["n3"]:
             warnings.append("%s: parsed %d level-three questions, expected %d" % (b["letter"], n3, b["n3"]))
-        for n in l2:
+        n4 = sum(len(c["children"]) for n in l2 for c in n["children"])
+        if n4 != DEEP.get(b["letter"], 0):
+            warnings.append("%s: parsed %d level-four questions, expected %d" % (b["letter"], n4, DEEP.get(b["letter"], 0)))
+        for n in l2 + [c for n in l2 for c in n["children"]]:
             starred_in_tree = any("★" in m for m in n["marks"])
             if starred_in_tree != (n["id"] in STARRED):
                 warnings.append("%s: star in tree is %s but expected %s" % (n["id"], starred_in_tree, n["id"] in STARRED))
         all_ids += want
-        parsed.append((b, bq, l2, intro, nodes, notes))
+        deep_ids += [c["id"] for n in l2 for c in n["children"]] if deep else []
+        parsed.append((b, bq, l2, intro, nodes, notes, titles))
 
     expected = ["%s%d" % (b["letter"], k) for b in branches for k in range(1, b["n2"] + 1)]
-    if all_ids != expected or len(all_ids) != 35:
-        fail("level-two ids %s do not match the expected 35" % all_ids)
-    tests = parse_tests(set(expected))
+    if all_ids != expected or len(all_ids) != sum(b["n2"] for b in branches):
+        fail("level-two ids %s do not match the expected %d" % (all_ids, len(expected)))
+    tests = parse_tests(set(expected) | set(deep_ids))
     tw = thesis_l2_wording()
-    for _, _, l2, _, _, _ in parsed:
-        for n in l2:
+    for b, _, l2, _, _, _, _ in parsed:
+        for n in l2 + ([c for n in l2 for c in n["children"]] if b["letter"] in DEEP else []):
             t = tw.get(n["id"])
             if t is None:
                 fail("%s: not found in the tree of thesis-and-tree.md" % n["id"])
             if t != n["text"]:
-                # the thesis is the authority for level-two wording
+                # the thesis is the authority for the wording it draws
                 warnings.append("%s: draft wording differs from thesis-and-tree.md; using the thesis wording.\n"
                                 "    draft:  %s\n    thesis: %s" % (n["id"], n["text"], t))
                 n["text"] = t
 
     pages = {}
-    for bi, (b, bq, l2, intro, nodes, notes) in enumerate(parsed):
+    for bi, (b, bq, l2, intro, nodes, notes, titles) in enumerate(parsed):
         pages["%s.md" % b["letter"].lower()] = branch_page(b, bi, branches, bq, l2, nodes, intro, notes)
         for idx, n in enumerate(l2):
+            # a question's claims: its own, plus (DEEP branches) those of its sub-questions
+            own = list(tests.get(n["id"], []))
+            if b["letter"] in DEEP:
+                for c in n["children"]:
+                    own += tests.get(c["id"], [])
             pages["%s.md" % n["id"].lower()] = node_page(
-                b, n, idx, l2, nodes[n["id"]], sorted(set(tests.get(n["id"], []))))
+                b, n, idx, l2, nodes[n["id"]], sorted(set(own)), nodes, titles, tests)
     return pages, parsed
 
 
@@ -548,14 +639,19 @@ def main():
             fh.write(content)
     print("wrote %d pages to tree/" % len(pages))
     totals = []
-    for b, bq, l2, intro, nodes, notes in parsed:
+    n4_total = 0
+    for b, bq, l2, intro, nodes, notes, titles in parsed:
         n3 = sum(len(n["children"]) for n in l2)
+        n4 = sum(len(c["children"]) for n in l2 for c in n["children"])
         totals.append(n3)
-        print("  %s: %d level-two, %d level-three" % (b["letter"], len(l2), n3))
-    print("level-three total: %d (%s)" % (sum(totals), ", ".join(map(str, totals))))
+        n4_total += n4
+        print("  %s: %d level-two, %d level-three%s" % (b["letter"], len(l2), n3,
+                                                      ", %d level-four" % n4 if n4 else ""))
+    print("level-three total: %d (%s); level-four total: %d" % (sum(totals), ", ".join(map(str, totals)), n4_total))
     st = {}
-    for _, _, _, _, nodes, _ in parsed:
-        for v in nodes.values():
+    for _, _, l2, _, nodes, _, _ in parsed:
+        for n in l2:  # level-two questions only
+            v = nodes[n["id"]]
             st[v["status"]] = st.get(v["status"], 0) + 1
     print("statuses: " + ", ".join("%d %s" % (v, k) for k, v in st.items()))
     for w in warnings:

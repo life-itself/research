@@ -336,7 +336,7 @@ a.kb-card:hover { border-color: var(--ink-3); }
 .rmap-in { max-width: 1320px; margin: 0 auto; padding: 0 32px; }
 .rmap p.rmap-label { font-family: var(--rmap-mono); font-size: 12.5px; letter-spacing: 0.02em; color: var(--rmap-muted); margin-bottom: 18px; }
 
-/* Hero: a compact title row, then the whole map (35 questions) at full width */
+/* Hero: a compact title row, then the whole map (29 questions) at full width */
 .rmap-hero { padding: 40px 0 56px; }
 .rmap-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 56px; align-items: end; margin-bottom: 24px; }
 .rmap-head .rmap-h1 { margin-bottom: 0 !important; }

@@ -42,7 +42,7 @@ D  What is the path from where we are to the emerging
  │     │       before they go for power at scale, and what does
  │     │       going too early or too late cost?
  │     ├─ D2.5 If views and values turn out to follow technology
- │     │       and institutions (C7), where should effort go
+ │     │       and institutions (C4.1), where should effort go
  │     │       instead?                                         (+)
  │     └─ D2.6 How do we aim for the biggest impact while
  │             accepting the small impact that is realistic?
@@ -133,9 +133,9 @@ D  What is the path from where we are to the emerging
 
 ## D2 Where effort goes first
 
-- **Status:** argued. The How paper says pockets first, movement from early on, depth before scale. The group split on this in 2024 and nothing tests it. It hangs on C4, C7 and C8.
+- **Status:** argued. The How paper says pockets first, movement from early on, depth before scale. The group split on this in 2024 and nothing tests it. It hangs on C1.4, C4.1 and C4.2.
 - **What is known:** [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (bottom-up thinking; building a movement); [seed map, item 9](../../../question-map.md); [2024 calls](https://github.com/orgs/life-itself/discussions/1072) (theory of change versus theory of intervention).
-- **Good first questions:** D2.5 (list what in our plans would change if C7 came back "views follow"). D2.1 (put the theories of change heard on the calls in a table and mark each as systems, individuals or relationships).
+- **Good first questions:** D2.5 (list what in our plans would change if C4.1 came back "views follow"). D2.1 (put the theories of change heard on the calls in a table and mark each as systems, individuals or relationships).
 
 ## D3 Spaces, communities and practices
 
@@ -171,7 +171,7 @@ D  What is the path from where we are to the emerging
 
 - "What do we bind ourselves to, to create a wiser, weller world?" (study group, 2024-02-05). A question about commitment; nearest is D5.5.
 - "How do we make systems transformation happen across many scales?" (K, #1040). Nearest is D2, but it is wider than the node.
-- "Is crisis necessary for revolution?" (study group, 2024-02-26). Belongs with the C6 casebook, with a link from D1.4.
+- "Is crisis necessary for revolution?" (study group, 2024-02-26). Belongs with the C2.1 casebook, with a link from D1.4.
 - "How do we change in our own lives... beyond practices and the nice ideas?" (call 2024-03-22). A personal question; no branch holds it.
 
 ## Suggested changes to level two

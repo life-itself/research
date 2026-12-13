@@ -43,4 +43,4 @@ None needed. One watch point: A4 holds two jobs, the odds of breakdown (A4.1 to 
 
 [Research map](/tree) · [B What →](/tree/b)
 
-*Draft v0.3 · 2026-12-13*
+*Draft v0.4 · 2026-12-13*

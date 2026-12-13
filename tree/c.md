@@ -12,29 +12,57 @@ syntaxMode: md
 
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
-| [C1](/tree/c1) | What is inner development in a person? Are there stages, and can we measure it? | evidence gathered | 6 |
-| [C2](/tree/c2) | What moves it: practice, relationships, the surrounding culture, hardship? | argued | 6 |
-| [C3](/tree/c3) | How far and how fast can adults change, and can it reach millions, not only a well-off few? | untouched | 6 |
-| [C4](/tree/c4) | Does inner growth change how people act on shared problems, not just how they feel? | argued | 6 |
-| [C5](/tree/c5) | Does inner change in people have to come before lasting change in groups and institutions? | argued | 6 |
-| [C6](/tree/c6) | How do cultures change over time? Are "paradigms" and "stages" real, or stories told afterwards? | argued | 6 |
-| [C7](/tree/c7) | Do views and values drive change in technology, economy and institutions, or mostly follow it? | argued | 6 |
-| [C8](/tree/c8) | Have small committed groups ever turned a whole culture, and how often do they fail or fade? | argued | 6 |
-| [C9](/tree/c9) | How do new views spread, and why does telling people rarely change their minds? | untouched | 6 |
-| [C10](/tree/c10) | Can a shift in culture be brought about on purpose, or only lived through? | argued | 5 |
+| [C1](/tree/c1) | How do people change: in their inner lives and in how they act? | argued | 5, with 30 beneath |
+| [C2](/tree/c2) | How do cultures change: the views, values and meaning a society shares? | argued | 3, with 12 beneath |
+| [C3](/tree/c3) | How do social systems change: institutions, economy, technology and law? | untouched | 6 |
+| [C4](/tree/c4) | How do all four quadrants move together, so that a whole society shifts into a new equilibrium? | argued | 4, with 17 beneath |
 
-10 questions: 2 untouched, 7 argued, 1 evidence gathered.
+4 questions: 1 untouched, 3 argued.
+
+## One level down
+
+- **[C1](/tree/c1)** How do people change: in their inner lives and in how they act?
+  - **C1.1** What is inner development in a person? Are there stages, and can we measure it?
+  - **C1.2** What moves it: practice, relationships, the surrounding culture, hardship?
+  - **C1.3** How far and how fast can adults change, and can it reach millions, not only a well-off few?
+  - **C1.4** Does inner growth change how people act on shared problems, not just how they feel? ★
+  - **C1.5** Does inner change in people have to come before lasting change in groups and institutions?
+- **[C2](/tree/c2)** How do cultures change: the views, values and meaning a society shares?
+  - **C2.1** How do cultures change over time? Are "paradigms" and "stages" real, or stories told afterwards?
+  - **C2.2** How do new views spread, and why does telling people rarely change their minds?
+  - **C2.3** How do shared views and values pass from one generation to the next, and when does that chain break? (+)
+- **[C3](/tree/c3)** How do social systems change: institutions, economy, technology and law?
+  - **C3.1** How do institutions change: by slow drift, reform from within, or sudden breaks such as war, crisis and revolution? (+)
+  - **C3.2** How do economies change: what has moved societies from one way of making a living to another? (+)
+  - **C3.3** How do new technology and energy reshape how a society is organised, and how far can a society choose which technology it takes up? (+)
+  - **C3.4** Why are social systems so hard to change: lock-in, vested interests, or traps that no one can leave alone? (+)
+  - **C3.5** How do new institutions start and spread: at the edges, by being copied, or by taking over old ones? (+)
+  - **C3.6** Can rules and incentives be changed without a change in views and values first, and do such changes last? (+)
+- **[C4](/tree/c4)** How do all four quadrants move together, so that a whole society shifts into a new equilibrium?
+  - **C4.1** Do views and values drive change in technology, economy and institutions, or mostly follow it? ★
+  - **C4.2** Have small committed groups ever turned a whole culture, and how often do they fail or fade? ★
+  - **C4.3** Can a shift in culture be brought about on purpose, or only lived through?
+  - **C4.4** What tips a whole society from one equilibrium into another: crisis, a threshold of people, new technology, or all of these at once? (+)
+
+(+) marks a new question nobody had asked before; ↳ marks a question that needs its own tree. ★ marks the questions most else hangs on.
 
 ## About this branch
 
-Level three of the [research map](/projects/2627-research-map/thesis-and-tree). Ids and level-two wording follow that file. `↳` marks a node that needs its own sub-tree later. `(+)` marks a question nobody in the [long list](https://github.com/life-itself/research/blob/main/raw/research-questions-long-list.md) asked, but the parent needs. ★ marks the questions most else hangs on.
+Level three of the [research map](/projects/2627-research-map/thesis-and-tree), and for this branch level four as well. Ids and wording at levels two and three follow that file. `↳` marks a node that needs its own sub-tree later. `(+)` marks a question nobody in the [long list](https://github.com/life-itself/research/blob/main/raw/research-questions-long-list.md) asked, but the parent needs. ★ marks the questions most else hangs on.
 
-How new paradigms come about is the key question of the map: the answer decides where effort should go. It has two halves. People change (C1 to C5): what inner development is, what moves it, how far it can reach, and whether it changes what people do. Cultures change (C6 to C10): how a whole society's views and values shift, what drives that, and whether it can be done on purpose. People come first in the list. The halves meet at C5 and C7, which ask one question at two scales: do people change first, or structures?
+How new paradigms come about is the key question of the map: the answer decides where effort should go. A new civilisational paradigm is a change in a whole society's equilibrium: people's inner lives, what they do, the culture they share and the systems they live in all settle into a new pattern together. Ken Wilber's four quadrants name these four parts:
 
-Until v0.3 (2026-12-13) these were two branches, C Culture and D People. The questions are unchanged; only the ids moved (old D1 to D5 are C1 to C5, old C1 to C5 are C6 to C10).
+- **Upper left**, inner and individual: what a person thinks, feels and is aware of.
+- **Upper right**, outer and individual: what a person does, and the body.
+- **Lower left**, inner and collective: culture, the views, values and meaning a group shares.
+- **Lower right**, outer and collective: social systems, such as institutions, the economy, technology and law.
+
+A paradigm shift is a shift in all four, so C has a sub-tree for each: how people change (C1: upper left, with upper right), how cultures change (C2: lower left), how social systems change (C3: lower right), and how all four move together into a new equilibrium (C4).
+
+Changed in v0.4 (2026-12-13). Until then C was a flat list of ten questions, five on people and five on cultures, which mixed the quadrants. Those ten are now one level down, each with its own sub-questions nested beneath it, so C is the one branch drawn to four levels. No question was dropped. The old ids map like this: C1 to C5 are C1.1 to C1.5; C6 is C2.1; C9 is C2.2; C7 is C4.1; C8 is C4.2; C10 is C4.3. Their sub-questions keep their last number (old C7.3 is C4.1.3). New in v0.4: C2.3, all of C3, and C4.4.
 
 
-59 level-three questions: 30 on people (6 under each of C1 to C5) and 29 on cultures (C6 6, C7 6, C8 6, C9 6, C10 5).
+18 questions at level three (C1 5, C2 3, C3 6, C4 4), of which 8 are new, and 59 at level four under the ten older ones (6 each, but 5 under C4.3).
 
 ## Notes from drafting
 
@@ -42,36 +70,38 @@ Until v0.3 (2026-12-13) these were two branches, C Culture and D People. The que
 
 A letter in brackets after a quote, such as (D) or (I), is a group in the long list, not a branch of this tree.
 
-From the people half (C1 to C5):
+On people (C1):
 
 - "Is our current understanding of human development a limiting factor... how deep an understanding do we need before we can start charting a path?" (F) A priorities question for D (the path) and the method list.
 - "How might emotions and the body relate to stage change?", "What is our inner self shielding itself from?", "How might belonging be framed in stages?" and "How is hope felt?" (F, J) Each a research topic with no node.
-- "How do people go from following the rules to some sense of a deeper, more universal morality?" and "What is moral agency?" (F) Belong inside C1.2, but each is a research topic of its own.
+- "How do people go from following the rules to some sense of a deeper, more universal morality?" and "What is moral agency?" (F) Belong inside C1.1.2, but each is a research topic of its own.
 - "How do authoritarian and non-authoritarian ways of setting inner development goals differ?" and "Which principles can we all accept as putting boundaries on 'better'?" (E) Nearer B6 (who decides).
-- "Is narrative actually necessary, or a source of our suffering?" and "What is 'it' that matures?" (calls) The second is C1.1; the first is philosophy of mind with no node.
-- "What is the difference between personal, collective and societal waking up?" (F) Split between C5.4 and the cultures half (C6 to C10).
+- "Is narrative actually necessary, or a source of our suffering?" and "What is 'it' that matures?" (calls) The second is C1.1.1; the first is philosophy of mind with no node.
+- "What is the difference between personal, collective and societal waking up?" (F) Split between C1.5.4 and the questions on cultures (C2 and C4).
 
-From the cultures half (C6 to C10):
+On cultures and the whole-society shift (C2 and C4):
 
-- "How contingent versus inevitable was it that we came to be the way we are?" (D) Fits C6.2, but is about the path, not the pattern.
-- "Is culture somewhat arbitrary, or is it canalized?" (I) Related to C6.2 and C7.3.
+- "How contingent versus inevitable was it that we came to be the way we are?" (D) Fits C2.1.2, but is about the path, not the pattern.
+- "Is culture somewhat arbitrary, or is it canalized?" (I) Related to C2.1.2 and C4.1.3.
 - "Why has every known human society had religion?" and "Why do we have patriarchy... could we overcome it?" (I) General questions about culture. Religion is partly B4.
 - "How does culture influence the innovativeness or happiness of societies?" (I)
 - "What is happening in other cultures (e.g. China, Africa, Europe, US)?" (D) Belongs with A3 (where are we) and B5.
 - "How large are the sets of people at the various stages of the transition?" (D) A3.
-- "How do we make systems transformation happen across many scales... coherence?" (D, #1040) Nearest D1 or D2.
+- "How do we make systems transformation happen across many scales... coherence?" (D, #1040) Nearest D1 or D2, with C3.4 for why systems resist.
 - "How can the fields that touch social change (sociology, social movement theory, complexity) be integrated?" (D) A method question.
 - "How are performant versus dysfunctional group cultures created and transformed?" (I) Group culture, nearer D3 and D4.
 
 ### Suggested changes to level two
 
-1. **Link C5 and C7.** They ask one question at two scales: do people change first, or the structures? Keep both, but have one shared set of cases, and say so in the "see also" of each.
-2. **Add a question on spiritual and religious development, or put it in C1.** Waking up, practice and the sacred sit between C1 and B4. C1.5 covers only part. Decide which branch holds it.
-3. **Make the casebook a shared sub-tree.** C6.3, C7.1, C8.1 and C10.1 all need the same set of cases. Build one casebook and let C6, C7, C8 and C10 draw on it.
-4. **Say C9 and E divide the work.** C9 asks what spreads and why, as research. E asks how we should share our own ideas. Add a "see also" each way, so C9 questions are not asked twice.
+1. **Link C1.5 and C4.1.** They ask one question at two scales: do people change first, or the structures? Keep both, but have one shared set of cases, and say so in the "see also" of each.
+2. **Add a question on spiritual and religious development, or put it in C1.1.** Waking up, practice and the sacred sit between C1.1 and B4. C1.1.5 covers only part. Decide which branch holds it.
+3. **Make the casebook a shared sub-tree.** C2.1.3, C4.1.1, C4.2.1 and C4.3.1 all need the same set of cases. Build one casebook and let C2.1, C4.1, C4.2 and C4.3 draw on it.
+4. **Say C2.2 and E divide the work.** C2.2 asks what spreads and why, as research. E asks how we should share our own ideas. Add a "see also" each way, so C2.2 questions are not asked twice.
+5. **Check C3 against B3 and D6.** C3 (how social systems change, in general) is new in v0.4 and its six questions are first drafts. B3 asks what the new institutions would be and D6 asks how a new paradigm turns into politics from here. Keep the three apart, and move a question if it turns out to sit better in another.
+6. **Give the new questions their own sub-questions.** C2.3, C3.1 to C3.6 and C4.4 have none yet. C4.4 (what tips a society) overlaps C4.2.5 (tipping points by number of people); decide whether C4.2.5 moves under it.
 
 ---
 
 [← B What](/tree/b) · [Research map](/tree) · [D Path →](/tree/d)
 
-*Draft v0.3 · 2026-12-13*
+*Draft v0.4 · 2026-12-13*

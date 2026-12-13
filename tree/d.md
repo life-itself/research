@@ -34,7 +34,7 @@ Level three of the [research map](/projects/2627-research-map/thesis-and-tree). 
 
 - "What do we bind ourselves to, to create a wiser, weller world?" (study group, 2024-02-05). A question about commitment; nearest is D5.5.
 - "How do we make systems transformation happen across many scales?" (K, #1040). Nearest is D2, but it is wider than the node.
-- "Is crisis necessary for revolution?" (study group, 2024-02-26). Belongs with the C6 casebook, with a link from D1.4.
+- "Is crisis necessary for revolution?" (study group, 2024-02-26). Belongs with the C2.1 casebook, with a link from D1.4.
 - "How do we change in our own lives... beyond practices and the nice ideas?" (call 2024-03-22). A personal question; no branch holds it.
 
 ### Suggested changes to level two
@@ -46,4 +46,4 @@ Level three of the [research map](/projects/2627-research-map/thesis-and-tree). 
 
 [← C How](/tree/c) · [Research map](/tree) · [E Share →](/tree/e)
 
-*Draft v0.3 · 2026-12-13*
+*Draft v0.4 · 2026-12-13*
