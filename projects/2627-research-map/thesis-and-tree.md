@@ -40,45 +40,51 @@ and how could it come about?
  │
  ├─ A  WHY   Is this civilisation in a crisis that goes down
  │           to its foundations?
- │     ├─ A1 What is going wrong, and how are the crises linked?
- │     ├─ A2 Do the crises share roots in views and values,
- │     │     or in something else?
+ │     ├─ A1 What is going wrong, is it getting worse,
+ │     │     and how are the crises linked?
+ │     ├─ A2 Do the crises share roots in views and values, or in
+ │     │     human nature, bad incentives or something else?
  │     ├─ A3 Where are we in the transition: is modernity in
  │     │     decline, and is something new emerging?
  │     ├─ A4 What are the worst outcomes, and how likely are they?
  │     │     (collapse; a "dark renaissance": a turn for the worse,
  │     │     authoritarian or tech-led; AI)
  │     │     ↳ sub-tree: how likely is it that AI goes very badly?
- │     └─ A5 Could the crises be dealt with by reform,
- │           without a change of paradigm?
+ │     └─ A5 Where has ordinary reform worked, and could it
+ │           be enough here, without a change of paradigm?
  │
  ├─ B  WHAT  What would the emerging paradigm,
  │           or paradigms, look like?
  │     ├─ B1 What is a civilisational rebirth, and how would it
  │     │     differ from the first Renaissance?
- │     ├─ B2 What are its views and values, and what do
- │     │     they look like when lived?
+ │     ├─ B2 What are its views and values, what do they look
+ │     │     like when lived, and what does it keep from modernity?
  │     ├─ B3 What would its institutions, economy and
  │     │     technology be like?
  │     ├─ B4 What place do religion, the sacred and art
  │     │     have in shared life?
- │     ├─ B5 One paradigm or many? How can it be global
- │     │     and not only Western?
- │     └─ B6 What is wisdom, in a person and in a culture?
- │           How would we know a society is wiser and healthier,
- │           and who decides?
+ │     ├─ B5 One paradigm or many, and whose? How can it be
+ │     │     global and not only Western?
+ │     ├─ B6 What is wisdom, in a person and in a culture?
+ │     │     How would we know a society is wiser and healthier,
+ │     │     and who decides?
+ │     └─ B7 How could a new paradigm itself go wrong,
+ │           and what would guard against it?
  │
  ├─ C  CULTURE  How do cultures change?
- │     ├─ C1 How do cultures and paradigms change over time?
- │     │     Are there stages or a direction?
- │     │     ↳ casebook: in past transitions (the first
- │     │       Renaissance, the Axial Age, the end of slavery),
- │     │       what moved first, and what did it cost?
+ │     ├─ C1 How do cultures change over time? Are "paradigms"
+ │     │     and "stages" real, or stories told afterwards?
+ │     │     ↳ casebook: in past shifts (the first Renaissance,
+ │     │       the Axial Age, the end of slavery), what moved
+ │     │       first, how long did it take, what did it cost,
+ │     │       and did collapse have to come first?
  │     ├─ C2 Do views and values drive change in technology,
- │     │     economy and institutions, or follow it?        ★
- │     ├─ C3 Do deep shifts start in small committed groups,
- │     │     and under what conditions?
- │     └─ C4 Can a shift in culture be brought about on purpose,
+ │     │     economy and institutions, or mostly follow it?  ★
+ │     ├─ C3 Have small committed groups ever turned a whole
+ │     │     culture, and how often do they fail or fade?    ★
+ │     ├─ C4 How do new views spread, and why does telling
+ │     │     people rarely change their minds?
+ │     └─ C5 Can a shift in culture be brought about on purpose,
  │           or only lived through?
  │
  ├─ D  PEOPLE  How do people change?
@@ -86,38 +92,51 @@ and how could it come about?
  │     │     Are there stages, and can we measure it?
  │     ├─ D2 What moves it: practice, relationships,
  │     │     the surrounding culture, hardship?
- │     ├─ D3 How far and how fast can adults change,
- │     │     and how many of them?
- │     └─ D4 Does inner change in people have to come before
- │           lasting change in groups and institutions?     ★
+ │     ├─ D3 How far and how fast can adults change, and can it
+ │     │     reach millions, not only a well-off few?
+ │     ├─ D4 Does inner growth change how people act on shared
+ │     │     problems, not just how they feel?               ★
+ │     └─ D5 Does inner change in people have to come before
+ │           lasting change in groups and institutions?
  │
  └─ E  HOW   What should be built now, and by whom?
        ├─ E1 Where should effort go first: small committed
-       │     groups, a movement, institutions, or elsewhere? ★
-       ├─ E2 Which spaces and communities develop people, and last?
-       ├─ E3 How can practices that grow inner capacities
-       │     reach many people?
-       ├─ E4 How do groups think and decide well?
+       │     groups, a movement, institutions, or elsewhere?
+       ├─ E2 Which spaces, communities and practices develop
+       │     people, and last?
+       ├─ E3 How do groups think and decide well?
        │     ↳ sub-tree: thinking well together
-       ├─ E5 How do movements for deep change grow, who is
-       │     already in the field, and how does the story
-       │     reach people outside it?
-       ├─ E6 How does a new paradigm turn into politics, economics
-       │     and governance of technology, and when should
-       │     it seek scale?
-       └─ E7 What could go wrong with this approach, and what went
-             wrong for earlier attempts (Integral, communes,
-             utopias, charismatic leaders)?
+       ├─ E4 How do movements for deep change grow, who is
+       │     already in the field, and why is it still small?
+       ├─ E5 How does a new paradigm turn into politics, economics
+       │     and governance of technology? Who loses, and how
+       │     will power respond?
+       ├─ E6 What could go wrong with this approach, and what went
+       │     wrong for earlier attempts (Integral, communes,
+       │     utopias, charismatic leaders)?
+       └─ E7 If breakdown comes first, what is worth doing now?
+
+ Beside the tree:
+ · PARKING LOT  questions with no place yet (section 5)
+ · METHOD       how we do the research itself (section 5)
 ```
 
 ### Notes on the shape
 
 - **Why, what, and three kinds of how.** A and B are the charter's why and what. The charter's how is split in three: how cultures change (C), how people change (D), and what to build now (E). C and D ask how change works in general, from history and science; E asks what to do about it.
-- **C and D are separate on purpose.** How cultures change (Rufus's working name: cultural genetics) and how people change (ontogenetics) are different questions with different evidence. They interlock: people change partly by copying the culture around them (D2), and whether changed people are what changes a culture is D4.
-- **Three questions carry most weight.** C2: do views and values drive the rest, or follow? D4: does inner change have to come first? E1: where should effort go first? All three have been argued more than tested.
-- **E is not cut by our own answer.** E1 asks where effort should go, so work that doubts "small groups first" has a place. E7 holds the risks.
-- **Depth by nesting.** No tree goes past three levels. Where a node needs more, it points to its own tree (marked ↳). Two exist already: [thinking well together](../2626-thinking-well-together/question-tree.md) under E4 and the [AI risk tree](../2625-ai-sensemaking-group/pdoom-tree.md) under A4.
+- **C and D are separate on purpose.** How cultures change (Rufus's working name: cultural genetics) and how people change (ontogenetics) are different questions with different evidence. They interlock: people change partly by copying the culture around them (D2), and whether changed people are what changes a culture is D5.
+- **Three questions carry most weight.** C2: do views and values drive the rest, or mostly follow? If they follow, we are pulling the wrong lever. C3: have small groups ever turned a culture, counting the failures as well as the famous wins? D4: does inner growth change how people act, or only how they feel? If only the second, it is good in itself but not a route. All three have been argued more than tested, and E1 (where to put effort) hangs on them.
+- **Room for doubt in every branch.** Each branch holds the strongest objection to our own view: reform is enough (A5), it is incentives not culture (A2), stages are stories told afterwards (C1), culture follows technology (C2), communities mostly fail (C3, E6), inner work is a way to avoid politics (D4), culture moves in centuries and the risks in decades (E7), whose renaissance is it (B5).
+- **Depth by nesting.** No tree goes past three levels. Where a node needs more, it points to its own tree (marked ↳). Two exist already: [thinking well together](../2626-thinking-well-together/question-tree.md) under E3 and the [AI risk tree](../2625-ai-sensemaking-group/pdoom-tree.md) under A4. Likely next: the casebook of past shifts (C1), future systems (B3), wisdom (B6), maps of development (D1), communities (E2), the field (E4).
 - **Not exclusive.** Some questions belong in two places (AI sits under A4 and B3). They live in one place and are linked from the other with "see also".
+
+### Compared with an independent second tree
+
+A second agent built a tree from scratch without seeing this one, and was asked for a different cut. Its tree is [here](tree-alternative.md). It cut by the chain of claims: six links that must each hold for the thesis to stand (trouble, root, precedent, destination, growth, route).
+
+- **Kept from this tree:** open questions at the top, and culture and people as separate branches. The chain's top level is six yes-or-no claims, which is close to a thesis tree, and it hides loops (inner and outer shaping each other) and scatters themes like AI and wisdom.
+- **Taken from the second tree:** its sharper questions and its habit of putting the rival answer inside the question. A1 (is it getting worse), A2 (human nature and incentives), A5 (where has reform worked), B2 (what to keep from modernity), B7, C1 (are stages real), C3 (the base rate), C4, D3 (millions, not a few), D4, E5 (who loses), E7, the casebook questions, and the method list are from it. Two of the three starred questions changed as a result.
+- **The chain is still useful** as a third view: an ordered check of what must be true, for deciding what to research first.
 
 ### How this lines up with earlier maps
 
@@ -153,11 +172,11 @@ Which questions test which claim:
 | T1 Crisis | A1, A4 |
 | T2 Roots | A2, A5, C2 |
 | T3 Paradigms change | A3, C1 |
-| T4 We can take part | A3, C4 |
-| T5 What it is | B1 to B6 |
-| T6 Pockets first | C3, E1, E2, E5 |
-| T7 Inner is foundational | D1 to D4, E3, E4 |
-| T8 Depth before scale | E1, E6, E7 |
+| T4 We can take part | A3, C5 |
+| T5 What it is | B1 to B7 |
+| T6 Pockets first | C3, C4, E1, E2, E4 |
+| T7 Inner is foundational | D1 to D5, E2, E3 |
+| T8 Depth before scale | E1, E5, E6, E7 |
 
 ## 4. What each node shows
 
@@ -188,7 +207,9 @@ A node can also have:
 
 Status is about what we know, not who is busy; activity shows in the Who field. Most top nodes start at "argued", since the white papers argue them. A parent shows a count of its children ("2 of 6 beyond argued"), which is what lights up a branch.
 
-## 5. Parking lot
+## 5. Beside the tree
+
+### Parking lot
 
 Questions that come up a lot and have no settled place yet. Anyone can add one. At each review the stewards move it onto the tree, start a sub-tree for it, or leave it here. It does not count towards progress.
 
@@ -196,11 +217,21 @@ Questions that come up a lot and have no settled place yet. Anyone can add one. 
 - Is metamodern distinct from postmodern, or a late form of it?
 - Is postmodernity itself the emerging paradigm?
 - What is Integral's standing now, and what do we take from it?
+- How should we respond to AI now? (The tree asks how bad it could be, under A4, and what good technology looks like, under B3, but not what to do this year.)
+- What are the central metaphors and names for all this?
 - What should Seeds of Renaissance itself do? (Answered in the SoR strategy, not on this map.)
+
+### Method
+
+Questions about how we do the research, not about the world.
+
+- How can a small group of volunteers make real sense of a question together?
+- How do we plan and build a shared body of knowledge (a knowledge commons, and a library)?
+- How do we know when a question on the map is answered well enough?
 
 ## 6. Open points for review
 
 1. Five top branches: is splitting culture (C) from people (D) right, and is five too many?
-2. Is anything in T1 to T8 not what we think, or missing? In particular T7: the papers say inner development is foundational; "inner leads" is left as an open question (D4).
-3. Are there areas with no home here apart from the parking lot?
-4. An independent second tree is being drafted from scratch with a different cut, to compare against this one.
+2. Are the three starred questions (C2, C3, D4) the right ones to put first?
+3. Is anything in T1 to T8 not what we think, or missing? In particular T7: the papers say inner development is foundational; "inner leads" is left as an open question (D5).
+4. Are there areas with no home here apart from the parking lot?
