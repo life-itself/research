@@ -12,7 +12,7 @@ image: /assets/img/site/sun-spoor-1874.jpg
       <p class="nb-sf">We are the research group of <a href="https://seedsofrenaissance.org/">Seeds of Renaissance</a>: an open group that thinks through the shift to a wiser culture together, and writes it up so others can use it.</p>
       <p class="nb-doors"><a href="#meet">Come to a Friday call</a><a href="https://sorresearch.substack.com/">Read us on Substack</a><a href="/roadmap">See what we're working on</a></p>
     </div>
-    <figure class="nb-map"><a href="/tree"><img src="/tree/img/research-map.png" alt="Our research map drawn as a tree: one root question, is a civilisational rebirth needed, what would it be and how could it come about, branching into six branches and 35 questions" /></a><figcaption><a href="/tree">Our research map</a>: what we need to find out.</figcaption></figure>
+    <figure class="nb-map"><a href="/tree"><span class="nb-map-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</span><picture><source media="(max-width: 600px)" srcset="/tree/img/research-map-top-phone.png" /><img src="/tree/img/research-map-top.png" alt="Our research map drawn as a tree: one root question, is a civilisational rebirth needed, what would it be and how could it come about, branching into six lines of inquiry: why, what, culture, people, path and share" /></picture></a><figcaption><a href="/tree">Our research map</a>: what we need to find out.</figcaption></figure>
   </section>
   <div class="nb-wrap">
     <p class="nb-since"><span><b>Research since 2016</b>, open to all since 2023</span><span><b>Six papers</b>, a seventh coming</span><span><b>Part of</b> <a href="https://seedsofrenaissance.org/">Seeds of Renaissance</a></span></p>

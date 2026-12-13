@@ -410,4 +410,7 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .rmap ul.rmap-list a { grid-template-columns: 1.8em minmax(0, 1fr); }
   .rmap-list .rmap-full { grid-column: 2; font-size: 17.5px; }
 }
+.nb-map .nb-map-q { display: none; font: 600 18px/1.35 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink); text-wrap: balance; margin-bottom: 6px; }   /* phones: the picture starts at the root's dot */
+@media (max-width: 600px) { .nb-map .nb-map-q { display: block; } .nb-hero .nb-map img { max-height: none; } }
+.nb-map a:has(.nb-map-q) { text-decoration: none; }
 .nb-map figcaption { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 8px; }
