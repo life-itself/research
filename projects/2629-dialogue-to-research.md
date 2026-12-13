@@ -23,7 +23,7 @@ status_notes:
 
 # From dialogue to research
 
-Planning: brief (signed off 2026-12-13 by Rufus, with changes) > answer the tree's branches (next)
+Planning: brief (signed off 2026-12-13 by Rufus, with changes) > answer the tree's branches (next) > done 2026-12-13 (first actions sorr-fq9.1–.5)
 
 ## SCQ
 
