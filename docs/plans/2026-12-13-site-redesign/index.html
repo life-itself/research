@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research site redesign: brief</title>
+<meta name="claude:search" content="A design brief page for redesigning the Seeds of Renaissance research group's website. It plays back the goal and done-check, shows the current site, a small mood board of reference sites with take and leave notes, and three rough structure sketches for the home page. Like a designer's brief and mood board on one page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#171513);--ink:light-dark(#1b1916,#efebe3);--ink2:light-dark(#5d5850,#b4ada2);--line:light-dark(#1b191622,#efebe322);--card:light-dark(#fff,#211e1b);--red:#e5201c;--wire:light-dark(#f1ece2,#2a2622)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.read{max-width:44em}
+header.top{padding:56px 0 24px;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-top:0}
+h3{font-size:21px}
+.lede{font-size:20px;color:var(--ink2);max-width:40em}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;padding:14px 0;position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+.nav a{text-decoration:none;color:var(--ink2)}.nav a:hover{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;vertical-align:top;padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}
+th{font-weight:700}
+ol.check li,ul.plain li{margin:.35em 0}
+figure{margin:0}
+.ref img{width:100%;display:block;border:1px solid var(--line);border-radius:4px;background:#fff}
+.ref h3{margin:14px 0 4px}
+.ref p{margin:2px 0;font-size:15.5px}
+.ref .k{font-weight:700}
+.ref.anti h3::after{content:" — anti-reference";color:var(--red);font-family:"Hanken Grotesk";font-size:15px;font-weight:500}
+.before{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+@media(max-width:760px){.before{grid-template-columns:1fr}}
+/* wireframes */
+.dir{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.dir.rec{outline:2px solid var(--red);outline-offset:-1px}
+.tag{display:inline-block;font-size:13px;background:var(--red);color:#fff;border-radius:3px;padding:1px 7px;margin-left:6px;vertical-align:middle;font-family:"Hanken Grotesk"}
+.wf{display:flex;flex-direction:column;gap:6px;margin:14px 0;font-size:12.5px;line-height:1.3;color:var(--ink2)}
+.wf div{background:var(--wire);border-radius:3px;padding:8px 9px}
+.wf .hero{padding:22px 9px;font-size:14px;color:var(--ink)}
+.wf .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:none;padding:0}
+.wf .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:none;padding:0}
+.wf .tree{padding:16px 9px;border:1.5px dashed var(--red);background:transparent;color:var(--ink)}
+.wf .slot{border:1.5px dashed var(--ink2);background:transparent}
+.dir dl{font-size:15px;margin:0}.dir dt{font-weight:700;margin-top:8px}.dir dd{margin:0}
+.q{background:var(--card);border-left:3px solid var(--red);padding:14px 18px;margin:14px 0;border-radius:0 4px 4px 0}
+.q b{display:block;margin-bottom:2px}
+footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<p style="margin:0 0 10px;color:var(--ink2);font-size:15px">Seeds of Renaissance research · site redesign · draft 13 December 2026</p>
+<h1>Redesigning research.seedsofrenaissance.org</h1>
+<p class="lede">A home that says in a few seconds what the research group is for, shows what it's working on, and gives every visitor one clear next step, while reading as part of Seeds of Renaissance.</p>
+</header>
+<nav class="nav"><a href="#playback">Play-back</a><a href="#before">Before</a><a href="#board">Mood board</a><a href="#structure">Structure sketches</a><a href="#look">Look</a><a href="#decide">Decisions</a></nav>
+
+<section id="playback">
+<div class="grid2">
+<div class="read">
+<h2>Play-back</h2>
+<p><b>What I found.</b> Two things narrow the job. First, the October web LTP already split the work: Substack (now sorresearch.substack.com) carries new writing, the SoR site's /research page is the way in from SoR, and this repo is the working base. Second, the SoR design system already has two Flowershow styles, the SoR style for flagship pages and the research house style for reading pages, so this is not a new identity. It's structure, plus applying those styles well.</p>
+<p><b>Scope.</b> Home page; navbar and footer (the Substack link is still the old address); a "Now" page of current projects; a publications index; a join and contribute page; a tidier About cluster; a slot for the research map; the theme CSS. <b>Not:</b> rewriting the purpose, charter or history; the map itself; Substack; the SoR /research page.</p>
+</div>
+<div>
+<h3>Who it's for</h3>
+<table>
+<tr><th>Visitor</th><th>Needs</th></tr>
+<tr><td>SoR member curious about research</td><td>What the group does, the next Friday call, how to join</td></tr>
+<tr><td>Possible contributor</td><td>Which questions need help, a first small task</td></tr>
+<tr><td>Outside reader</td><td>What we're for, what we've published, who we are</td></tr>
+<tr><td>The group itself, and agents</td><td>Charter, purpose, history, project pages</td></tr>
+</table>
+<h3 style="margin-top:24px">Done-check</h3>
+<ol class="check">
+<li>You pick a structure and a look from this page.</li>
+<li>From home, a newcomer can say what we're for, and reach the next Friday call and the Substack in one click.</li>
+<li>Current projects (AI sense-making, Thinking well together, the research map) and publications are one click from home.</li>
+<li>The map slot is in place; the map fills it later with no layout change.</li>
+<li>Checked on desktop and phone; no existing URL breaks.</li>
+<li>Merged to main on your yes.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="before">
+<div class="before">
+<figure class="ref"><img src="img/before.jpg" alt="The current research site home page: a hero with a group photo, then a sidebar and a long list of links"></figure>
+<div class="read">
+<h2>Before</h2>
+<p>Flowershow's stock <i>lessflowery</i> theme. Pleasant, but it says "default site".</p>
+<ul class="plain">
+<li><b>No answer up top.</b> The hero repeats the title. What the group is for is three links down, behind "What we're for".</li>
+<li><b>The present is invisible.</b> AI sense-making, Thinking well together and the research map are not on the home page at all; 2022–24 projects are.</li>
+<li><b>Joining is at the bottom</b>, and the call page still says "Research Collective" and "Discovery Calls".</li>
+<li><b>Wiki chrome on a front page.</b> The file-tree sidebar and the "on this page" panel crowd the home page.</li>
+<li><b>Stale details:</b> the old Substack address; the 2023 topic chart as the last picture.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="board">
+<h2>Mood board</h2>
+<p class="lede" style="font-size:18px">Small on purpose: five references and one anti-reference, to get your reaction before I look further. Pictures, not options.</p>
+<div class="grid2" style="margin-top:26px">
+<figure class="ref"><img src="img/mai.jpg" alt="Meaning Alignment Institute home: a large two-line statement, a row of coloured research covers, then About and people as plain text lists">
+<h3>Meaning Alignment Institute</h3>
+<p><span class="k">Take →</span> one plain sentence of purpose; the work as a row of covers; people and "want to help?" as calm text lists. A research group that looks like people thinking, not an institution. (From your ux-patterns research-sites.)</p>
+<p><span class="k">Leave →</span> monospace everywhere; the blurred-gradient covers.</p></figure>
+<figure class="ref"><img src="img/longnow.jpg" alt="Long Now Foundation home: a quote, then three hand-drawn timeline diagrams of now, nowadays and the long now, then body text">
+<h3>Long Now Foundation</h3>
+<p><span class="k">Take →</span> a diagram that explains the idea is the heart of the home page. Our research map could be that diagram: the inquiry as a drawn tree you can enter.</p>
+<p><span class="k">Leave →</span> the neon night photo and purple-black gradient.</p></figure>
+<figure class="ref"><img src="img/sorx-home.jpg" alt="Seeds of Renaissance design system home example: a statement with a photo, four ways in with real photographs, and a dark band of selected work">
+<h3>Seeds of Renaissance (design system home example)</h3>
+<p><span class="k">Take →</span> the family: paper ground, torn-paper edges, real people in real places, the "four ways in" row, the dark band of selected work. This is what "part of SoR" means.</p>
+<p><span class="k">Leave →</span> the full-bleed cinematic hero: a research group should lead with its question, not a mood.</p></figure>
+<figure class="ref"><img src="img/collective2.jpg" alt="collectiveaction.fyi: a bold yellow header, a numbered 'In short' list, then dated case rows with outcomes">
+<h3>collectiveaction.fyi (a sibling SoR research site)</h3>
+<p><span class="k">Take →</span> the numbered "In short" block; dated rows with a status word on the right, a good shape for projects and publications.</p>
+<p><span class="k">Leave →</span> the poster type and yellow: that's its own look.</p></figure>
+<figure class="ref"><img src="img/antikythera.jpg" alt="Antikythera home: a dense multi-column index of books, Substack posts and articles, colour-coded by type">
+<h3>Antikythera</h3>
+<p><span class="k">Take →</span> everything the programme makes in one browsable index, typed (book, essay, Substack post), each item linking out to where it lives. Fits "Substack is the front of house".</p>
+<p><span class="k">Leave →</span> the density, the orange, the black boxes.</p></figure>
+<figure class="ref anti"><img src="img/sfi.jpg" alt="Santa Fe Institute home: a grey hero, a quote carousel with dots, a Learn more button and a grid of news cards">
+<h3>Santa Fe Institute</h3>
+<p><span class="k">Why not →</span> on your inspirations board, but its site is institutional: quote carousel, "Learn more" buttons, a news-card grid. It tells you nothing in the first screen. Also out: the generic AI-site tics (tracked-caps eyebrows, 01/02/03, triads of icon cards).</p></figure>
+</div>
+</section>
+
+<section id="structure">
+<h2>Structure sketches</h2>
+<p class="lede" style="font-size:18px">Three ways to arrange the home page. These are about order and content, not looks. Grey is content, dashed is the slot for the research map.</p>
+<div class="grid3" style="margin-top:26px">
+<div class="dir rec">
+<h3>A · Front door <span class="tag">recommended</span></h3>
+<div class="wf">
+<div class="hero">One sentence: what we're for. Photo of the group.</div>
+<div class="row"><div>Read · Substack</div><div>Come · Friday call</div><div>Help · a question</div></div>
+<div>Now: 3 current projects, dated rows with status</div>
+<div class="slot">Questions we're working on (map slot: top branches, "draft")</div>
+<div>Published: papers and reports, latest first</div>
+<div>About: purpose · charter · history · people</div>
+</div>
+<dl><dt>Says</dt><dd>An open group, working now, with doors you can walk through.</dd>
+<dt>Draws on</dt><dd>Meaning Alignment, SoR "ways in", collectiveaction rows.</dd>
+<dt>Risk</dt><dd>Can feel like a tidy list if the copy is weak.</dd></dl>
+</div>
+<div class="dir">
+<h3>B · The map is the home</h3>
+<div class="wf">
+<div class="hero">The question: how could a second renaissance come about?</div>
+<div class="tree">Question tree as a drawn diagram: 4–6 branches; each opens to open questions, projects, publications, "help here"</div>
+<div class="row2"><div>Come · Friday call</div><div>Read · Substack</div></div>
+<div>About, small</div>
+</div>
+<dl><dt>Says</dt><dd>We are a shared inquiry, and here is the whole of it.</dd>
+<dt>Draws on</dt><dd>Long Now's diagram, the purpose LTP's "living question map".</dd>
+<dt>Risk</dt><dd>The map doesn't exist yet (project 2627 is shaping). Built now, it would be a placeholder at the centre.</dd></dl>
+</div>
+<div class="dir">
+<h3>C · Lab notebook</h3>
+<div class="wf">
+<div style="padding:12px 9px;color:var(--ink)">Short intro paragraph, no hero</div>
+<div class="row2"><div>Now: projects, with status and next step</div><div>Join: the ladder from call to member</div></div>
+<div>Index: every output by year and type, linking out (Substack, PDFs)</div>
+<div class="slot">Map, when ready</div>
+<div>Reference: purpose, charter, history, sources</div>
+</div>
+<dl><dt>Says</dt><dd>An honest working base: here's everything, kept up to date.</dd>
+<dt>Draws on</dt><dd>Antikythera's index, the web LTP's "working base".</dd>
+<dt>Risk</dt><dd>Reads as back office; weak for a newcomer from SoR.</dd></dl>
+</div>
+</div>
+<p class="read" style="margin-top:26px"><b>Why A:</b> it meets the done-check today with content that exists, and its map slot grows into B once the tree from 2627 is ready, without a rebuild. Inner pages (Now, Published, Join, About) are the same in all three.</p>
+</section>
+
+<section id="look">
+<div class="grid2">
+<div class="read">
+<h2>Look</h2>
+<p>Rather than invent a look, use what the design system already settled:</p>
+<ul class="plain">
+<li><b>Home and Join</b> (a "gathering" page) in the <b>SoR style</b>: paper ground, Restora headings, real photographs of the group, the torn edge, the red only as an occasional mark. As close to seedsofrenaissance.org as Flowershow allows.</li>
+<li><b>Everything you read</b> (purpose, charter, project pages, reports) in the <b>research house style</b>: Inter at the Claude-viewer scale, a 36em column, footnote cards, contents rail. Already live on collective-action.</li>
+<li>One SoR logo lock-up in the navbar ("Seeds of Renaissance · Research"), the sidebar file tree off on the home page.</li>
+</ul>
+<p>If you'd rather a stronger look of its own (as collectiveaction.fyi has), say so and I'll do specimen cards for two or three directions before building.</p>
+</div>
+<div>
+<h3>Navigation, proposed</h3>
+<table>
+<tr><th>Link</th><th>Goes to</th></tr>
+<tr><td>Now</td><td>Current projects, with status</td></tr>
+<tr><td>Questions</td><td>The research map (placeholder until 2627)</td></tr>
+<tr><td>Published</td><td>Papers, reports, talks; links to Substack</td></tr>
+<tr><td>About</td><td>Purpose, how we work, history, people</td></tr>
+<tr><td>Join</td><td>Friday call, then membership, then ways to help</td></tr>
+<tr><td>Substack ↗</td><td>sorresearch.substack.com</td></tr>
+</table>
+<p style="font-size:15px;color:var(--ink2)">Existing page URLs stay where they are; the new pages are added beside them.</p>
+</div>
+</div>
+</section>
+
+<section id="decide">
+<h2>Decisions needed</h2>
+<div class="read">
+<div class="q"><b>1. What is the site for?</b>Recommended: the group's home (who we are, what we're on, how to join), sending readers to Substack for writing. Alternative: a quiet reference base only, as the October web LTP framed it.</div>
+<div class="q"><b>2. Which structure?</b>Recommended: A, front door, with the map slot that grows into B.</div>
+<div class="q"><b>3. Which look?</b>Recommended: SoR style for home and Join, research house style for reading pages. Alternative: specimen cards for a look of its own first.</div>
+<div class="q"><b>4. The mood board.</b>Which of these speak to you, which don't, and any research-group sites you like that I should look at?</div>
+<p>With an OK on 1–3, I build on the branch, show you the home page and one inner page in the browser, then merge on your yes.</p>
+</div>
+</section>
+<footer>Brief source: <code>docs/plans/2026-12-13-site-redesign/brief.md</code> in life-itself/research · Beads <code>sorr-4jw</code> · Screenshots of third-party sites taken 13 December 2026 for internal reference.</footer>
+</div>
+</body>
+</html>
