@@ -9,7 +9,7 @@ Anyone can come. The group is open: people from many fields, inside and outside 
 
 Most Fridays at 17:00 European time (11:00 US Eastern), online. Someone brings work in progress, a member or an invited guest, and we think it through together. Normally between five and fifteen people come, and more for special presentations.
 
-Upcoming calls and sign-up are on our [Luma calendar](https://luma.com/lifeitself). Past talks are listed under [research community presentations](posts/research-community-presentations.md).
+Upcoming calls and sign-up are on our [Luma calendar](https://luma.com/lifeitself). Past talks, with recordings, are on our [Talks](posts/research-community-presentations.md) page.
 
 ## Talk with us
 

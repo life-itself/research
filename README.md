@@ -132,6 +132,31 @@ image: /assets/img/site/sun-spoor-1874.jpg
           <figure><img src="/assets/img/people/rufus.jpg" alt="Rufus Pollock" /><figcaption>Rufus Pollock<span>Steward</span></figcaption></figure>
           <figure><img src="/assets/img/people/jonah-wilberg.jpg" alt="Jonah Wilberg" /><figcaption>Jonah Wilberg<span>Steward</span></figcaption></figure>
         </div>
+        <div class="nb-presenters">
+          <p class="nb-label">People who've presented to the group</p>
+          <div class="nb-faces">
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/ronen-tamari.jpg" alt="" loading="lazy" />Ronen Tamari</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/michael-schlaile.jpg" alt="" loading="lazy" />Michael Schlaile</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/brandon-norgaard.jpg" alt="" loading="lazy" />Brandon Nørgaard</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/annick-de-witt.jpg" alt="" loading="lazy" />Annick de Witt</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/simon-grant.jpg" alt="" loading="lazy" />Simon Grant</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/momcilo-mijovic.jpg" alt="" loading="lazy" />Momcilo Mijovic</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/stephen-reid.jpg" alt="" loading="lazy" />Stephen Reid</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/eric-heinis.jpg" alt="" loading="lazy" />Eric Heinis</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/pavel-chvykov.jpg" alt="" loading="lazy" />Pavel Chvykov</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/tom-murray.jpg" alt="" loading="lazy" />Tom Murray</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/gen-zendahl.jpg" alt="" loading="lazy" />Gen Zendahl</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/brendan-graham-dempsey.jpg" alt="" loading="lazy" />Brendan Graham Dempsey</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/valerie-duvauchelle.jpg" alt="" loading="lazy" />Valerie Duvauchelle</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/anna-riedl.jpg" alt="" loading="lazy" />Anna Riedl</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/matthew-mccarthy.jpg" alt="" loading="lazy" />Matthew McCarthy</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/jamie-bristow.jpg" alt="" loading="lazy" />Jamie Bristow</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/nicholas-wilkinson.jpg" alt="" loading="lazy" />Nicholas Wilkinson</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/tom-morgan.jpg" alt="" loading="lazy" />Tom Morgan</a>
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/boaz-feldman.jpg" alt="" loading="lazy" />Boaz Feldman</a>
+          </div>
+          <p class="nb-more"><a href="/posts/research-community-presentations">All talks since 2024</a></p>
+        </div>
       </div>
       <div>
         <h2 class="nb-h2">Since 2016</h2>
