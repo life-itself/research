@@ -9,6 +9,7 @@ New writing goes out on our [Substack](https://sorresearch.substack.com/). This 
 
 The Seeds of Renaissance papers, each on its own page on the SoR site.
 
+- Paper 7: Cultural Evolution and Paradigmatic Change (coming). What drives shifts in cultural paradigms, and why conscious cultural evolution is what this moment needs.
 - [Paper 6: Wisdom and Wanting What's Good](https://seedsofrenaissance.org/papers/wisdom) (2026). Collective wisdom for a time of crisis and renewal.
 - [Paper 5: In Tech We Trust](https://seedsofrenaissance.org/papers/tech) (2026). The god-like authority of technology in the modern age, and what it means to set a wiser course.
 - [Paper 4: Developmental Spaces](https://seedsofrenaissance.org/papers/developmental-spaces) (2025). Cultural incubators for a time of transformation.

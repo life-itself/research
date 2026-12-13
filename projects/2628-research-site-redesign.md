@@ -91,6 +91,8 @@ Out: rewriting the purpose, charter or history; building the map; Substack; the 
 - Pictures: `assets/img/site/` (public domain, from the SoR vision page; `CREDITS.md`), `assets/img/papers/` (SoR covers), `assets/img/people/` (stewards).
 - Local preview: `_preview-home.html`, `_preview-roadmap.html` (git-ignored) wrap the plain pages with `custom.css`; serve the repo root with `python3 -m http.server`.
 
+- 2026-12-13, after a fresh critique of the build: rebased on main and rebuilt "From question to action" on the six branches of the new research map (`/tree`), each with the paper that answers it and what's under way or open; Paper 7 (coming) added; Now merged into that section; purpose band moved up after the papers; Friday calls, Join in and Contribute in one row; sun band darkened for contrast; small red text darkened (#b51914); roadmap columns get picture headers, branch tags and paper covers, and match main's purpose LTP status. Nav: Research map · Roadmap · Papers · Join in · Contribute · About · Substack.
+
 ## Notes for the build
 
 - Voice: drop "para-academic" (the SoR /research brief's voice rules rule it out).

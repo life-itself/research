@@ -1,8 +1,7 @@
 """Draw the home page's question tree as a static SVG with a pen-like, slightly uneven line.
 
 Run: python3 scripts/tree_svg.py [rows] [row_height] > out.svg
-The home page pastes the output inline (Flowershow runs no scripts in Markdown). Placeholder until the
-research map (project 2627) has its own drawing.
+The home page pastes the output inline (Flowershow runs no scripts in Markdown). One branch per row: the six branches of the research map (tree/).
 """
 import random
 import sys
@@ -38,7 +37,4 @@ for i in range(rows):
     y = rh * i + rh / 2
     pts = curve(fork[0], fork[1], W - 4, y, 7)
     paths += stroke(pts, 2.2)
-    if i % 2 == 0:
-        mx, my = pts[4]
-        paths += stroke(curve(mx, my, mx + 26, my + (10 if y > fork[1] else -10), 3), 0.9)
 print(f'<svg viewBox="0 0 {W} {H}" aria-hidden="true" fill="none" stroke="#1b1916" stroke-linecap="round">' + "".join(paths) + "</svg>")
