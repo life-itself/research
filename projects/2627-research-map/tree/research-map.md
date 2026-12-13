@@ -1,8 +1,8 @@
 # Research map: civilisational rebirth
 
 - Is a civilisational rebirth needed, what would it be, and how could it come about?
-  - **Why?** Is the crisis down to the foundations?
-    - What is going wrong, and is it getting worse?
+  - **Why?** What crises do we face? Why is a rebirth needed?
+    - What crises do we face?
     - Roots in views and values, or elsewhere?
     - Is modernity in decline, and something new emerging?
     - What are the worst outcomes, and how likely?
@@ -15,19 +15,18 @@
     - One paradigm or many, and whose?
     - What is wisdom, and who decides?
     - How could it go wrong?
-  - **Culture.** How do cultures change?
-    - Are paradigms and stages real?
-    - ★ Do views and values drive, or follow?
-    - ★ Have small groups ever turned a culture?
-    - How do new views spread?
-    - On purpose, or only lived through?
-  - **People.** How do people change?
+  - **How?** How do new paradigms come about?
     - What is inner development? Can we measure it?
     - What moves it?
     - Can it reach millions, not a few?
     - ★ Does inner growth change how people act?
     - Must inner change come first?
-  - **Path.** How do we get there, starting now?
+    - Are paradigms and stages real?
+    - ★ Do views and values drive, or follow?
+    - ★ Have small groups ever turned a culture?
+    - How do new views spread?
+    - On purpose, or only lived through?
+  - **Path.** How do we get there, starting from here?
     - What are the stepping stones?
     - Where should effort go first?
     - Which spaces and practices develop people?
@@ -35,7 +34,7 @@
     - How do movements for deep change grow?
     - How does it turn into politics and economics?
     - What could go wrong with this approach?
-  - **Share.** How do these ideas land?
+  - **Share.** How do these ideas spread?
     - Why are big visions dismissed as pie in the sky?
     - Which stories, analogies and images carry them?
     - Who are we trying to reach?

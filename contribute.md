@@ -27,6 +27,10 @@ Say hello on a Friday call or the forum, and tell us which one interests you.
 
 Our [question map](question-map.md) lists the questions we care about, and several have no project yet. If you want to take one on, bring it to a Friday call. Members can start a study circle on it; see [how we work](pattern.md).
 
+## Fund the work
+
+We are raising a small fund for a coordinator and modest stipends for contributors. It is held openly on [Open Collective](https://opencollective.com/seeds-of-renaissance-research), where anyone can give and see how the money is spent.
+
 ## Small tasks
 
 We're putting together a list of small, self-contained tasks for newcomers, each with a named person who will receive the result. Until it's ready, ask on a call.

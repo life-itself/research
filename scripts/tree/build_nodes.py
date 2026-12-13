@@ -2,12 +2,12 @@
 """Build the node pages of the Seeds of Renaissance research map.
 
 Generated from the branch drafts in projects/2627-research-map/tree/ (a-why.md ...
-f-share.md) and the claim table in projects/2627-research-map/thesis-and-tree.md.
+e-share.md) and the claim table in projects/2627-research-map/thesis-and-tree.md.
 THE BRANCH FILES ARE THE SOURCE FOR NOW: edit them, not the generated pages.
 
 Writes (relative to the repo root):
-  tree/<id>.md      one page per level-two question (a1 ... f6), 35 pages
-  tree/<letter>.md  one page per branch (a ... f), 6 pages
+  tree/<id>.md      one page per level-two question (a1 ... e6), 35 pages
+  tree/<letter>.md  one page per branch (a ... e), 5 pages
 
 Does not touch tree/index.md or anything else in tree/ (built elsewhere).
 Standard library only. Re-runnable. If a branch file does not parse into the
@@ -31,14 +31,13 @@ BRANCHES = [
     # letter, name, source file, level-two count, expected level-three count
     ("A", "Why", "a-why.md", 5, 29),
     ("B", "What", "b-what.md", 7, 39),
-    ("C", "Culture", "c-culture.md", 5, 29),
-    ("D", "People", "d-people.md", 5, 30),
-    ("E", "Path", "e-path.md", 7, 42),
-    ("F", "Share", "f-share.md", 6, 34),
+    ("C", "How", "c-how.md", 10, 59),
+    ("D", "Path", "d-path.md", 7, 42),
+    ("E", "Share", "e-share.md", 6, 34),
 ]
-STARRED = {"C2", "C3", "D4"}
+STARRED = {"C4", "C7", "C8"}
 STATUSES = ["untouched", "argued", "evidence gathered", "settled for now"]
-VERSION = "Draft v0.2 · 2026-12-13"
+VERSION = "Draft v0.3 · 2026-12-13"
 MARK = r"(?:\(\+\)|★|↳(?: [a-z][a-z ]*)?)"
 TRAIL_MARKS = re.compile(r"(?:^|\s)(" + MARK + r"(?:\s+" + MARK + r")*)\s*$")
 BOX = "│├└─"
@@ -76,7 +75,7 @@ def fix_links(text):
         if full.startswith(".."):
             fail("link leaves the repository: %s" % target)
         # the branch drafts themselves become branch pages
-        m2 = re.match(r"^" + re.escape(SRC_DIR) + r"/([a-f])-[a-z]+\.md$", full)
+        m2 = re.match(r"^" + re.escape(SRC_DIR) + r"/([a-e])-[a-z]+\.md$", full)
         if m2:
             return "[%s](/tree/%s)" % (label, m2.group(1))
         if full.startswith("raw/"):
@@ -126,8 +125,8 @@ def parse_tree(letter, lines, expected_l2):
         stripped = s.lstrip(" " + BOX)
         if not stripped:
             continue
-        m3 = re.match(r"^([A-F]\d+\.\d+) (.*)$", stripped)
-        m2 = re.match(r"^([A-F]\d+) (.*)$", stripped)
+        m3 = re.match(r"^([A-E]\d+\.\d+) (.*)$", stripped)
+        m2 = re.match(r"^([A-E]\d+) (.*)$", stripped)
         if m3:
             cur = {"id": m3.group(1), "level": 3, "parts": [], "marks": []}
             items.append(cur)
@@ -218,7 +217,7 @@ def inline_first(text):
         p = p.strip()
         if not p:
             continue
-        m = re.match(r"^([A-F]\d+\.\d+) \((.*)\)\.?$", p, re.S)
+        m = re.match(r"^([A-E]\d+\.\d+) \((.*)\)\.?$", p, re.S)
         if m:
             out.append("%s: %s." % (m.group(1), m.group(2).rstrip(".")))
         else:
@@ -227,7 +226,7 @@ def inline_first(text):
 
 
 def bold_id(item):
-    return re.sub(r"^([A-F]\d+\.\d+):", r"**\1:**", item)
+    return re.sub(r"^([A-E]\d+\.\d+):", r"**\1:**", item)
 
 
 def parse_blocks(letter, lines):
@@ -342,9 +341,9 @@ def parse_tests(expected):
         rows += 1
         claim = cm.group(1)
         for tok in [t.strip() for t in cells[1].split(",")]:
-            rng = re.match(r"^([A-F])(\d+) to \1(\d+)$", tok)
-            one = re.match(r"^([A-F])(\d+)$", tok)
-            whole = re.match(r"^([A-F])$", tok)
+            rng = re.match(r"^([A-E])(\d+) to \1(\d+)$", tok)
+            one = re.match(r"^([A-E])(\d+)$", tok)
+            whole = re.match(r"^([A-E])$", tok)
             ids = []
             if rng:
                 ids = ["%s%d" % (rng.group(1), n) for n in range(int(rng.group(2)), int(rng.group(3)) + 1)]
@@ -373,11 +372,11 @@ def thesis_l2_wording():
     cur = None
     for ln in m.group(1).splitlines():
         s = ln.lstrip(" " + BOX)
-        mm = re.match(r"^([A-F]\d) (.*)$", s)
+        mm = re.match(r"^([A-E]\d+) (.*)$", s)
         if mm:
             cur = mm.group(1)
             out[cur] = mm.group(2)
-        elif cur and s and not re.match(r"^[A-F]\s", s) and not s.startswith(("(", "↳", "Beside")):
+        elif cur and s and not re.match(r"^[A-E]\s", s) and not s.startswith(("(", "↳", "Beside")):
             out[cur] += " " + s
         else:
             cur = None

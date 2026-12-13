@@ -30,9 +30,9 @@ Part of the [research map](/projects/2627-research-map/thesis-and-tree). Level-t
 
 ### Long-list questions with no home
 
-- "What are the central metaphors of the second renaissance?" and "Can we heal the term utopia?" (group B). Naming questions; they belong in F5.
-- "What has previous utopian thinking tried, and why did it work or not?" (group B, 2016). Fits B7 and E7; see E7.
-- "Which elements of today's institutions would we reuse as we work towards reform?" (call 2024-07-19). Belongs under E6, not B3.
+- "What are the central metaphors of the second renaissance?" and "Can we heal the term utopia?" (group B). Naming questions; they belong in E5.
+- "What has previous utopian thinking tried, and why did it work or not?" (group B, 2016). Fits B7 and D7; see D7.
+- "Which elements of today's institutions would we reuse as we work towards reform?" (call 2024-07-19). Belongs under D6, not B3.
 
 ### Suggested changes to level two
 
@@ -40,6 +40,6 @@ None needed. Two watch points: B3 covers three fields and will need its sub-tree
 
 ---
 
-[← A Why](/tree/a) · [Research map](/tree) · [C Culture →](/tree/c)
+[← A Why](/tree/a) · [Research map](/tree) · [C How →](/tree/c)
 
-*Draft v0.2 · 2026-12-13*
+*Draft v0.3 · 2026-12-13*

@@ -165,15 +165,15 @@ B  WHAT  What would the emerging paradigm, or paradigms,
 - **Status:** untouched as research. The papers admit the risk ("it will meet its downfall") but offer no cases or guards.
 - **What is known:**
   - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), section 11 opening, and section 12 on the Integral movement.
-  - Call notes, 15 March 2024 (a movement can fail by being ignored or adopted too loosely): [2024 Q1](https://github.com/orgs/life-itself/discussions/962). See also E7.
+  - Call notes, 15 March 2024 (a movement can fail by being ignored or adopted too loosely): [2024 Q1](https://github.com/orgs/life-itself/discussions/962). See also D7.
 - **Good first questions:**
   - B7.2: list five ideologies that began as liberation and ended as coercion, and note the step where each turned.
 
 ## Long-list questions with no home
 
-- "What are the central metaphors of the second renaissance?" and "Can we heal the term utopia?" (group B). Naming questions; they belong in F5.
-- "What has previous utopian thinking tried, and why did it work or not?" (group B, 2016). Fits B7 and E7; see E7.
-- "Which elements of today's institutions would we reuse as we work towards reform?" (call 2024-07-19). Belongs under E6, not B3.
+- "What are the central metaphors of the second renaissance?" and "Can we heal the term utopia?" (group B). Naming questions; they belong in E5.
+- "What has previous utopian thinking tried, and why did it work or not?" (group B, 2016). Fits B7 and D7; see D7.
+- "Which elements of today's institutions would we reuse as we work towards reform?" (call 2024-07-19). Belongs under D6, not B3.
 
 ## Suggested changes to level two
 

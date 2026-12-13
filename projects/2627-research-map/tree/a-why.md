@@ -11,10 +11,10 @@ Part of the [research map](../thesis-and-tree.md) (Beads `sorr-0mu.6`). Level-tw
 ## The tree
 
 ```
-A  WHY  Is this civilisation in a crisis that goes down
-        to its foundations?
- ├─ A1 What is going wrong, is it getting worse, and how
- │     are the crises linked?
+A  WHY  What crises do we face, and why is a civilisational
+        rebirth needed?
+ ├─ A1 What crises do we face, are they getting worse,
+ │     and how are they linked?
  │     ├─ A1.1 Which crises count, and which do we leave out?
  │     ├─ A1.2 What is the evidence that the foundations are
  │     │       cracking, not just the surface?
@@ -82,7 +82,7 @@ A  WHY  Is this civilisation in a crisis that goes down
 
 ## Level-two nodes
 
-### A1 What is going wrong, is it getting worse, and how are the crises linked?
+### A1 What crises do we face, are they getting worse, and how are they linked?
 
 - **Status:** argued. The first white paper and the metacrisis paper set out the crises and their links. Nobody has checked the trends against data, and A1.3 (are things getting worse?) is the weak point.
 - **What is known:**
@@ -144,11 +144,11 @@ A  WHY  Is this civilisation in a crisis that goes down
 
 ## Long-list questions with no home
 
-- "What is holding us back from creating a powerful vision for our future?" (group C, 2019). Fits A2 and F1 equally; no node asks it directly.
-- "What does it mean for an organization to be responding to the polycrisis?" (group C, from the polycrisis mapping report). About the response, so closer to E5.
+- "What is holding us back from creating a powerful vision for our future?" (group C, 2019). Fits A2 and E1 equally; no node asks it directly.
+- "What does it mean for an organization to be responding to the polycrisis?" (group C, from the polycrisis mapping report). About the response, so closer to D5.
 - "What is the evidence on addictive / distracting tech?", "How many people can the earth support?" and "Organic vs conventional food: what is the evidence?" (group C and L, 2016). Single-issue questions; they would sit as detail under A1.1 if it becomes a list of crises.
 - "Why us (versus other species)? Why the west?", "Why do we have patriarchy?" and "Why has every known human society had religion?" (group I). General culture questions; they bear on A2.2 (human nature) but settle nothing there.
-- "How can everyday people have language around the metacrisis that creates solidarity?" (call 2024-01-12, room 3). Belongs in F.
+- "How can everyday people have language around the metacrisis that creates solidarity?" (call 2024-01-12, room 3). Belongs in E.
 - "What is the impact on people of the culture of individualistic capitalism?" (group C, 2016). Fits A1.4 and A2.4, but is its own research question.
 
 ## Suggested changes to level two

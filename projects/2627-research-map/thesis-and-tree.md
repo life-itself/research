@@ -13,30 +13,32 @@ Draft for Rufus and David to review. It is the first piece of the [research map]
 
 **Words.** We say *civilisational rebirth*: a deep shift in culture and worldview, on the scale of the first Renaissance. It is the same thing the white papers call a second renaissance. Seeds of Renaissance (SoR) is the community working towards it; its research group is run by a small team of stewards.
 
+**Changed 2026-12-13 (v0.3): five branches, not six.** Rufus: how new paradigms come about is the real question, and how people change and how cultures change are its two halves. So the old C (culture) and D (people) are now one branch, C How, with people first: old D1 to D5 are C1 to C5, and old C1 to C5 are C6 to C10. Path moves from E to D and Share from F to E. Branch A now names crises up front ("What crises do we face, and why is a civilisational rebirth needed?"), because crisis is the word people respond to; A1 is reworded to match. No question was added or dropped: still 35 at level two and 203 at level three.
+
 ## 1. The top, at a glance
 
-![The top of the research map: the root question and six branches: why, what, culture, people, path, share](tree/research-map-top.png)
+![The top of the research map: the root question and five branches: why, what, how, path, share](tree/research-map-top.png)
 
 ```
 Is a civilisational rebirth needed, what would it be,
 and how could it come about?
  │
- ├─ A  WHY      Is this civilisation in a crisis that goes
- │              down to its foundations?
- ├─ B  WHAT     What would the emerging paradigm,
- │              or paradigms, look like?
- ├─ C  CULTURE  How do cultures change?
- ├─ D  PEOPLE   How do people change?
- ├─ E  PATH     What is the path from here to the emerging
- │              paradigm, starting now?
- └─ F  SHARE    How do we share these ideas so that they land?
+ ├─ A  WHY    What crises do we face, and why is a
+ │            civilisational rebirth needed?
+ ├─ B  WHAT   What would the emerging paradigm,
+ │            or paradigms, look like?
+ ├─ C  HOW    How do new civilisational paradigms come about?
+ ├─ D  PATH   What is the path from where we are to the
+ │            emerging paradigm?
+ └─ E  SHARE  How do we share these ideas so that they
+              spread and land?
 
  Beside the tree: a parking lot for questions with no place yet.
 ```
 
 ## 2. The full tree, two levels
 
-[![The research map drawn as a tree: the root question on the left, six coloured branches, 35 questions](tree/research-map.png)](tree/research-map.svg)
+[![The research map drawn as a tree: the root question on the left, five coloured branches, 35 questions](tree/research-map.png)](tree/research-map.svg)
 
 The picture uses shortened wording ([source](tree/research-map.md)); the full wording is below.
 
@@ -46,10 +48,10 @@ Letters and numbers are node ids. ★ marks the questions most else hangs on.
 Is a civilisational rebirth needed, what would it be,
 and how could it come about?
  │
- ├─ A  WHY   Is this civilisation in a crisis that goes down
- │           to its foundations?
- │     ├─ A1 What is going wrong, is it getting worse,
- │     │     and how are the crises linked?
+ ├─ A  WHY   What crises do we face, and why is a
+ │           civilisational rebirth needed?
+ │     ├─ A1 What crises do we face, are they getting worse,
+ │     │     and how are they linked?
  │     ├─ A2 Do the crises share roots in views and values, or in
  │     │     human nature, bad incentives or something else?
  │     ├─ A3 Where are we in the transition: is modernity in
@@ -79,65 +81,64 @@ and how could it come about?
  │     └─ B7 How could a new paradigm itself go wrong,
  │           and what would guard against it?
  │
- ├─ C  CULTURE  How do cultures change?
- │     ├─ C1 How do cultures change over time? Are "paradigms"
+ ├─ C  HOW   How do new civilisational paradigms come about?
+ │     ├─ C1 What is inner development in a person?
+ │     │     Are there stages, and can we measure it?
+ │     ├─ C2 What moves it: practice, relationships,
+ │     │     the surrounding culture, hardship?
+ │     ├─ C3 How far and how fast can adults change, and can it
+ │     │     reach millions, not only a well-off few?
+ │     ├─ C4 Does inner growth change how people act on shared
+ │     │     problems, not just how they feel?               ★
+ │     ├─ C5 Does inner change in people have to come before
+ │     │     lasting change in groups and institutions?
+ │     ├─ C6 How do cultures change over time? Are "paradigms"
  │     │     and "stages" real, or stories told afterwards?
  │     │     ↳ casebook: in past shifts (the first Renaissance,
  │     │       the Axial Age, the end of slavery), what moved
  │     │       first, how long did it take, what did it cost,
  │     │       and did collapse have to come first?
- │     ├─ C2 Do views and values drive change in technology,
+ │     ├─ C7 Do views and values drive change in technology,
  │     │     economy and institutions, or mostly follow it?  ★
- │     ├─ C3 Have small committed groups ever turned a whole
+ │     ├─ C8 Have small committed groups ever turned a whole
  │     │     culture, and how often do they fail or fade?    ★
- │     ├─ C4 How do new views spread, and why does telling
+ │     ├─ C9 How do new views spread, and why does telling
  │     │     people rarely change their minds?
- │     └─ C5 Can a shift in culture be brought about on purpose,
- │           or only lived through?
+ │     └─ C10 Can a shift in culture be brought about on purpose,
+ │            or only lived through?
  │
- ├─ D  PEOPLE  How do people change?
- │     ├─ D1 What is inner development in a person?
- │     │     Are there stages, and can we measure it?
- │     ├─ D2 What moves it: practice, relationships,
- │     │     the surrounding culture, hardship?
- │     ├─ D3 How far and how fast can adults change, and can it
- │     │     reach millions, not only a well-off few?
- │     ├─ D4 Does inner growth change how people act on shared
- │     │     problems, not just how they feel?               ★
- │     └─ D5 Does inner change in people have to come before
- │           lasting change in groups and institutions?
- │
- ├─ E  PATH  What is the path from here to the emerging
- │           paradigm, starting now?
- │     ├─ E1 What are the stepping stones from here, and what
+ ├─ D  PATH  What is the path from where we are to the
+ │           emerging paradigm?
+ │     ├─ D1 What are the stepping stones from here, and what
  │     │     is worth doing if breakdown comes first?
- │     ├─ E2 Where should effort go first: small committed
+ │     ├─ D2 Where should effort go first: small committed
  │     │     groups, a movement, institutions, or elsewhere?
- │     ├─ E3 Which spaces, communities and practices develop
+ │     ├─ D3 Which spaces, communities and practices develop
  │     │     people, and last?
- │     ├─ E4 How do groups think and decide well?
+ │     ├─ D4 How do groups think and decide well?
  │     │     ↳ sub-tree: thinking well together
- │     ├─ E5 How do movements for deep change grow, who is
+ │     ├─ D5 How do movements for deep change grow, who is
  │     │     already in the field, and why is it still small?
- │     ├─ E6 How does a new paradigm turn into politics, economics
+ │     ├─ D6 How does a new paradigm turn into politics, economics
  │     │     and governance of technology? Who loses, and how
  │     │     will power respond?
- │     └─ E7 What could go wrong with this approach, and what went
+ │     └─ D7 What could go wrong with this approach, and what went
  │           wrong for earlier attempts (Integral, communes,
  │           utopias, charismatic leaders)?
  │
- └─ F  SHARE  How do we share these ideas so that they land?
-       ├─ F1 Why do big visions get dismissed as pie in the sky
+ └─ E  SHARE  How do we share these ideas so that they
+              spread and land?
+       ├─ E1 Why do big visions get dismissed as pie in the sky
        │     or too far off, and what answers that?
-       ├─ F2 Which stories, analogies and images carry
+       ├─ E2 Which stories, analogies and images carry
        │     these ideas?
-       ├─ F3 Who are we trying to reach, and what does each
+       ├─ E3 Who are we trying to reach, and what does each
        │     of them need to hear?
-       ├─ F4 Which forms work beyond papers: story, art, talks,
+       ├─ E4 Which forms work beyond papers: story, art, talks,
        │     courses, film?
-       ├─ F5 What do we call it? Which names and metaphors help,
+       ├─ E5 What do we call it? Which names and metaphors help,
        │     and which get in the way?
-       └─ F6 How do we tell that it has landed?
+       └─ E6 How do we tell that it has landed?
 
  Beside the tree:
  · PARKING LOT  questions with no place yet (section 5)
@@ -146,23 +147,23 @@ and how could it come about?
 
 ### Notes on the shape
 
-- **Why, what, three kinds of how, and share.** A and B are the charter's why and what. The charter's how is split in three: how cultures change (C), how people change (D), and the path from here (E). C and D ask how change works in general, from history and science; E asks what follows for us. F is new: how to share all this so that it lands.
-- **C and D are separate on purpose.** How cultures change (Rufus's working name: cultural genetics) and how people change (ontogenetics) are different questions with different evidence. They interlock: people change partly by copying the culture around them (D2), and whether changed people are what changes a culture is D5.
-- **E is a path, not a to-do list.** It runs from what to do now through stepping stones to the emerging paradigm. A big vision with no visible route gets written off as impractical (a point Roberto Unger makes), so E1 asks for the stepping stones.
-- **F is its own research.** Research writing is abstract. People often hear these ideas as pie in the sky, too visionary or not relevant to now. How to tell the story, with which analogies, to whom and in what form, is a question to study and not only a job to do. F draws on C4 (how new views spread) and feeds every other branch.
-- **Three questions carry most weight.** C2: do views and values drive the rest, or mostly follow? If they follow, we are pulling the wrong lever. C3: have small groups ever turned a culture, counting the failures as well as the famous wins? D4: does inner growth change how people act, or only how they feel? If only the second, it is good in itself but not a route. All three have been argued more than tested, and E2 (where to put effort) hangs on them.
-- **Room for doubt in every branch.** Each branch holds the strongest objection to our own view: reform is enough (A5), it is incentives not culture (A2), stages are stories told afterwards (C1), culture follows technology (C2), communities mostly fail (C3, E7), inner work is a way to avoid politics (D4), culture moves in centuries and the risks in decades (E1), whose renaissance is it (B5).
-- **Depth by nesting.** No tree goes past three levels. Where a node needs more, it points to its own tree (marked ↳). Two exist already: [thinking well together](../2626-thinking-well-together/question-tree.md) under E4 and the [AI risk tree](../2625-ai-sensemaking-group/pdoom-tree.md) under A4. Likely next: the casebook of past shifts (C1), future systems (B3), wisdom (B6), maps of development (D1), communities (E3), the field (E5).
+- **Why, what, how, path and share.** A and B are the charter's why and what. C is the charter's how, asked in general: how new paradigms come about, going by history and science. D asks what follows for us: the path from here. E is how to share all this so that it spreads and lands.
+- **C has two halves, people first.** How people change (C1 to C5; Rufus's working name: ontogenetics) and how cultures change (C6 to C10; cultural genetics) are different questions with different evidence, and until v0.3 they were separate branches. They are one branch now because together they answer one question, how paradigms change, which is the key question of the map. They interlock: people change partly by copying the culture around them (C2), and whether changed people are what changes a culture is C5.
+- **D is a path, not a to-do list.** It runs from what to do now through stepping stones to the emerging paradigm. A big vision with no visible route gets written off as impractical (a point Roberto Unger makes), so D1 asks for the stepping stones.
+- **E is its own research.** Research writing is abstract. People often hear these ideas as pie in the sky, too visionary or not relevant to now. How to tell the story, with which analogies, to whom and in what form, is a question to study and not only a job to do. E draws on C9 (how new views spread) and feeds every other branch.
+- **Three questions carry most weight.** C4: does inner growth change how people act, or only how they feel? If only the second, it is good in itself but not a route. C7: do views and values drive the rest, or mostly follow? If they follow, we are pulling the wrong lever. C8: have small groups ever turned a culture, counting the failures as well as the famous wins? All three have been argued more than tested, and D2 (where to put effort) hangs on them.
+- **Room for doubt in every branch.** Each branch holds the strongest objection to our own view: reform is enough (A5), it is incentives not culture (A2), stages are stories told afterwards (C6), culture follows technology (C7), communities mostly fail (C8, D7), inner work is a way to avoid politics (C4), culture moves in centuries and the risks in decades (D1), whose renaissance is it (B5).
+- **Depth by nesting.** No tree goes past three levels. Where a node needs more, it points to its own tree (marked ↳). Two exist already: [thinking well together](../2626-thinking-well-together/question-tree.md) under D4 and the [AI risk tree](../2625-ai-sensemaking-group/pdoom-tree.md) under A4. Likely next: the casebook of past shifts (C6), future systems (B3), wisdom (B6), maps of development (C1), communities (D3), the field (D5).
 - **Compound questions split at level three.** Many level-two nodes hold two or three questions on purpose, to keep this view to two levels. Each part becomes a sub-question: A1 splits into what the crises are, whether they are getting worse, and how they are linked.
-- **Some nodes already have a lot behind them.** A2 and C2 are the subject of the [From Polycrisis to Metacrisis](../../publications/polycrisis-to-metacrisis-white-paper.md) paper and of the collective action course: the model of four causes (culture, structures or institutions, technology, environment) and how they interweave. They start at "argued", with that work as what is known.
+- **Some nodes already have a lot behind them.** A2 and C7 are the subject of the [From Polycrisis to Metacrisis](../../publications/polycrisis-to-metacrisis-white-paper.md) paper and of the collective action course: the model of four causes (culture, structures or institutions, technology, environment) and how they interweave. They start at "argued", with that work as what is known.
 - **Not exclusive.** Some questions belong in two places (AI sits under A4 and B3). They live in one place and are linked from the other with "see also".
 
 ### Compared with an independent second tree
 
 A second agent built a tree from scratch without seeing this one, and was asked for a different cut. Its tree is [here](tree-alternative.md). It cut by the chain of claims: six links that must each hold for the thesis to stand (trouble, root, precedent, destination, growth, route).
 
-- **Kept from this tree:** open questions at the top, and culture and people as separate branches. The chain's top level is six yes-or-no claims, which is close to a thesis tree, and it hides loops (inner and outer shaping each other) and scatters themes like AI and wisdom.
-- **Taken from the second tree:** its sharper questions and its habit of putting the rival answer inside the question. A1 (is it getting worse), A2 (human nature and incentives), A5 (where has reform worked), B2 (what to keep from modernity), B7, C1 (are stages real), C3 (the base rate), C4, D3 (millions, not a few), D4, E6 (who loses), the second half of E1, the casebook questions, and the method list are from it. Two of the three starred questions changed as a result.
+- **Kept from this tree:** open questions at the top, and culture and people as separate sets of questions (separate branches then; since v0.3 the two halves of C). The chain's top level is six yes-or-no claims, which is close to a thesis tree, and it hides loops (inner and outer shaping each other) and scatters themes like AI and wisdom.
+- **Taken from the second tree:** its sharper questions and its habit of putting the rival answer inside the question. A1 (is it getting worse), A2 (human nature and incentives), A5 (where has reform worked), B2 (what to keep from modernity), B7, C6 (are stages real), C8 (the base rate), C9, C3 (millions, not a few), C4, D6 (who loses), the second half of D1, the casebook questions, and the method list are from it. Two of the three starred questions changed as a result.
 - **The chain is still useful** as a third view: an ordered check of what must be true, for deciding what to research first.
 
 ### How this lines up with earlier maps
@@ -171,10 +172,9 @@ A second agent built a tree from scratch without seeing this one, and was asked 
 |---|---|---|
 | A Why | 1 | Polycrisis |
 | B What | 2, part of 8 | Future systems design: institutional design, digital policy, Web3, AI |
-| C Culture | 3, 4 | Ontology and culturology: cultural evolution, ontological politics |
-| D People | 4, 5 | Ontology and culturology: contemplative science |
-| E Path | 6, 7, 8, 9 | Movement building: developmental spaces, ecosystem mapping, metamodern; also conscious collectives, collective intelligence |
-| F Share | part of 9 | none |
+| C How | 3, 4, 5 | Ontology and culturology: cultural evolution, ontological politics, contemplative science |
+| D Path | 6, 7, 8, 9 | Movement building: developmental spaces, ecosystem mapping, metamodern; also conscious collectives, collective intelligence |
+| E Share | part of 9 | none |
 
 The circles are a second view of the same questions, grouped by theme. They can be redrawn from the nodes' tags once the nodes exist.
 
@@ -186,19 +186,18 @@ First drafts, made by AI on 2026-12-13 from the long list of about 300 questions
 |---|---|---|
 | A Why | [a-why.md](tree/a-why.md) | 29 |
 | B What | [b-what.md](tree/b-what.md) | 39 |
-| C Culture | [c-culture.md](tree/c-culture.md) | 29 |
-| D People | [d-people.md](tree/d-people.md) | 30 |
-| E Path | [e-path.md](tree/e-path.md) | 42 |
-| F Share | [f-share.md](tree/f-share.md) | 34 |
+| C How | [c-how.md](tree/c-how.md) | 59 (30 on people, 29 on cultures) |
+| D Path | [d-path.md](tree/d-path.md) | 42 |
+| E Share | [e-share.md](tree/e-share.md) | 34 |
 
 Across the 35 level-two questions: 20 are argued (we hold a view, untested), 11 are untouched, 4 have some evidence gathered, none is settled.
 
 Links between branches found while drafting:
 
-- **One casebook of past shifts** should serve C1, C2, C3 and C5, which all need the same cases.
-- **C4 and F:** C4 studies how views spread in general; F is about sharing our own. They point to each other.
-- **D5 and C2** ask one question at two scales: do people change first, or structures?
-- **Spiritual development** sits between D1 and B4; which holds it is undecided.
+- **One casebook of past shifts** should serve C6, C7, C8 and C10, which all need the same cases.
+- **C9 and E:** C9 studies how views spread in general; E is about sharing our own. They point to each other.
+- **C5 and C7** ask one question at two scales: do people change first, or structures?
+- **Spiritual development** sits between C1 and B4; which holds it is undecided.
 - **A4** holds both the odds of breakdown and AI; AI may need its own node if that work grows. **B3** (institutions, economy, technology) will need a sub-tree early.
 
 ## 3. Our current answers, as claims
@@ -221,13 +220,13 @@ Which questions test which claim:
 | Claim | Tested by |
 |---|---|
 | T1 Crisis | A1, A4 |
-| T2 Roots | A2, A5, C2 |
-| T3 Paradigms change | A3, C1 |
-| T4 We can take part | A3, C5 |
+| T2 Roots | A2, A5, C7 |
+| T3 Paradigms change | A3, C6 |
+| T4 We can take part | A3, C10 |
 | T5 What it is | B1 to B7 |
-| T6 Pockets first | C3, C4, E2, E3, E5, F |
-| T7 Inner is foundational | D1 to D5, E3, E4 |
-| T8 Depth before scale | E1, E2, E6, E7 |
+| T6 Pockets first | C8, C9, D2, D3, D5, E |
+| T7 Inner is foundational | C1 to C5, D3, D4 |
+| T8 Depth before scale | D1, D2, D6, D7 |
 
 ## 4. What each node shows
 
@@ -267,7 +266,7 @@ Questions that come up a lot and have no settled place yet. Anyone can add one. 
 - Is postmodernity really a stage of its own? (Rufus has a view to write up.)
 - Is metamodern distinct from postmodern, or a late form of it?
 - Is postmodernity itself the emerging paradigm?
-- What is Integral's standing now, and what do we take from it? (A first home: E7.1.)
+- What is Integral's standing now, and what do we take from it? (A first home: D7.1.)
 - How should we respond to AI now? (The tree asks how bad it could be, under A4, and what good technology looks like, under B3, but not what to do this year.)
 - What should Seeds of Renaissance itself do? (Answered in the SoR strategy, not on this map.)
 
@@ -281,7 +280,7 @@ Questions about how we do the research, not about the world.
 
 ## 6. Open points for review
 
-1. Six top branches (Rufus, 2026-12-13: not too many). Is the new share branch (F) cut the right way?
-2. Are the three starred questions (C2, C3, D4) the right ones to put first?
-3. Is anything in T1 to T8 not what we think, or missing? In particular T7: the papers say inner development is foundational; "inner leads" is left as an open question (D5).
+1. Five top branches since v0.3 (Rufus, 2026-12-13; it was six). Is the share branch (E) cut the right way, and does C read well as one list of ten?
+2. Are the three starred questions (C4, C7, C8) the right ones to put first?
+3. Is anything in T1 to T8 not what we think, or missing? In particular T7: the papers say inner development is foundational; "inner leads" is left as an open question (C5).
 4. Are there areas with no home here apart from the parking lot?

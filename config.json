@@ -71,5 +71,39 @@
   ],
   "showSidebar": false,
   "showEditLink": true,
-  "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>"
+  "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>",
+  "redirects": [
+    {
+      "from": "/tree/f",
+      "to": "/tree/e"
+    },
+    {
+      "from": "/tree/f1",
+      "to": "/tree/e1"
+    },
+    {
+      "from": "/tree/f2",
+      "to": "/tree/e2"
+    },
+    {
+      "from": "/tree/f3",
+      "to": "/tree/e3"
+    },
+    {
+      "from": "/tree/f4",
+      "to": "/tree/e4"
+    },
+    {
+      "from": "/tree/f5",
+      "to": "/tree/e5"
+    },
+    {
+      "from": "/tree/f6",
+      "to": "/tree/e6"
+    },
+    {
+      "from": "/tree/e7",
+      "to": "/tree/d7"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 ---
-title: "Is this civilisation in a crisis that goes down to its foundations?"
+title: "What crises do we face, and why is a civilisational rebirth needed?"
 id: A
-description: "Research map branch A, Why: Is this civilisation in a crisis that goes down to its foundations?"
+description: "Research map branch A, Why: What crises do we face, and why is a civilisational rebirth needed?"
 created: 2026-12-13
 syntaxMode: md
 ---
@@ -12,7 +12,7 @@ syntaxMode: md
 
 | ID | Question | Status | Sub-questions |
 |---|---|---|---|
-| [A1](/tree/a1) | What is going wrong, is it getting worse, and how are the crises linked? | argued | 6 |
+| [A1](/tree/a1) | What crises do we face, are they getting worse, and how are they linked? | argued | 6 |
 | [A2](/tree/a2) | Do the crises share roots in views and values, or in human nature, bad incentives or something else? | argued | 6 |
 | [A3](/tree/a3) | Where are we in the transition: is modernity in decline, and is something new emerging? | argued | 5 |
 | [A4](/tree/a4) | What are the worst outcomes, and how likely are they? | argued | 6 |
@@ -28,11 +28,11 @@ Part of the [research map](/projects/2627-research-map/thesis-and-tree). Level-t
 
 ### Long-list questions with no home
 
-- "What is holding us back from creating a powerful vision for our future?" (group C, 2019). Fits A2 and F1 equally; no node asks it directly.
-- "What does it mean for an organization to be responding to the polycrisis?" (group C, from the polycrisis mapping report). About the response, so closer to E5.
+- "What is holding us back from creating a powerful vision for our future?" (group C, 2019). Fits A2 and E1 equally; no node asks it directly.
+- "What does it mean for an organization to be responding to the polycrisis?" (group C, from the polycrisis mapping report). About the response, so closer to D5.
 - "What is the evidence on addictive / distracting tech?", "How many people can the earth support?" and "Organic vs conventional food: what is the evidence?" (group C and L, 2016). Single-issue questions; they would sit as detail under A1.1 if it becomes a list of crises.
 - "Why us (versus other species)? Why the west?", "Why do we have patriarchy?" and "Why has every known human society had religion?" (group I). General culture questions; they bear on A2.2 (human nature) but settle nothing there.
-- "How can everyday people have language around the metacrisis that creates solidarity?" (call 2024-01-12, room 3). Belongs in F.
+- "How can everyday people have language around the metacrisis that creates solidarity?" (call 2024-01-12, room 3). Belongs in E.
 - "What is the impact on people of the culture of individualistic capitalism?" (group C, 2016). Fits A1.4 and A2.4, but is its own research question.
 
 ### Suggested changes to level two
@@ -43,4 +43,4 @@ None needed. One watch point: A4 holds two jobs, the odds of breakdown (A4.1 to 
 
 [Research map](/tree) · [B What →](/tree/b)
 
-*Draft v0.2 · 2026-12-13*
+*Draft v0.3 · 2026-12-13*

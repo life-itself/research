@@ -1,8 +1,8 @@
 # Research map: civilisational rebirth
 
 - Is a civilisational rebirth needed, what would it be, and how could it come about?
-  - **[Why?](/tree/a)** Is the crisis down to the foundations?
-    - [What is going wrong, and is it getting worse?](/tree/a1)
+  - **[Why?](/tree/a)** What crises do we face? Why is a rebirth needed?
+    - [What crises do we face?](/tree/a1)
     - [Roots in views and values, or elsewhere?](/tree/a2)
     - [Is modernity in decline, and something new emerging?](/tree/a3)
     - [What are the worst outcomes, and how likely?](/tree/a4)
@@ -15,30 +15,29 @@
     - [One paradigm or many, and whose?](/tree/b5)
     - [What is wisdom, and who decides?](/tree/b6)
     - [How could it go wrong?](/tree/b7)
-  - **[Culture.](/tree/c)** How do cultures change?
-    - [Are paradigms and stages real?](/tree/c1)
-    - [★ Do views and values drive, or follow?](/tree/c2)
-    - [★ Have small groups ever turned a culture?](/tree/c3)
-    - [How do new views spread?](/tree/c4)
-    - [On purpose, or only lived through?](/tree/c5)
-  - **[People.](/tree/d)** How do people change?
-    - [What is inner development? Can we measure it?](/tree/d1)
-    - [What moves it?](/tree/d2)
-    - [Can it reach millions, not a few?](/tree/d3)
-    - [★ Does inner growth change how people act?](/tree/d4)
-    - [Must inner change come first?](/tree/d5)
-  - **[Path.](/tree/e)** How do we get there, starting now?
-    - [What are the stepping stones?](/tree/e1)
-    - [Where should effort go first?](/tree/e2)
-    - [Which spaces and practices develop people?](/tree/e3)
-    - [How do groups think and decide well?](/tree/e4)
-    - [How do movements for deep change grow?](/tree/e5)
-    - [How does it turn into politics and economics?](/tree/e6)
-    - [What could go wrong with this approach?](/tree/e7)
-  - **[Share.](/tree/f)** How do these ideas land?
-    - [Why are big visions dismissed as pie in the sky?](/tree/f1)
-    - [Which stories, analogies and images carry them?](/tree/f2)
-    - [Who are we trying to reach?](/tree/f3)
-    - [Which forms work beyond papers?](/tree/f4)
-    - [Which names and metaphors help?](/tree/f5)
-    - [How do we tell it has landed?](/tree/f6)
+  - **[How?](/tree/c)** How do new paradigms come about?
+    - [What is inner development? Can we measure it?](/tree/c1)
+    - [What moves it?](/tree/c2)
+    - [Can it reach millions, not a few?](/tree/c3)
+    - [★ Does inner growth change how people act?](/tree/c4)
+    - [Must inner change come first?](/tree/c5)
+    - [Are paradigms and stages real?](/tree/c6)
+    - [★ Do views and values drive, or follow?](/tree/c7)
+    - [★ Have small groups ever turned a culture?](/tree/c8)
+    - [How do new views spread?](/tree/c9)
+    - [On purpose, or only lived through?](/tree/c10)
+  - **[Path.](/tree/d)** How do we get there, starting from here?
+    - [What are the stepping stones?](/tree/d1)
+    - [Where should effort go first?](/tree/d2)
+    - [Which spaces and practices develop people?](/tree/d3)
+    - [How do groups think and decide well?](/tree/d4)
+    - [How do movements for deep change grow?](/tree/d5)
+    - [How does it turn into politics and economics?](/tree/d6)
+    - [What could go wrong with this approach?](/tree/d7)
+  - **[Share.](/tree/e)** How do these ideas spread?
+    - [Why are big visions dismissed as pie in the sky?](/tree/e1)
+    - [Which stories, analogies and images carry them?](/tree/e2)
+    - [Who are we trying to reach?](/tree/e3)
+    - [Which forms work beyond papers?](/tree/e4)
+    - [Which names and metaphors help?](/tree/e5)
+    - [How do we tell it has landed?](/tree/e6)
