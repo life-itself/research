@@ -329,16 +329,19 @@ a.kb-card:hover { border-color: var(--ink-3); }
 .rmap-in { max-width: 1320px; margin: 0 auto; padding: 0 32px; }
 .rmap p.rmap-label { font-family: var(--rmap-mono); font-size: 12.5px; letter-spacing: 0.02em; color: var(--rmap-muted); margin-bottom: 18px; }
 
-/* Hero: title on the left, the one-level tree on the right */
-.rmap-hero { padding: 56px 0 64px; }
-.rmap-split { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); gap: 56px; align-items: center; }
-.rmap-split > * { min-width: 0; }
+/* Hero: a compact title row, then the whole map (35 questions) at full width */
+.rmap-hero { padding: 40px 0 56px; }
+.rmap-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 56px; align-items: end; margin-bottom: 24px; }
+.rmap-head .rmap-h1 { margin-bottom: 0 !important; }
+.rmap-map { max-width: 1180px; margin: 0 auto; }
+.rmap p.rmap-scroll { display: none; font-family: var(--rmap-mono); font-size: 12.5px; color: var(--rmap-muted); margin-top: 8px; }
 .rmap .rmap-h1 { display: block; font-family: var(--font-heading); font-weight: 500; font-size: clamp(38px, 4vw, 64px); letter-spacing: -0.015em; line-height: 1.04; margin: 0 0 20px; }
 .rmap p.rmap-lede { font-size: 21px; line-height: 1.5; color: var(--rmap-muted); max-width: 30ch; text-wrap: pretty; }
-.rmap-hero-map { max-width: 780px; }
-.rmap .tr-figure { --tr-accent: var(--rmap-accent); }
-.rmap .tr-figure svg text { font-family: var(--rmap-plex); }
-.rmap .tr-figure svg a.tr-link, .rmap .tr-figure svg a.tr-link * { text-decoration: none !important; }
+.tr-figure { --tr-accent: #327e09; }
+.tr-figure svg text, .rmap-phone svg text { font-family: "IBM Plex Sans", system-ui, sans-serif; }
+.tr-figure svg a.tr-link, .tr-figure svg a.tr-link *, .rmap-phone svg a.tr-link, .rmap-phone svg a.tr-link * { text-decoration: none !important; }
+/* Phones: no draw-in anywhere; trees are drawn still */
+@media (max-width: 640px) { .tr-anim text, .tr-anim .tr-f { animation: none !important; opacity: 1 !important; } .tr-anim path { animation: none !important; stroke-dasharray: none !important; stroke-dashoffset: 0 !important; } }
 
 /* tree-render share kit (copied; keep in step with skills/tree-render/share/tree-share.css) */
 /* tree-share.css: the figure, the credit row (logos + share icon) and the share menu. Theme with the variables. */
@@ -373,11 +376,9 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
 @media (max-width: 640px) { .tr-share-menu { left: auto; right: -8px; transform: none; } }
 
 /* Phones only: the drawing from the root's dot, with the question as text above it (built in build_tree_page.py) */
-.rmap-phone { display: none; margin-top: 28px; }
-.rmap p.rmap-phone-q { font-family: var(--rmap-plex); font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0 0 4px; text-wrap: balance; }
+.rmap-phone { display: none; margin-top: 20px; }
+.rmap-phone p.rmap-phone-q { font: 600 19px/1.35 "IBM Plex Sans", system-ui, sans-serif; color: #1a1a1a; margin: 0 0 4px; text-wrap: balance; }
 .rmap-phone svg { display: block; width: 100%; height: auto; }
-.rmap-phone svg text { font-family: var(--rmap-plex); }
-.rmap-phone svg a.tr-link, .rmap-phone svg a.tr-link * { text-decoration: none !important; }
 
 /* Below the map: the six branches with their full questions */
 .rmap-branches { border-bottom: 0; }
@@ -397,7 +398,7 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
 .rmap p.rmap-more a:hover { text-decoration: underline; }
 
 @media (max-width: 1000px) {
-  .rmap-split { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .rmap-head { grid-template-columns: minmax(0, 1fr); }
   .rmap p.rmap-lede { max-width: 48ch; }
   .rmap-band { padding: 48px 0; }
 }
@@ -405,12 +406,15 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .rmap { font-size: 16.5px; }
   .rmap-in { padding: 0 16px; }
   .rmap-hero { padding: 32px 0 40px; }
-  .rmap-hero-map { display: none; }   /* the full drawing's labels drop to about 7px: the cropped .rmap-phone takes over */
-  .rmap-phone { display: block; }
+  .rmap-map { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -16px; padding: 0 16px; }   /* whole map at a readable size: scroll sideways */
+  .rmap-map .tr-figure { min-width: 760px; }
+  .rmap p.rmap-scroll { display: block; }
   .rmap ul.rmap-list a { grid-template-columns: 1.8em minmax(0, 1fr); }
   .rmap-list .rmap-full { grid-column: 2; font-size: 17.5px; }
 }
-.nb-map .nb-map-q { display: none; font: 600 18px/1.35 "IBM Plex Sans", system-ui, sans-serif; color: var(--ink); text-wrap: balance; margin-bottom: 6px; }   /* phones: the picture starts at the root's dot */
-@media (max-width: 600px) { .nb-map .nb-map-q { display: block; } .nb-hero .nb-map img { max-height: none; } }
-.nb-map a:has(.nb-map-q) { text-decoration: none; }
+/* Home hero: the one-level research map, animated and shareable (generated into README.md by scripts/tree/build_tree_page.py) */
+.nb-hero:has(.rmap-home) { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
+.rmap-home .tr-figure { max-width: 760px; }
+.rmap-home p.rmap-home-cap { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 4px; }
+@media (max-width: 640px) { .rmap-home .tr-figure { display: none; } .rmap-home .rmap-phone { display: block; } }
 .nb-map figcaption { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 8px; }

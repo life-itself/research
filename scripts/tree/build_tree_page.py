@@ -1,17 +1,18 @@
-# Builds tree/index.md (the research map landing page, /tree). Run from anywhere: python3 scripts/tree/build_tree_page.py
-# NEVER hand-edit tree/index.md: change this file (or tree/_src/research-map-top.md) and run it again.
+# Builds the research map on the site. Run from anywhere: python3 scripts/tree/build_tree_page.py
+#   - tree/index.md (/tree): the whole map (35 questions, 41 links) in the hero, animated, with logo and share menu.
+#   - README.md (home page): the one-level tree (root and six branches), animated and shareable, between the
+#     research-map:start/end markers; on phones a still copy cropped at the root's dot, with the question above it.
+# NEVER hand-edit tree/index.md or the README block: change this file (or tree/_src/*.md) and run it again.
 #
-# The hero tree is one level deep (root and six branches), drawn by tree-render with its own animation, and wrapped by
-# tree-render's share kit (logo and share menu). Steps:
-#   1. Render (tree-render main, https://github.com/reasoncommons/tree-render):
-#        node <tree-render>/skills/tree-render/render/bin/render.js tree/_src/research-map-top.md --style dendrogram \
-#          --font plex --animate --inline --no-font --hover-colour '#327e09' --out tree/img --name research-map-top
-#   2. Run this script. It calls the share kit's snippet.mjs (set TREE_RENDER if tree-render is not at the path below).
-# The page needs js/tree-share.js (loaded site-wide through "head" in config.json) and the .tr-* rules in custom.css,
-# both copied from the share kit (skills/tree-render/share/). IBM Plex Sans is loaded by the @import in custom.css.
-# The full tree (35 questions) is tree/img/research-map.svg and .png, from tree/_src/research-map.md; the home page uses
-# its PNG, and its card tree/img/research-map-card.png is the image people share (steps in scripts/tree/map-card.html).
-import os, subprocess
+# Render both trees first with tree-render main (https://github.com/reasoncommons/tree-render), from its render/ folder:
+#   node bin/render.js <repo>/tree/_src/research-map.md     --style dendrogram --font plex --animate --inline --no-font \
+#     --hover-colour '#327e09' --out <repo>/tree/img --name research-map
+#   node bin/render.js <repo>/tree/_src/research-map-top.md (same options) --name research-map-top
+# This script wraps them with the share kit's snippet.mjs (set TREE_RENDER if tree-render is not at the path below).
+# Pages need js/tree-share.js (loaded site-wide through "head" in config.json) and the .tr-* rules in custom.css, both
+# copied from the share kit (skills/tree-render/share/). The image people share or download is
+# tree/img/research-map-card.png (steps in scripts/tree/map-card.html).
+import os, re, subprocess
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')) + '/'
 TREE_RENDER = os.environ.get('TREE_RENDER', os.path.expanduser('~/src/reasoncommons/tree-render'))
@@ -22,29 +23,43 @@ SHARE_IMG = '/tree/img/research-map-card.png'
 SHARE_TITLE = 'Seeds of Renaissance research map'
 SHARE_TEXT = 'Is a civilisational rebirth needed, what would it be, and how could it come about? The Seeds of Renaissance research map.'
 
-figure = subprocess.run(['node', TREE_RENDER + '/skills/tree-render/share/snippet.mjs',
-    '--svg', ROOT + 'tree/img/research-map-top.svg', '--img', SHARE_IMG, '--url', PAGE,
-    '--title', SHARE_TITLE, '--text', SHARE_TEXT, '--name', 'seeds-of-renaissance-research-map.png',
-    '--logo', '/img/brand/seeds-of-renaissance-logo.png|Seeds of Renaissance|https://seedsofrenaissance.org/'],
-    check=True, capture_output=True, text=True).stdout.strip()
-figure = figure.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '', 1)   # let the page's paper show
-figure = figure.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
-assert figure.count('class="tr-link"') == 6, 'expected six linked branches in the hero tree'
+def share_figure(svg_file, links):
+    """tree-render's share kit around an inline, animated tree: logo plus share menu (js/tree-share.js places them)."""
+    f = subprocess.run(['node', TREE_RENDER + '/skills/tree-render/share/snippet.mjs',
+        '--svg', ROOT + svg_file, '--img', SHARE_IMG, '--url', PAGE,
+        '--title', SHARE_TITLE, '--text', SHARE_TEXT, '--name', 'seeds-of-renaissance-research-map.png',
+        '--logo', '/img/brand/seeds-of-renaissance-logo.png|Seeds of Renaissance|https://seedsofrenaissance.org/'],
+        check=True, capture_output=True, text=True).stdout.strip()
+    f = f.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '', 1)   # let the page's paper show
+    f = f.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
+    assert f.count('class="tr-link"') == links, (svg_file, f.count('class="tr-link"'))
+    return f
 
-# Phones: the same drawing cropped to start at the root's dot, with the root question set as text above it, so the
-# branch labels stay about 14px at 375px wide. No logo or share menu there.
-import re
-psvg = open(ROOT + 'tree/img/research-map-top.svg').read()
-psvg = psvg.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '', 1)
-psvg = re.sub(r'<text style="--i:\d+"[^>]*text-anchor="end">.*?</text>', '', psvg)           # the root label
-tx = float(re.search(r'<g transform="translate\(([\d.]+) ', psvg).group(1))
-vbw, vbh = [float(v) for v in re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', psvg).groups()]
-x0 = tx + 15.5 - 6                                                                           # just left of the dot
-psvg = psvg.replace(f'viewBox="0 0 {vbw:g} {vbh:g}"', f'viewBox="{x0:.1f} 0 {vbw - x0:.1f} {vbh:g}"', 1)
-psvg = psvg.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
-psvg = psvg.replace(' class="tr-anim"', '', 1)   # phones: drawn still. The draw-in left the labels blank on some phones (report 2026-12-13)
-assert psvg.count('class="tr-link"') == 6 and 'text-anchor="end"' not in psvg
-phone = '<div class="rmap-phone"><p class="rmap-phone-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</p>\n' + '\n'.join(l for l in psvg.split('\n') if l.strip()) + '\n</div>'
+def phone_crop(svg_file, links):
+    """Phones: the drawing cropped to start at the root's dot, the root question set as text above it, drawn still."""
+    s = open(ROOT + svg_file).read()
+    s = s.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '', 1)
+    s = re.sub(r'<text style="--i:\d+"[^>]*text-anchor="end">.*?</text>', '', s)   # the root label
+    tx = float(re.search(r'<g transform="translate\(([\d.]+) ', s).group(1))
+    w, h = [float(v) for v in re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', s).groups()]
+    x0 = tx + 15.5 - 6                                                          # just left of the dot
+    s = s.replace(f'viewBox="0 0 {w:g} {h:g}"', f'viewBox="{x0:.1f} 0 {w - x0:.1f} {h:g}"', 1)
+    s = s.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
+    s = s.replace(' class="tr-anim"', '', 1)
+    assert s.count('class="tr-link"') == links and 'text-anchor="end"' not in s
+    return ('<div class="rmap-phone"><p class="rmap-phone-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</p>\n'
+            + '\n'.join(l for l in s.split('\n') if l.strip()) + '\n</div>')
+
+full = share_figure('tree/img/research-map.svg', 41)        # /tree: the whole map, 35 questions
+top = share_figure('tree/img/research-map-top.svg', 6)      # home page hero: one level
+top_phone = phone_crop('tree/img/research-map-top.svg', 6)
+
+# Home page (README.md): the one-level tree goes between these markers; the rest of the page is hand-written.
+START, END = '<!-- research-map:start (generated by scripts/tree/build_tree_page.py) -->', '<!-- research-map:end -->'
+home = open(ROOT + 'README.md').read()
+i, j = home.index(START), home.index(END)
+home = home[:i] + START + '\n<div class="nb-map rmap-home">\n' + top + '\n' + top_phone + '\n<p class="rmap-home-cap"><a href="/tree">Our research map</a>: what we need to find out.</p>\n</div>\n' + home[j:]
+open(ROOT + 'README.md', 'w').write(home)
 
 # The six branches, full wording (projects/2627-research-map/thesis-and-tree.md)
 branches = [
@@ -70,16 +85,18 @@ syntaxMode: md
 
 <div class="rmap">
 <div class="rmap-band rmap-hero">
-<div class="rmap-in rmap-split">
-<div class="rmap-hero-text">
+<div class="rmap-in">
+<div class="rmap-head">
+<div>
 <p class="rmap-label">{VERSION}</p>
 <h1 class="rmap-h1">The research map</h1>
-<p class="rmap-lede">Six lines of inquiry into a civilisational rebirth. Pick one to see its questions, what we know so far, and where you can help.</p>
 </div>
-<div class="rmap-hero-map">
-{figure}
+<p class="rmap-lede">Six lines of inquiry into a civilisational rebirth, and the 35 questions under them. Click any question to see what we know so far and where you can help.</p>
 </div>
-{phone}
+<div class="rmap-map">
+{full}
+</div>
+<p class="rmap-scroll">Scroll sideways to see the whole map, or pinch to zoom.</p>
 </div>
 </div>
 <div class="rmap-band rmap-branches">
@@ -88,7 +105,7 @@ syntaxMode: md
 <ul class="rmap-list">
 {brows}
 </ul>
-<p class="rmap-more"><a href="/tree/img/research-map.svg">The full tree: 35 questions</a> <a href="/projects/2627-research-map/thesis-and-tree">How this map was made</a></p>
+<p class="rmap-more"><a href="/tree/img/research-map.svg">The map on its own</a> <a href="/projects/2627-research-map/thesis-and-tree">How this map was made</a></p>
 </div>
 </div>
 </div>
