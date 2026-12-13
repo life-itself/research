@@ -1,24 +1,35 @@
 {
-  "head": "<script defer src=\"/js/rmap-share.js\"></script>",
   "nav": {
     "logo": "https://seedsofrenaissance.org/img/logo.png",
     "title": "Seeds of Renaissance Research",
     "links": [
       {
+        "href": "/tree",
+        "name": "Research map"
+      },
+      {
+        "href": "/roadmap",
+        "name": "Roadmap"
+      },
+      {
+        "href": "/papers",
+        "name": "Papers"
+      },
+      {
+        "href": "/join",
+        "name": "Join in"
+      },
+      {
+        "href": "/contribute",
+        "name": "Contribute"
+      },
+      {
         "href": "/#about",
         "name": "About"
       },
       {
-        "href": "/discovery-calls",
-        "name": "Calls"
-      },
-      {
         "href": "https://sorresearch.substack.com/",
-        "name": "Newsletter"
-      },
-      {
-        "href": "https://seedsofrenaissance.org/",
-        "name": "Seeds of Renaissance"
+        "name": "Substack"
       }
     ],
     "social": [
@@ -41,13 +52,14 @@
   },
   "theme": "lessflowery",
   "contentExclude": [
-    "/scripts",
-    "/tree/_src",
-    "/raw",
-    "/templates",
     "/docs/plans",
-    "/projects/2628-research-site-redesign/design"
+    "/projects/2628-research-site-redesign/design",
+    "/raw",
+    "/scripts",
+    "/templates",
+    "/tree/_src"
   ],
   "showSidebar": true,
-  "showEditLink": true
+  "showEditLink": true,
+  "head": "<script defer src=\"/js/rmap-share.js\"></script><script defer src=\"/js/house.js\"></script>"
 }

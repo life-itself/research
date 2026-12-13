@@ -20,12 +20,12 @@ done_when:
 - item: "The research map has a slot it can fill later without a layout change."
 - item: "Checked on desktop and phone, no existing URL broken, and merged to main (which publishes) on Rufus's yes."
 status_notes:
-- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look. Round 2 (three specimens: Wisdom and AI as is, Notebook (recommended), Seminar; plus an Obsidian-style roadmap sketch) is on the brief page, critiqued by a subagent; awaiting Rufus's pick. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
+- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look. Round 2: Rufus chose Notebook with more colour. Built on the branch: home, kanban roadmap, join, contribute, papers; not merged. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
 ---
 
 # Research site redesign
 
-Planning: brief (draft 2026-12-13) > mood board and job (done, round 1) > look specimens (round 2, awaiting pick) > build on branch `claude/site-redesign-6b60ef` > merge on Rufus's yes
+Planning: brief (draft 2026-12-13) > mood board and job (done, round 1) > look specimens (done, Notebook) > build (on the branch, for review) > build on branch `claude/site-redesign-6b60ef` > merge on Rufus's yes
 
 
 Beads: `sorr-4jw`, also covering `sorr-l57.35` (landing page clear on purpose and where to look), `sorr-l57.36` (roadmap page) and the old Substack links (`sorr-l57.29`). Branch: `claude/site-redesign-6b60ef`. Visual brief page (play-back, before, mood board, structure sketches): [design/index.html](2628-research-site-redesign/design/index.html), also published as a private artifact for review. The design folder is not published on the site (it holds screenshots of other sites).
@@ -79,6 +79,17 @@ Out: rewriting the purpose, charter or history; building the map; Substack; the 
   - Look: draw on the SoR design system, but "SoR does have quite an arty feel, and I wonder whether we want a bit more of the intellectual, edgy end". Look at wisdomandai.org (repo `ai-wise`, `site/`), already SoR-like and fully on Flowershow, which could be borrowed directly, and at the mock-ups in the design repo.
   - Mood board: "i like longnow quite a bit and the hand drawn feeling"; collectiveaction.fyi "so-so".
   - Roadmap page: Excalidraw's roadmap "got a bit complex and maybe obsidian roadmap is now better".
+
+- 2026-12-13, Rufus on round 2: go with Notebook, but with more colour ("feels a bit too quiet / dull... compared to e.g. meaning alignment"), from stronger pictures such as the SoR vision page's (the anatomical body) and Meaning Alignment-style paper covers. No Polyamine ("too arty"). Hero: "We're working out how a civilizational renaissance could come about" (alternative: "deep civilizational renewal"). Roadmap as a left-to-right kanban. From David: show research questions coupled to action. The site should cover: front door to some extent; what we've shipped; what's happening (events, meetings); how to join in and meet; how to contribute; governance, about and purpose in more detail; some history and credibility (about ten years).
+
+## Build (branch claude/site-redesign-6b60ef)
+
+- `custom.css`: research house style (from `life-itself/design/research-flowershow-theme`, accent changed to SoR red) plus a Notebook layer. Restora and Apfel Grotezk load from seedsofrenaissance.org/fonts (licensed; open CORS there), so no font files are in this public repo. `js/house.js` (footnote cards, contents rail) loads through `config.json` `head`.
+- `README.md` (home, `layout: plain`): hero with the anatomical plate; since-2016 line; papers as covers; "From question to action" (six questions from `question-map.md`, each with the paper that answers it and the project under way); Now and Friday calls; purpose band on Spoor's sun; Join in and Contribute cards; About, stewards and a ten-year timeline. Built from a template by a scratch script; the tree is a static SVG from `scripts/tree_svg.py`.
+- `roadmap.md` (`layout: plain`): kanban, Ideas, Next, In progress, Shipped; cards name the question they serve.
+- `join.md`, `contribute.md`, `papers.md`: inner pages (old home page content moved here: FAQs, session scheduling, earlier projects, talks). `discovery-calls.md` renamed in text to Friday calls (URL kept).
+- Pictures: `assets/img/site/` (public domain, from the SoR vision page; `CREDITS.md`), `assets/img/papers/` (SoR covers), `assets/img/people/` (stewards).
+- Local preview: `_preview-home.html`, `_preview-roadmap.html` (git-ignored) wrap the plain pages with `custom.css`; serve the repo root with `python3 -m http.server`.
 
 ## Notes for the build
 
