@@ -2,18 +2,138 @@
 title: "Research map: the thesis and the top of the tree"
 created: 2026-12-13
 status: draft for review by Rufus and David
-description: The second renaissance thesis as eight claims, and the root and top two levels of the research map's question tree built on them.
+description: The root and top two levels of the research map's question tree, and our current answers to it as eight claims.
 ---
 
-# Research map: the thesis and the top of the tree
+# Research map: the top of the tree
 
-Draft for Rufus and David to review. It is the first piece of the [research map](../2627-research-map.md): a one-page statement of what we currently think, then the top of a question tree that tests it. The form follows the [survey of research maps](good-research-maps.md): a question tree, nested into sub-trees where a branch gets deep.
+Draft for Rufus and David to review. It is the first piece of the [research map](../2627-research-map.md). The form follows the [survey of research maps](good-research-maps.md): a tree of questions, nested into sub-trees where a branch gets deep.
 
-A second renaissance is a deep shift in culture and worldview, on the scale of the first Renaissance, that we think is possible and needed. Seeds of Renaissance (SoR) is the community working towards it; its research group is run by a small team of stewards.
+**Questions, not statements.** The map is a question tree. Our current answers (the thesis) sit beside it as a short list of claims in section 3, and later as the "working answer" on each node. The two are duals: each claim answers a question on the tree. Keeping the tree as questions keeps it open to people who doubt the answers.
 
-## 1. The thesis, as claims
+**Words.** We say *civilisational rebirth*: a deep shift in culture and worldview, on the scale of the first Renaissance. It is the same thing the white papers call a second renaissance. Seeds of Renaissance (SoR) is the community working towards it; its research group is run by a small team of stewards.
 
-Taken from the first two white papers, [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md) ("What") and [How](https://github.com/life-itself/papers/blob/main/how/essay.md). These are working claims, not settled truths. The map exists to confirm, deepen or falsify them.
+## 1. The top, at a glance
+
+```
+Is a civilisational rebirth needed, what would it be,
+and how could it come about?
+ │
+ ├─ A  WHY      Is this civilisation in a crisis that goes
+ │              down to its foundations?
+ ├─ B  WHAT     What would the emerging paradigm,
+ │              or paradigms, look like?
+ ├─ C  CULTURE  How do cultures change?
+ ├─ D  PEOPLE   How do people change?
+ └─ E  HOW      What should be built now, and by whom?
+
+ Beside the tree: a parking lot for questions with no place yet.
+```
+
+## 2. The full tree, two levels
+
+Letters and numbers are node ids. ★ marks the questions most else hangs on.
+
+```
+Is a civilisational rebirth needed, what would it be,
+and how could it come about?
+ │
+ ├─ A  WHY   Is this civilisation in a crisis that goes down
+ │           to its foundations?
+ │     ├─ A1 What is going wrong, and how are the crises linked?
+ │     ├─ A2 Do the crises share roots in views and values,
+ │     │     or in something else?
+ │     ├─ A3 Where are we in the transition: is modernity in
+ │     │     decline, and is something new emerging?
+ │     ├─ A4 What are the worst outcomes, and how likely are they?
+ │     │     (collapse; a "dark renaissance": a turn for the worse,
+ │     │     authoritarian or tech-led; AI)
+ │     │     ↳ sub-tree: how likely is it that AI goes very badly?
+ │     └─ A5 Could the crises be dealt with by reform,
+ │           without a change of paradigm?
+ │
+ ├─ B  WHAT  What would the emerging paradigm,
+ │           or paradigms, look like?
+ │     ├─ B1 What is a civilisational rebirth, and how would it
+ │     │     differ from the first Renaissance?
+ │     ├─ B2 What are its views and values, and what do
+ │     │     they look like when lived?
+ │     ├─ B3 What would its institutions, economy and
+ │     │     technology be like?
+ │     ├─ B4 What place do religion, the sacred and art
+ │     │     have in shared life?
+ │     ├─ B5 One paradigm or many? How can it be global
+ │     │     and not only Western?
+ │     └─ B6 What is wisdom, in a person and in a culture?
+ │           How would we know a society is wiser and healthier,
+ │           and who decides?
+ │
+ ├─ C  CULTURE  How do cultures change?
+ │     ├─ C1 How do cultures and paradigms change over time?
+ │     │     Are there stages or a direction?
+ │     │     ↳ casebook: in past transitions (the first
+ │     │       Renaissance, the Axial Age, the end of slavery),
+ │     │       what moved first, and what did it cost?
+ │     ├─ C2 Do views and values drive change in technology,
+ │     │     economy and institutions, or follow it?        ★
+ │     ├─ C3 Do deep shifts start in small committed groups,
+ │     │     and under what conditions?
+ │     └─ C4 Can a shift in culture be brought about on purpose,
+ │           or only lived through?
+ │
+ ├─ D  PEOPLE  How do people change?
+ │     ├─ D1 What is inner development in a person?
+ │     │     Are there stages, and can we measure it?
+ │     ├─ D2 What moves it: practice, relationships,
+ │     │     the surrounding culture, hardship?
+ │     ├─ D3 How far and how fast can adults change,
+ │     │     and how many of them?
+ │     └─ D4 Does inner change in people have to come before
+ │           lasting change in groups and institutions?     ★
+ │
+ └─ E  HOW   What should be built now, and by whom?
+       ├─ E1 Where should effort go first: small committed
+       │     groups, a movement, institutions, or elsewhere? ★
+       ├─ E2 Which spaces and communities develop people, and last?
+       ├─ E3 How can practices that grow inner capacities
+       │     reach many people?
+       ├─ E4 How do groups think and decide well?
+       │     ↳ sub-tree: thinking well together
+       ├─ E5 How do movements for deep change grow, who is
+       │     already in the field, and how does the story
+       │     reach people outside it?
+       ├─ E6 How does a new paradigm turn into politics, economics
+       │     and governance of technology, and when should
+       │     it seek scale?
+       └─ E7 What could go wrong with this approach, and what went
+             wrong for earlier attempts (Integral, communes,
+             utopias, charismatic leaders)?
+```
+
+### Notes on the shape
+
+- **Why, what, and three kinds of how.** A and B are the charter's why and what. The charter's how is split in three: how cultures change (C), how people change (D), and what to build now (E). C and D ask how change works in general, from history and science; E asks what to do about it.
+- **C and D are separate on purpose.** How cultures change (Rufus's working name: cultural genetics) and how people change (ontogenetics) are different questions with different evidence. They interlock: people change partly by copying the culture around them (D2), and whether changed people are what changes a culture is D4.
+- **Three questions carry most weight.** C2: do views and values drive the rest, or follow? D4: does inner change have to come first? E1: where should effort go first? All three have been argued more than tested.
+- **E is not cut by our own answer.** E1 asks where effort should go, so work that doubts "small groups first" has a place. E7 holds the risks.
+- **Depth by nesting.** No tree goes past three levels. Where a node needs more, it points to its own tree (marked ↳). Two exist already: [thinking well together](../2626-thinking-well-together/question-tree.md) under E4 and the [AI risk tree](../2625-ai-sensemaking-group/pdoom-tree.md) under A4.
+- **Not exclusive.** Some questions belong in two places (AI sits under A4 and B3). They live in one place and are linked from the other with "see also".
+
+### How this lines up with earlier maps
+
+| This tree | [Seed map](../../question-map.md) (8 Dec) | [Old research areas](assets/research-areas-circles-old.png) (three circles) |
+|---|---|---|
+| A Why | 1 | Polycrisis |
+| B What | 2, part of 8 | Future systems design: institutional design, digital policy, Web3, AI |
+| C Culture | 3, 4 | Ontology and culturology: cultural evolution, ontological politics |
+| D People | 4, 5 | Ontology and culturology: contemplative science |
+| E How | 6, 7, 8, 9 | Movement building: developmental spaces, ecosystem mapping, metamodern; also conscious collectives, collective intelligence |
+
+The circles are a second view of the same questions, grouped by theme. They can be redrawn from the nodes' tags once the nodes exist.
+
+## 3. Our current answers, as claims
+
+The thesis, taken from the first two white papers, [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md) ("What") and [How](https://github.com/life-itself/papers/blob/main/how/essay.md). These are working answers, not settled truths. The map exists to confirm, deepen or falsify them.
 
 | # | Claim | Where it is argued |
 |---|---|---|
@@ -26,120 +146,20 @@ Taken from the first two white papers, [What is the Second Renaissance?](https:/
 | T7 | **Inner is foundational.** Inner development is needed for people to flourish, and for groups to build new institutions that work. Practice and embodiment matter as much as ideas. The papers say necessary, not first; the stronger claim that inner change has to *lead* is common in the group but is not argued in these two papers. | How, deliberately developmental spaces; What, §8, §11, §12 |
 | T8 | **Depth before scale.** Pockets need years of bottom-up practice before they seek power at scale, but a movement and a political aim are needed from early on. We are early: pockets are small and scattered. Success is not assured, and pockets may have to carry ideas through a collapse. | How, bottom-up thinking; where are we; building a movement |
 
-## 2. The top of the tree
-
-Root question and two levels. Letters and numbers are node ids. The claims a branch tests are in brackets.
-
-```
-Is a second renaissance needed, what would it be,
-and how could it come about?
- │
- ├─ A  WHY   Is this civilisation in a crisis that goes down
- │           to its foundations?                        [T1, T2]
- │     ├─ A1 What is going wrong, and how are the crises linked?
- │     ├─ A2 Do the crises share roots in views and values,
- │     │     or in something else?
- │     ├─ A3 Where are we in the transition: is modernity in
- │     │     decline, and is something new emerging?    [T3, T4]
- │     ├─ A4 What are the worst outcomes, and how likely are they?
- │     │     (collapse; a "dark renaissance": a turn for the worse,
- │     │     authoritarian or tech-led; AI)
- │     │     ↳ sub-tree: how likely is it that AI goes very badly?
- │     └─ A5 Could the crises be dealt with by reform,
- │           without a change of paradigm?
- │
- ├─ B  CHANGE  How do people and cultures change?
- │     │                                    [T2, T3, T4, T6, T7]
- │     ├─ B1 How do cultures and paradigms change?
- │     │     Are there stages or a direction?
- │     │     ↳ casebook: in past transitions (the first
- │     │       Renaissance, the Axial Age, the end of slavery),
- │     │       what moved first, and what did it cost?
- │     ├─ B2 What is inner development in a person?
- │     │     Are there stages, and can we measure it?
- │     ├─ B3 Do views and values drive change in technology,
- │     │     economy and institutions, or follow it?  ★ hinge [T2]
- │     ├─ B4 Does inner development in people have to come before
- │     │     lasting change in groups and institutions? ★ hinge [T7]
- │     ├─ B5 Do paradigm shifts start in small committed groups,
- │     │     and under what conditions?                     [T6]
- │     └─ B6 Can a shift in culture be brought about on purpose,
- │           or only lived through?                         [T4]
- │
- ├─ C  WHAT  What would a second renaissance be?        [T5]
- │     ├─ C1 What is a second renaissance, and how does it
- │     │     differ from the first?
- │     ├─ C2 What are its views and values, and what do
- │     │     they look like when lived?
- │     ├─ C3 What would its institutions, economy and
- │     │     technology be like?
- │     ├─ C4 What place do religion, the sacred and art
- │     │     have in shared life?
- │     ├─ C5 One paradigm or many? How can it be global
- │     │     and not only Western?
- │     └─ C6 What is wisdom, in a person and in a culture?
- │           How would we know a society is wiser and healthier,
- │           and who decides?
- │
- └─ D  HOW   What should be built now, and by whom?
-       │                                           [T6, T7, T8]
-       ├─ D1 Where should effort go first: small committed
-       │     groups, a movement, institutions, or elsewhere?
-       ├─ D2 Which spaces and communities develop people, and last?
-       ├─ D3 Which practices grow inner capacities,
-       │     and how do they reach many people?
-       ├─ D4 How do groups think and decide well?
-       │     ↳ sub-tree: thinking well together
-       ├─ D5 How do movements for paradigm change grow, who is
-       │     already in the field, and how does the story
-       │     reach people outside it?
-       ├─ D6 How does a new paradigm turn into politics, economics
-       │     and governance of technology, and when should
-       │     it seek scale?
-       └─ D7 What could go wrong with this approach, and what went
-             wrong for earlier attempts (Integral, communes,
-             utopias, charismatic leaders)?
-
- Beside the tree:
- · OPEN GROUND  questions that matter but have no place yet
- · CORE TEAM    what should Seeds of Renaissance itself do?
-                (answered in the SoR strategy, not here)
-```
-
-### Notes on the shape
-
-- **Four branches.** A, C and D are the charter's why, what and how. B is new as a top branch: the theory of how people and cultures change, which the seed map had spread across the "how" side. B asks how change works in general, from history and science; D asks what to build now. Rufus's working names for the two halves of B are ontogenetics (how people change) and cultural genetics (how culture changes).
-- **B3 and B4 are the hinge.** Two different claims sit here. B3: do views and values drive the rest, or follow it (T2)? B4: does inner change in people have to come first (the strong form of T7)? Both have been argued more than tested. The answers set how much weight D2 to D4 get against C3 and D6.
-- **D is not cut by our own answer.** D1 asks where effort should go first, so work that doubts "pockets first" has a place on the map. D7 holds the risks.
-- **Open ground keeps the edges open.** Anyone can add a question there. At each review the stewards move it onto the tree, start a new sub-tree for it, or leave it. It is an inbox, not a branch, so it does not count towards progress.
-- **Depth by nesting.** No tree goes past three levels. Where a node needs more, it points to its own tree (marked ↳). Two exist already: [thinking well together](../2626-thinking-well-together/question-tree.md) under D4 and the [AI risk tree](../2625-ai-sensemaking-group/pdoom-tree.md) under A4.
-- **Not exclusive.** Some questions belong in two places (AI sits under A4 and C3). They live in one place and are linked from the other with "see also".
-
-### Which nodes test which claim
+Which questions test which claim:
 
 | Claim | Tested by |
 |---|---|
 | T1 Crisis | A1, A4 |
-| T2 Roots | A2, A5, B3 |
-| T3 Paradigms change | A3, B1 |
-| T4 We can take part | A3, B6 |
-| T5 What it is | C1 to C6 |
-| T6 Pockets first | B5, D1, D2, D5 |
-| T7 Inner is foundational | B2, B4, D3, D4 |
-| T8 Depth before scale | D1, D6, D7 |
+| T2 Roots | A2, A5, C2 |
+| T3 Paradigms change | A3, C1 |
+| T4 We can take part | A3, C4 |
+| T5 What it is | B1 to B6 |
+| T6 Pockets first | C3, E1, E2, E5 |
+| T7 Inner is foundational | D1 to D4, E3, E4 |
+| T8 Depth before scale | E1, E6, E7 |
 
-### How this lines up with earlier maps
-
-| This tree | [Seed map](../../question-map.md) (8 Dec) | [Old research areas](assets/research-areas-circles-old.png) (three circles) |
-|---|---|---|
-| A Why | 1 | Polycrisis |
-| B Change | 3, 4, 5 | Ontology and culturology: cultural evolution, contemplative science |
-| C What | 2, part of 8 | Future systems design: institutional design, digital policy, Web3, AI |
-| D How | 6, 7, 8, 9 | Movement building: developmental spaces, ecosystem mapping, metamodern; also conscious collectives, collective intelligence, ontological politics |
-
-The circles are a second view of the same questions, grouped by theme. They can be redrawn from the nodes' tags once the nodes exist.
-
-## 3. What each node shows
+## 4. What each node shows
 
 One Markdown file per node, so the tree page, a flat list, the themed view and the picture can all be generated from the same files.
 
@@ -168,9 +188,19 @@ A node can also have:
 
 Status is about what we know, not who is busy; activity shows in the Who field. Most top nodes start at "argued", since the white papers argue them. A parent shows a count of its children ("2 of 6 beyond argued"), which is what lights up a branch.
 
-## 4. Open points for review
+## 5. Parking lot
 
-1. Is anything in T1 to T8 not what we think, or missing? In particular T7: the papers say inner development is foundational; "inner leads" is left as an open question (B4).
-2. Is B right as a top branch, or should it fold back into how?
-3. Is the root right? It asks whether a second renaissance is needed as well as how, so that work which doubts the thesis is on the map.
-4. Are there areas with no home here apart from open ground?
+Questions that come up a lot and have no settled place yet. Anyone can add one. At each review the stewards move it onto the tree, start a sub-tree for it, or leave it here. It does not count towards progress.
+
+- Is postmodernity really a stage of its own? (Rufus has a view to write up.)
+- Is metamodern distinct from postmodern, or a late form of it?
+- Is postmodernity itself the emerging paradigm?
+- What is Integral's standing now, and what do we take from it?
+- What should Seeds of Renaissance itself do? (Answered in the SoR strategy, not on this map.)
+
+## 6. Open points for review
+
+1. Five top branches: is splitting culture (C) from people (D) right, and is five too many?
+2. Is anything in T1 to T8 not what we think, or missing? In particular T7: the papers say inner development is foundational; "inner leads" is left as an open question (D4).
+3. Are there areas with no home here apart from the parking lot?
+4. An independent second tree is being drafted from scratch with a different cut, to compare against this one.
