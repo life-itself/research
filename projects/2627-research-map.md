@@ -73,6 +73,7 @@ What research map lets us and volunteers pursue the 2R inquiry?
  │     examples elsewhere; unit (questions, hypotheses, areas);
  │     shape (issue tree, hypothesis tree, graph, layers);
  │     what each node shows
+ │     (survey: 2627-research-map/good-research-maps.md)
  ├─ 2 What does it have to be built on?
  │     do we need a 2R theory of change or hypothesis tree first,
  │     and how detailed? or straight to the map from the white papers?
@@ -86,6 +87,8 @@ What research map lets us and volunteers pursue the 2R inquiry?
 **Start clean or from what we have?** Decided by Rufus 2026-12-13: start clean, from the vision and how in the white papers. Use some of the existing material, and review the rest at the end to see what to include.
 
 ## Inputs
+
+Survey of research maps elsewhere, with a recommended form: [good research maps](2627-research-map/good-research-maps.md).
 
 Full list with a take on each and how far it should shape the map: [inputs note](2627-research-map/inputs.md).
 
