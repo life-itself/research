@@ -1,7 +1,7 @@
 ---
 title: From dialogue to research
 type: project
-description: How talk and other informal work, on the forum, on Discord, on calls and elsewhere, comes to count as moving the Seeds of Renaissance research forward, and how the people who did it can see that it counted.
+description: How talk and other informal work, on the forum, on Discord, on calls and elsewhere, actually contributes to progress on the Seeds of Renaissance research, harvested effectively and largely automatically, in a way the people who did it can see.
 created: '2026-12-13'
 owner: rufus
 status: in-progress
@@ -12,21 +12,22 @@ beads:
 - sorr-fq9
 start: 2026-12-13
 done_when:
-- item: "A short written procedure exists for calls, forum threads and Discord: how a conversation or a piece of informal work becomes a short record attached to the research (a map question, or the map's parking lot), who does it, and roughly how many minutes it takes. (guess)"
+- item: "A short written procedure exists for calls, forum threads and Discord: how a conversation or a piece of informal work is harvested, mostly automatically, into a short record attached to the research (a map question, or the map's parking lot), and what little a person has to do. (guess)"
 - item: "The procedure has been tried on real material by the end of January 2027: at least five conversations or pieces of work from at least two channels, each attached to the map, and at least one carried into a draft post. (guess)"
-- item: "People can see their part: each record names who contributed, with their consent, and that credit counts somewhere visible, such as the contributor ladder. (guess)"
-- item: "After a month of use, a check shows whether records moved the research (new 'what is known' links or a changed working answer on at least three map questions) and whether contributors feel their talk counted, asked of at least five people. (guess)"
+- item: "People can see their part: each record names who contributed and links back to where it was said, and that credit shows somewhere visible, such as the contributor ladder. (guess)"
+- item: "After a month of use, records have demonstrably moved the research on: new 'what is known' links or a changed working answer on at least three map questions, or a post that would not otherwise exist. (guess)"
 status_notes:
-- "2026-12-13 — Created at Rufus's request (spoken note, which trailed off). Brief drafted by AI and critiqued by a second AI; not yet signed off. Done-when items are guesses."
+- "2026-12-13 — Created at Rufus's request (spoken note, which trailed off). Brief drafted by AI and critiqued by a second AI. Done-when items are guesses."
+- "2026-12-13 — Brief signed off by Rufus with changes: the point is real contribution to progress, not counting; harvesting should be effective and largely automatic; consent is light-touch, since the channels are semi-public and call recordings are published."
 ---
 
 # From dialogue to research
 
-Planning: brief (draft 2026-12-13, awaiting Rufus's sign-off)
+Planning: brief (signed off 2026-12-13 by Rufus, with changes) > answer the tree's branches (next)
 
 ## SCQ
 
-Status: draft, not signed off
+Status: signed off 2026-12-13 by Rufus
 
 ### Situation
 
@@ -38,7 +39,7 @@ Status: draft, not signed off
 
 ### Complication
 
-**Little of that talk and work leaves a trace anyone can find, so it doesn't count as progress, and the people who did it can't see that it helped. The agreed harvest covers one channel and one kind of output, and none of it is built.** (how little is a guess)
+**Little of that talk and work leaves a trace anyone can find or build on, so it doesn't move the research forward, and the people who did it can't see that it helped. The agreed harvest covers one channel and one kind of output, and none of it is built.** (how little is a guess)
 
 - The purpose LTP's core problem: good conversations rarely become finished, published work, because too few people contribute and volunteers have no simple procedures to pick up.
 - The harvest pipeline (`sorr-l57.10`) goes from call recording to draft post. A good point in a forum thread, a source shared on Discord, or a sharp question on a call doesn't make a post on its own, so it has nowhere to go.
@@ -47,12 +48,13 @@ Status: draft, not signed off
 
 ### Question
 
-**How can informal talk and work count as progress on the research, in a way the people who did it can see?**
+**How can informal talk and work actually contribute to progress on the research, harvested effectively and largely automatically, in a way the people who did it can see?**
 
 Criteria:
 
-- Cheap: minutes per conversation, with AI doing most of the work; volunteers can run it from a short procedure. (guess)
-- Consent first: nobody's words are recorded, summarised by AI or published without a norm they know about.
+- Moves the research: what is kept gets built on (a map question's answer moves, a post gets written), not just stored or counted. (Rufus, 2026-12-13)
+- Cheap and largely automatic: AI does the harvesting; what people have to do fits in a short procedure. (Rufus, 2026-12-13)
+- Light-touch consent: the channels are semi-public and call recordings are published, so harvesting them needs a clear notice and a way to object, not permission each time. Ask before publishing something somewhere new, such as quoting someone in a Substack post. (Rufus, 2026-12-13)
 - Joins up: what is kept attaches to the research itself, most likely a question on the research map or its parking lot, not a new pile.
 - Credits people: contributors are named, so their part can count on the contributor ladder.
 - No new channel: works with the places people already talk.
@@ -64,26 +66,26 @@ Criteria:
 ## Question tree
 
 ```
-How can informal talk and work count as progress on the research?
+How does informal talk and work contribute to progress on the research?
  ├─ 0 Is capturing it the right lever?
  │     or lowering the bar to publishing, or making the traces that
  │     already exist (forum threads, recordings) findable and linked
- ├─ 1 What informal talk and work counts?
+ ├─ 1 What in informal talk and work moves the research?
  │     a question, a claim or answer, a source, an objection, a summary,
- │     a draft; how small is still worth keeping; what is noise
- ├─ 2 Where does what is kept go?
- │     a map question ("what is known", "working answer"), the parking
- │     lot, a forum thread, the wiki; one home or several
- ├─ 3 How is it caught in each channel, and by whom?
+ │     a draft; what is worth keeping and what is noise
+ ├─ 2 How is it harvested, as automatically as possible, in each channel?
  │     calls: the harvest pipeline plus a "which map questions?" step;
- │     forum: thread summaries; Discord / WhatsApp: a tag, a reaction or
- │     a bot; self-capture or the outputs crew; minutes per piece
+ │     forum and Discord: AI thread summaries, a reaction or a bot;
+ │     where a person must check, and who
+ ├─ 3 Where does it go, and what makes it get built on?
+ │     a map question ("what is known", "working answer"), the parking
+ │     lot, a post; who picks it up so it moves things, not just piles up
  └─ 4 How do people see and get credit for their part?
        naming people; a contributor field on map questions; bylines;
        forum voting; how it counts on the ladder
 ```
 
-Whether it works (did the map move, did people feel counted) is in the done-when, not the tree.
+Whether it works (did the research actually move) is in the done-when, not the tree.
 
 ## How this relates to existing work
 
@@ -93,10 +95,10 @@ This project is about how talk and informal work get caught and counted. It does
 |---|---|---|
 | Purpose LTP, injection 1: front of house (Substack) and back room | Where finished work and informal talk each live. The LTP named the forum as the back room; the README's status now names this website. | Takes the split as given and asks how talk gets out of the back room. |
 | Purpose LTP, injection 2: outputs crew and harvest | Turning calls into posts | Widens what is caught from calls to all channels, and from posts to small pieces. Posts stay the crew's job. |
-| `sorr-l57.10` harvest pipeline; `.9` recording pipeline | Call recording → AI write-up → draft post | Branch 3's call path is this pipeline, plus a step that links the write-up to map questions. |
+| `sorr-l57.10` harvest pipeline; `.9` recording pipeline | Call recording → AI write-up → draft post | Branch 2's call path is this pipeline, plus a step that links the write-up to map questions. |
 | `sorr-l57.13` first SOPs | Harvest a call, publish a post, clip and repost | A "keep a conversation" SOP would sit beside these. |
-| `sorr-l57.3` forum's role; `.4` channel map; `.7` forum with voting; `.12` moderation norms | Which tool does which job, and how the forum works | Branch 3 reads the channel map; forum voting is one form of credit (branch 4). |
-| `sorr-l57.11` consent norms; `.33` privacy rule and opt-in members list | Recording and AI harvesting of calls; naming people | This project needs both widened to forum, Discord and WhatsApp. Likely the first thing to move. |
+| `sorr-l57.3` forum's role; `.4` channel map; `.7` forum with voting; `.12` moderation norms | Which tool does which job, and how the forum works | Branch 2 reads the channel map; forum voting is one form of credit (branch 4). |
+| `sorr-l57.11` consent norms; `.33` privacy rule and opt-in members list | Recording and AI harvesting of calls; naming people | This project needs a light-touch notice covering forum, Discord and calls: harvesting is expected, people can object, publishing somewhere new is asked. |
 | `sorr-l57.17` outputs crew; `.24` / `.19` contributor ladder | Who does the work; how people move up | Credited talk gives the ladder something to count below "publishes a post". The crew may run the capture. |
 | `sorr-l57.20` throughput measures | Tracking how things are going | The done-when's one-month check could be one of these measures. |
 | [Research map](2627-research-map.md), [thesis and tree](2627-research-map/thesis-and-tree.md) | What we need to find out | Where kept pieces most likely land. Its "who" field is for claiming a question, so crediting contributors needs a new field, to propose to that project. |
