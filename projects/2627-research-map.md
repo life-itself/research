@@ -46,7 +46,7 @@ Status: draft, played back to Rufus 2026-12-13, not yet signed off
 - The task "draft the first question map" (`sorr-l57.14`) has been open since 2026-10-23; the purpose LTP's injection 5 depends on it.
 - The seed's shape comes from the old lists, not from the second renaissance theory of change, so it cannot show what is missing or what matters most. (guess)
 - A newcomer reading it cannot tell what is already known or where to start. (guess: no case recorded yet)
-- It is unclear which statement of the theory of change the map should hang on: David's 2R LTP, the SoR strategy LTP, or one the map-making itself has to work out. unknown: Rufus, David Joseph.
+- It is unclear which statement of the theory of change the map should hang on. David's 2R goal tree (July 2026, 8 critical success factors) is not finalised and has no named owner; the SoR strategy LTP (November 2026) is built from it but re-cuts it. See the [inputs note](2627-research-map/inputs.md). unknown: Rufus, David Joseph.
 - The forum and the wiki have no shared structure, and each is waiting on something like this map. (guess)
 
 ### Question
@@ -86,10 +86,12 @@ What research map lets us and volunteers pursue the 2R inquiry?
 
 ## Inputs
 
+Full list with a take on each and how far it should shape the map: [inputs note](2627-research-map/inputs.md).
+
 - [Question map (seed)](../question-map.md) and [long list](../raw/research-questions-long-list.md), 2026-12-08.
 - [Research purpose LTP](../purpose-ltp/README.md), injection 5.
 - [Charter / pattern](../pattern.md), [vision](../vision.md), [white papers](../raw/Second%20Renaissance%20White%20Papers.md).
-- David Joseph's 2R LTP: [life-itself/2R-Research](https://github.com/life-itself/2R-Research) (`ltp/`).
+- David Joseph's 2R goal tree: [life-itself/2R-Research](https://github.com/life-itself/2R-Research), `docs/ltp_trees/Goal Tree_ Second Renaissance.md` (the `ltp/` folder there is a different LTP, about the movement adopting LTP).
 - SoR long-term strategy LTP: private `life-itself/strategy`, `sor/long-term/sor-long-term-ltp.md` (planning project 2649).
 - [Thinking well together question tree](2626-thinking-well-together/question-tree.md) and the [AI sense-making](2625-ai-sensemaking-group.md) p(doom) tree: worked examples of sub-maps.
 
