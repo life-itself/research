@@ -134,6 +134,7 @@ image: /assets/img/site/sun-spoor-1874.jpg
         <div class="nb-presenters">
           <p class="nb-label">People who've presented to the group</p>
           <div class="nb-faces">
+            <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/margeret-heath.jpg" alt="" loading="lazy" />Margeret Heath</a>
             <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/ronen-tamari.jpg" alt="" loading="lazy" />Ronen Tamari</a>
             <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/michael-schlaile.jpg" alt="" loading="lazy" />Michael Schlaile</a>
             <a href="/posts/research-community-presentations"><img src="/assets/img/people/presenters/brandon-norgaard.jpg" alt="" loading="lazy" />Brandon Nørgaard</a>

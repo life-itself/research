@@ -22,4 +22,6 @@ Small square portraits of people who have given talks to the research group, use
 - `michael-schlaile.jpg` · Michael Schlaile · staff photo, [University of Hohenheim](https://sta.uni-hohenheim.de/en/michael-schlaile)
 - `ronen-tamari.jpg` · Ronen Tamari · avatar on [his own site](https://ronentk.github.io/)
 
-No portrait yet (none found from a public source we were sure of): Margeret Heath, Omer Tzuk. Stewards (Bob Bunge, Rufus Pollock, Jonah Wilberg) are shown separately from `assets/img/people/`.
+- `margeret-heath.jpg` · Margeret Heath · a frame from the recording of her talk, supplied by Rufus Pollock
+
+No portrait yet (none found from a public source we were sure of): Omer Tzuk. Stewards (Bob Bunge, Rufus Pollock, Jonah Wilberg) are shown separately from `assets/img/people/`.
