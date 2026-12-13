@@ -174,9 +174,9 @@ html, body { background: var(--paper); }
    rendered from research-wordmark.source.html). Drawn in CSS because Flowershow resizes the logo image to 64px. */
 .site-navbar-site-logo { display: none !important; }
 .site-navbar-site-title { display: flex !important; align-items: center; flex: none; }
-.site-navbar-site-title::before { content: ""; display: block; flex: none; width: 304px; height: 30px; background: url(/assets/img/brand/research-wordmark.png) left center / contain no-repeat; }
+.site-navbar-site-title::before { content: ""; display: block; flex: none; width: 325px; height: 30px; background: url(/assets/img/brand/research-wordmark.png) left center / contain no-repeat; }
 .site-navbar-site-name { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-@media (max-width: 640px) { .site-navbar-site-title::before { width: 236px; height: 24px; } }
+@media (max-width: 640px) { .site-navbar-site-title::before { width: 260px; height: 24px; } }
 .site-navbar-link { font-family: var(--label) !important; font-size: 14px !important; text-transform: none !important; letter-spacing: 0 !important; white-space: nowrap; }
 .site-navbar-site-title, .site-navbar-site-name { text-transform: none !important; letter-spacing: 0 !important; white-space: nowrap; }
 /* Flowershow hides a plain page's first h1 (it treats it as the title): the designed pages set their own */
