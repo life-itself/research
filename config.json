@@ -34,18 +34,33 @@
     ],
     "social": [
       {
+        "label": "substack",
+        "name": "Substack",
+        "href": "https://sorresearch.substack.com/"
+      },
+      {
         "label": "youtube",
-        "name": "Youtube profile",
-        "href": "https://youtube.com/@bylifeitself"
+        "name": "YouTube",
+        "href": "https://www.youtube.com/@SeedsOfRenaissance"
       },
       {
         "label": "twitter",
-        "name": "X/Twitter profile",
-        "href": "https://x.com/forlifeitself"
+        "name": "X",
+        "href": "https://x.com/SeedRenaissance"
+      },
+      {
+        "label": "instagram",
+        "name": "Instagram",
+        "href": "https://www.instagram.com/seedsofrenaissance/"
+      },
+      {
+        "label": "linkedin",
+        "name": "LinkedIn",
+        "href": "https://www.linkedin.com/company/seedsofrenaissance/"
       },
       {
         "label": "github",
-        "name": "GitHub Profile",
+        "name": "GitHub",
         "href": "https://github.com/life-itself/research"
       }
     ]
