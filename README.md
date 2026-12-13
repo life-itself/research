@@ -9,7 +9,7 @@ image: /assets/img/site/sun-spoor-1874.jpg
   <section class="nb-wrap nb-hero">
     <div>
       <h1>We're exploring how a civilisational renaissance could come about.</h1>
-      <p class="nb-sf">We are the research group of <a href="https://seedsofrenaissance.org/">Seeds of Renaissance</a>: an open group that thinks through the shift to a wiser culture together, and writes it up so others can use it.</p>
+      <p class="nb-sf">We are the research group of <a href="https://seedsofrenaissance.org/">Seeds of Renaissance</a>: an open group exploring the path to a wiser world, and sharing what we find for others.</p>
       <p class="nb-doors"><a href="#meet">Come to a Friday call</a><a href="https://sorresearch.substack.com/">Read us on Substack</a><a href="/roadmap">See what we're working on</a></p>
     </div>
     <figure class="nb-map"><a href="/tree"><span class="nb-map-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</span><picture><source media="(max-width: 600px)" srcset="/tree/img/research-map-top-phone.png" /><img src="/tree/img/research-map-top.png" alt="Our research map drawn as a tree: one root question, is a civilisational rebirth needed, what would it be and how could it come about, branching into six lines of inquiry: why, what, culture, people, path and share" /></picture></a><figcaption><a href="/tree">Our research map</a>: what we need to find out.</figcaption></figure>
