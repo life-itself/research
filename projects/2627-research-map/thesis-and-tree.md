@@ -178,6 +178,29 @@ A second agent built a tree from scratch without seeing this one, and was asked 
 
 The circles are a second view of the same questions, grouped by theme. They can be redrawn from the nodes' tags once the nodes exist.
 
+## Level three, by branch
+
+First drafts, made by AI on 2026-12-13 from the long list of about 300 questions and the papers; not yet reviewed. Each file has the branch drawn to three levels, then for each level-two question its status, what is known, and good first questions for a newcomer. `(+)` marks a question nobody had asked before.
+
+| Branch | File | Level-three questions |
+|---|---|---|
+| A Why | [a-why.md](tree/a-why.md) | 29 |
+| B What | [b-what.md](tree/b-what.md) | 39 |
+| C Culture | [c-culture.md](tree/c-culture.md) | 29 |
+| D People | [d-people.md](tree/d-people.md) | 30 |
+| E Path | [e-path.md](tree/e-path.md) | 42 |
+| F Share | [f-share.md](tree/f-share.md) | 34 |
+
+Across the 35 level-two questions: 20 are argued (we hold a view, untested), 11 are untouched, 4 have some evidence gathered, none is settled.
+
+Links between branches found while drafting:
+
+- **One casebook of past shifts** should serve C1, C2, C3 and C5, which all need the same cases.
+- **C4 and F:** C4 studies how views spread in general; F is about sharing our own. They point to each other.
+- **D5 and C2** ask one question at two scales: do people change first, or structures?
+- **Spiritual development** sits between D1 and B4; which holds it is undecided.
+- **A4** holds both the odds of breakdown and AI; AI may need its own node if that work grows. **B3** (institutions, economy, technology) will need a sub-tree early.
+
 ## 3. Our current answers, as claims
 
 The thesis, taken from the first two white papers, [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md) ("What") and [How](https://github.com/life-itself/papers/blob/main/how/essay.md). These are working answers, not settled truths. The map exists to confirm, deepen or falsify them.
@@ -244,7 +267,7 @@ Questions that come up a lot and have no settled place yet. Anyone can add one. 
 - Is postmodernity really a stage of its own? (Rufus has a view to write up.)
 - Is metamodern distinct from postmodern, or a late form of it?
 - Is postmodernity itself the emerging paradigm?
-- What is Integral's standing now, and what do we take from it?
+- What is Integral's standing now, and what do we take from it? (A first home: E7.1.)
 - How should we respond to AI now? (The tree asks how bad it could be, under A4, and what good technology looks like, under B3, but not what to do this year.)
 - What should Seeds of Renaissance itself do? (Answered in the SoR strategy, not on this map.)
 
