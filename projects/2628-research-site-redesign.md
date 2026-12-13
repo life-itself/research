@@ -20,12 +20,12 @@ done_when:
 - item: "The research map has a slot it can fill later without a layout change."
 - item: "Checked on desktop and phone, no existing URL broken, and merged to main (which publishes) on Rufus's yes."
 status_notes:
-- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look (next: specimens). Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
+- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look. Round 2 (three specimens: Wisdom and AI as is, Notebook (recommended), Seminar; plus an Obsidian-style roadmap sketch) is on the brief page, critiqued by a subagent; awaiting Rufus's pick. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
 ---
 
 # Research site redesign
 
-Planning: brief (draft 2026-12-13) > mood board and structure sketches (for Rufus's reaction) > build on branch `claude/site-redesign-6b60ef` > merge on Rufus's yes
+Planning: brief (draft 2026-12-13) > mood board and job (done, round 1) > look specimens (round 2, awaiting pick) > build on branch `claude/site-redesign-6b60ef` > merge on Rufus's yes
 
 
 Beads: `sorr-4jw`, also covering `sorr-l57.35` (landing page clear on purpose and where to look), `sorr-l57.36` (roadmap page) and the old Substack links (`sorr-l57.29`). Branch: `claude/site-redesign-6b60ef`. Visual brief page (play-back, before, mood board, structure sketches): [design/index.html](2628-research-site-redesign/design/index.html), also published as a private artifact for review. The design folder is not published on the site (it holds screenshots of other sites).

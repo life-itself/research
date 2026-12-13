@@ -69,28 +69,28 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 .s2{background:#fbfaf6;font-family:Restora,Fraunces,serif}
 .s2 .mnav b{font:400 italic 19px Restora,serif;font-weight:400}
 .s2 .links a{font:500 13px Apfel,"Hanken Grotesk";text-decoration:none}
-.s2 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:38px 28px 6px;align-items:end}
-.s2 h4{font:300 clamp(36px,5vw,60px)/1.02 Restora,Fraunces,serif;margin:0 0 14px;letter-spacing:-.01em}
-.s2 .sf{font:400 italic 20px/1.4 Restora,serif;color:#3d3933;margin:0 0 16px;max-width:27em}
+.s2 .hero{padding:40px 28px 0;max-width:900px}
+.s2 h4{font:300 clamp(32px,4.2vw,48px)/1.08 Restora,Fraunces,serif;margin:0 0 14px;letter-spacing:-.01em}
+.s2 .sf{font:400 italic 20px/1.45 Restora,serif;color:#3d3933;margin:0;max-width:34em}.s2 .sf a{text-decoration-color:#e5201c;text-decoration-thickness:1px}
 .s2 .cta a{font:500 15px Apfel,"Hanken Grotesk";margin-right:20px;text-decoration:none;background:linear-gradient(transparent 62%,#e5201c33 62%)}
 .s2 .hero img{width:100%;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.35) brightness(1.12)}
-.s2 .tree{padding:6px 18px 0}
+.s2 .tree{padding:0 28px 0 18px;max-width:900px}
 .s2 .tree svg{width:100%;height:auto;display:block}
 .s2 .tree text{font-family:Restora,Fraunces,serif;fill:#1b1916}
 .s2 .now{padding:6px 28px 30px}
-.s2 .now h5,.s3 h5{font:500 13px Apfel,"Hanken Grotesk";margin:0 0 4px;color:#5d584f}
+.s2 .now h5{font:300 26px Restora,serif;margin:0 0 6px;color:#1b1916}
 .s2 .row{display:grid;grid-template-columns:7em minmax(0,1fr) auto;gap:12px;padding:10px 0;border-top:1px solid #1b191626;font-size:18px;align-items:baseline}
 .s2 .row span:first-child,.s2 .row span:last-child{font:500 13px Apfel,"Hanken Grotesk";color:#5d584f}
-.s2 .row span:last-child{color:#e5201c}
+
 .s2 .row i{color:#5d584f}
 /* S3 Seminar */
 .s3{background:#fbfaf6;font-family:"Hanken Grotesk",sans-serif}
-.s3 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.s3 .split{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr)}
 .s3 .dark{background:#171613;color:#fbfaf6;padding:0;display:flex;flex-direction:column}
 .s3 .dark .mnav{border-color:#ffffff22}
 .s3 .dark img.plan{width:100%;flex:1;object-fit:cover;filter:grayscale(1) contrast(1.5) brightness(1.1) invert(1);mix-blend-mode:screen}
 .s3 .links a{font:500 13px Apfel,"Hanken Grotesk";text-decoration:none}
-.s3 .right{padding:34px 30px}
+.s3 .right{padding:26px 30px 30px}
 .s3 h4{font:500 clamp(36px,5vw,64px)/.98 Apfel,"Hanken Grotesk";letter-spacing:-.02em;margin:0 0 16px}
 .s3 h4 em{font-style:normal;border-bottom:4px solid #e5201c}
 .s3 .sf{font-size:17px;line-height:1.5;max-width:30em;margin:0 0 20px;color:#3d3933}
@@ -98,20 +98,20 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 .s3 ol li{counter-increment:q;display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:9px 0;border-top:1px solid #1b1916;font:500 18px/1.3 Apfel,"Hanken Grotesk"}
 .s3 ol li::before{content:counter(q);color:#e5201c}
 .s3 ol li small{display:block;font:400 14px "Hanken Grotesk";color:#5d584f;margin-top:2px}
-.s3 .btn{display:inline-block;font:500 14px Apfel;padding:12px 16px;background:#e5201c;color:#fff;text-decoration:none;margin-right:8px}
+.s3 .btn{display:inline-block;font:500 14px Apfel;padding:12px 16px;background:#1b1916;color:#fbfaf6;text-decoration:none;margin-right:14px}.s3 .tl{font:500 14px Apfel;color:#1b1916}
 .s3 .btn.o{background:none;color:#1b1916;border:1px solid #1b1916}
 /* roadmap sketch (Obsidian-like, in notebook style) */
 .rm{background:#fbfaf6;font-family:Restora,Fraunces,serif;padding:30px 28px;color:#1b1916}
 .rm h4{font:300 40px/1 Restora,serif;margin:0 0 6px}
 .rm .lead{font:italic 18px Restora,serif;color:#3d3933;margin:0 0 20px}
-.rm .grp{display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #1b191633}
+.rm .grp{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #1b191633}
 .rm .grp>b{font:500 15px Apfel,"Hanken Grotesk"}
 .rm .grp>b span{display:block;font:400 italic 15px Restora,serif;color:#5d584f}
-.rm .it{padding:8px 0;border-bottom:1px dotted #1b191633;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+.rm .it{padding:8px 0;border-bottom:1px dotted #1b191633;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:baseline}
 .rm .it:last-child{border-bottom:0}
 .rm .it strong{font:400 19px Restora,serif;display:block}
 .rm .it small{font:400 15px "Hanken Grotesk";color:#5d584f}
-.rm .it em{font:500 12px Apfel;font-style:normal;color:#5d584f;white-space:nowrap}
+.rm .it em{font:500 14px Apfel;font-style:normal;color:#5d584f;white-space:nowrap;order:-1}
 @media(max-width:760px){.s1 .hero,.s2 .hero,.s3 .split{grid-template-columns:1fr}.s1 .cards{grid-template-columns:1fr}.rm .grp{grid-template-columns:1fr}.s2 .row{grid-template-columns:1fr auto}.s2 .row span:first-child{display:none}.mnav .links{margin-left:0}}
 </style>
 </head>
@@ -131,7 +131,7 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 
 <section id="specimens">
 <h2>Specimens</h2>
-<p class="read" style="color:var(--ink2)">All three use the same tokens and licensed faces as wisdomandai.org (paper, ink, SoR red; Polyamine, Restora, Apfel Grotezk), so any of them is a copy of that site's CSS plus changes, not a new build. Project names and dates are real; the questions are drawn from the first two white papers and are illustrative until the research map lands.</p>
+<p class="read" style="color:var(--ink2)">All three use the same tokens and licensed faces as wisdomandai.org (paper, ink, SoR red; Polyamine, Restora, Apfel Grotezk), so any of them is a copy of that site's CSS plus changes, not a new build. Project names and dates are real. The four questions are drawn from the first three SoR papers and the current projects, and are a stand-in until the research map lands. All three sites would be light only, as Wisdom and AI is.</p>
 
 <div class="spec">
 <h3>1 · Wisdom and AI, as it is</h3>
@@ -147,9 +147,9 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 <img src="img/roots-side.jpg" alt="Scientific drawing of a tree and its spreading roots, seen from the side">
 </div>
 <div class="cards">
-<div class="card"><div class="rl">In progress</div><h5>AI sense-making</h5><p>A small group making sense together of AI's risks and benefits.</p><p class="we">Asking: what is your p(doom), and why?</p></div>
-<div class="card"><div class="rl">Sharing</div><h5>Thinking well together</h5><p>What research says about how groups think well.</p><p class="we">Found: twenty graded findings and a guide for hosts.</p></div>
-<div class="card"><div class="rl">Shaping</div><h5>The research map</h5><p>What we need to find out, as one tree.</p><p class="we">Asking: where can a newcomer help?</p></div>
+<div class="card"><div class="rl">Under way</div><h5>AI sense-making</h5><p>A small group making sense together of AI's risks and benefits.</p><p class="we">Asking: what is your p(doom), and why?</p></div>
+<div class="card"><div class="rl">Writing up</div><h5>Thinking well together</h5><p>What research says about how groups think well.</p><p class="we">Found: twenty graded findings and a guide for hosts.</p></div>
+<div class="card"><div class="rl">Just started</div><h5>The research map</h5><p>What we need to find out, as one tree.</p><p class="we">Asking: where can a newcomer help?</p></div>
 </div>
 <div class="band"><q>Clarify the paradigm shift, and seed that clarity into the community and the wider culture.</q><span class="rl" style="color:#a49e93">Our purpose, October 2026</span></div>
 </div>
@@ -162,28 +162,24 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 </div>
 
 <div class="spec">
-<h3>2 · Notebook <span class="tag">recommended</span></h3>
+<h3>2 · Notebook <span style="font:500 15px Hanken Grotesk,sans-serif;color:var(--red);margin-left:8px">recommended</span></h3>
 <div class="frame s2">
 <div class="mnav"><img src="img/logo.png" alt="Seeds of Renaissance"><b>Research</b><span class="links"><a href="#">Now</a><a href="#">Questions</a><a href="#">Roadmap</a><a href="#">Papers</a><a href="#">About</a><a href="#">Join</a></span></div>
 <div class="hero">
-<div>
-<h4>How could a second renaissance come about?</h4>
-<p class="sf">We're the research group of Seeds of Renaissance: an open group working out what the shift to a wiser culture involves, and writing it up so others can use it.</p>
-<p class="cta"><a href="#">Come to a Friday call →</a><a href="#">Read us on Substack →</a></p>
+<h4>We're working out how a second renaissance could come about.</h4>
+<p class="sf">The research group of Seeds of Renaissance: an open group that thinks it through together and writes it up so others can use it. <a href="#">Come to a Friday call</a>, or <a href="#">read us on Substack</a>.</p>
 </div>
-<img src="img/roots-side.jpg" alt="Scientific drawing of a tree and its spreading roots, seen from the side">
-</div>
-<div class="tree"><svg id="tree" viewBox="0 0 1000 300" role="img" aria-label="Hand-drawn tree of questions: one root question branching into four"></svg></div>
+<div class="tree"><svg id="tree" viewBox="0 0 1000 300" preserveAspectRatio="xMinYMin meet" role="img" aria-label="Hand-drawn tree of questions: one root question branching into four"></svg></div>
 <div class="now">
 <h5>Now</h5>
-<div class="row"><span>From 29 Nov</span><span>AI sense-making group <i>— making sense of AI's risks together</i></span><span>in progress</span></div>
-<div class="row"><span>From 7 Dec</span><span>Thinking well together <i>— twenty graded findings and a guide</i></span><span>sharing</span></div>
-<div class="row"><span>From 13 Dec</span><span>The research map <i>— everything we need to find out, as one tree</i></span><span>shaping</span></div>
+<div class="row"><span>From 29 Nov</span><span>AI sense-making group <i>— making sense of AI's risks together</i></span><span>under way</span></div>
+<div class="row"><span>From 7 Dec</span><span>Thinking well together <i>— twenty graded findings and a guide</i></span><span>writing up</span></div>
+<div class="row"><span>From 13 Dec</span><span>The research map <i>— everything we need to find out, as one tree</i></span><span>just started</span></div>
 </div>
 </div>
 <div class="notes">
-<div><b>Says</b>People thinking carefully, in the open, by hand. Intellectual, warm, not arty.</div>
-<div><b>Signature</b>A hand-drawn question tree on the home page, the place the research map will take. Same drawing language as the scientific root drawing and Long Now's lines.</div>
+<div><b>Says</b>People thinking carefully, in the open, by hand. Intellectual, warm, not arty. No photo: the question is the picture.</div>
+<div><b>Signature</b>A question tree drawn by hand, growing out of the headline: the place the research map will take. The tree here is a placeholder; the real one should be drawn (or traced from the root drawing) and shipped as a static SVG.</div>
 <div><b>Risk</b>Restora as a text face is a reach for long reading; so reading pages keep the research house style (Inter) and only home, roadmap and section pages use this.</div>
 <div><b>Type and colour</b>Restora light headlines in sentence case, Restora italic standfirst, Apfel labels; red only as a pencil mark.<div class="sw"><i style="background:#fbfaf6"></i><i style="background:#1b1916"></i><i style="background:#5d584f"></i><i style="background:#e5201c"></i></div></div>
 </div>
@@ -199,20 +195,20 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 </div>
 <div class="right">
 <p class="links" style="display:flex;gap:16px;flex-wrap:wrap;margin:0 0 26px"><a href="#">Now</a><a href="#">Questions</a><a href="#">Roadmap</a><a href="#">Papers</a><a href="#">About</a><a href="#">Join</a></p>
-<h4>What is the paradigm shift, <em>exactly</em>?</h4>
-<p class="sf">The research group of Seeds of Renaissance. We work in the open on four questions, and publish what we find.</p>
+<h4>How could a second renaissance come about?</h4>
+<p class="sf">The research group of Seeds of Renaissance. Four questions we are working on (a draft, until the research map is done):</p>
 <ol>
 <li><span>What is a second renaissance?<small>Paper 1, 2024</small></span></li>
-<li><span>Why now: what is breaking down?<small>From polycrisis to metacrisis, 2025</small></span></li>
+<li><span>Why now: what is breaking down?<small>Paper 3: From polycrisis to metacrisis</small></span></li>
 <li><span>How do paradigms change?<small>Paper 2, 2024</small></span></li>
 <li><span>How do we think well together?<small>Thinking well together, AI sense-making, 2026</small></span></li>
 </ol>
-<a class="btn" href="#">Come to a Friday call</a><a class="btn o" href="#">Substack</a>
+<a class="btn" href="#">Come to a Friday call</a><a class="tl" href="#">or read us on Substack</a>
 </div>
 </div>
 </div>
 <div class="notes">
-<div><b>Says</b>A sharp argument, not a mood. Closest to "edgy": the Frankfurt School as a modern seminar.</div>
+<div><b>Says</b>A sharp argument, not a mood. The edgiest of the three: a modern seminar, with the roots drawing turned into something like a network.</div>
 <div><b>Signature</b>The four numbered questions as the home page's spine; the root plan as a white drawing on night.</div>
 <div><b>Risk</b>Furthest from SoR's warmth (the "gathering" register); big grotesque headlines can tip into manifesto. Needs a sharp, real line, not a slogan.</div>
 <div><b>Type and colour</b>Apfel Grotezk headlines and list, Hanken text, a night panel, red as the one accent.<div class="sw"><i style="background:#171613"></i><i style="background:#fbfaf6"></i><i style="background:#e5201c"></i></div></div>
@@ -236,20 +232,19 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 <div class="it"><span><strong>A ladder for contributors</strong><small>From commenting, to contributing, to Fellows who publish.</small></span><em></em></div>
 <div class="it"><span><strong>Small tasks for newcomers</strong><small>A list anyone can pick from after their first call.</small></span><em></em></div>
 </div></div>
-<div class="grp"><b>Done</b><div>
-<div class="it"><span><strong>Substack relaunched as SoR research</strong><small>sorresearch.substack.com, our one place for new writing.</small></span><em>Dec 2026</em></div>
-<div class="it"><span><strong>Renamed Seeds of Renaissance research</strong><small>New name and address, research.seedsofrenaissance.org.</small></span><em>Nov 2026</em></div>
+<div class="grp"><b>Done<span>so far</span></b><div>
+<div class="it"><span><strong>Substack at its new address</strong><small>sorresearch.substack.com, our one place for new writing.</small></span><em>Dec 2026</em></div>
+<div class="it"><span><strong>Renamed Seeds of Renaissance Research</strong><small>And Substack chosen as our front of house.</small></span><em>Oct 2026</em></div>
 <div class="it"><span><strong>Purpose agreed</strong><small>What the group is for, what holds it back, what we'll do.</small></span><em>Oct 2026</em></div>
 </div></div>
 </div>
 </section>
 
 <section id="decide">
-<h2>Decisions</h2>
+<h2>Decision</h2>
 <div class="read">
-<div class="q"><b>1. Which look: 1, 2, 3 or a blend?</b>I recommend 2, Notebook: it takes the hand-drawn feeling and Long Now's line drawing you liked, reads intellectual rather than arty, and sits behind the SoR /research page instead of competing with it. It reuses Wisdom and AI's kit, so it's quick to build.</div>
-<div class="q"><b>2. How far to reach.</b>I recommend: copy Wisdom and AI's CSS and fonts as the base (one source of tokens with SoR), use the research house style for long reading pages, and add only the notebook pieces (sentence-case headlines, hand-drawn tree, rows). Nothing new in the design repo until it proves itself here.</div>
-<p>Next, on your pick: the real home page, roadmap page and one reading page on the branch, shown in the browser, merged (and so published) on your yes.</p>
+<div class="q"><b>Which look: 1, 2, 3 or a blend?</b>I recommend 2, Notebook: it takes the hand-drawn feeling and Long Now's lines you liked, reads intellectual rather than arty, and sits behind the SoR /research page rather than competing with it. A blend worth considering: 2's type with 3's night-panel drawing and numbered questions.</div>
+<p>Whichever you pick, I'll build it on Wisdom and AI's CSS and fonts, keep long reading pages in the research house style, and show you the real home, roadmap and one reading page on the branch before merging (which publishes). One thing to decide later: whether the question tree is drawn properly by hand before launch.</p>
 </div>
 </section>
 
@@ -302,28 +297,32 @@ footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
 {
 const svg=document.getElementById('tree');
 if(svg){
-let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647-.5};
-const line=(x1,y1,x2,y2,w)=>{
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647-.5};
+// one tapered pen stroke: several overlaid passes, thinning toward the end, with a slight tremor
+const stroke=(pts,w)=>{
   let d='';
-  for(let k=0;k<2;k++){
-    const mx=(x1+x2)/2+rnd()*10, my=(y1+y2)/2+rnd()*8;
-    const c1x=x1+(mx-x1)*.6, c1y=y1+rnd()*4;
-    d+=`<path d="M${x1+rnd()*2},${y1+rnd()*2} Q${c1x},${c1y} ${mx},${my} T${x2+rnd()*3},${y2+rnd()*3}" fill="none" stroke="#1b1916" stroke-width="${k?w*.55:w}" stroke-linecap="round" opacity="${k?.55:.9}"/>`;
+  for(let i=0;i<pts.length-1;i++){
+    const [x1,y1]=pts[i],[x2,y2]=pts[i+1];
+    const t=1-i/(pts.length-1);
+    const cx=(x1+x2)/2+rnd()*6, cy=(y1+y2)/2+rnd()*6;
+    d+=`<path d="M${x1},${y1} Q${cx},${cy} ${x2},${y2}" fill="none" stroke="#1b1916" stroke-width="${(w*t+.5).toFixed(2)}" stroke-linecap="round"/>`;
   }
   return d;
 };
-const root=[60,150], fork=[330,150];
+const curve=(x1,y1,x2,y2,n)=>{const p=[];for(let i=0;i<=n;i++){const t=i/n;const e=t*t*(3-2*t);p.push([x1+(x2-x1)*t+rnd()*3,y1+(y2-y1)*e+rnd()*2.5])}return p};
 const qs=['What is a second renaissance?','Why now: what is breaking down?','How do paradigms change?','How do we think well together?'];
-let out=line(root[0]+250,root[1],fork[0],fork[1],2.2);
+const trunk=[[40,0]].concat(curve(40,0,120,120,5).slice(1));
+let out=stroke(trunk,3.2);
 qs.forEach((q,i)=>{
-  const y=45+i*70, x=480;
-  out+=line(fork[0],fork[1],x,y,1.8);
-  out+=line(x,y,x+60,y-14,1);out+=line(x,y,x+64,y+12,1);
-  out+=`<text x="${x+80}" y="${y+7}" font-size="21">${q}</text>`;
-  out+=`<text x="${x-6}" y="${y-10}" font-size="17" fill="#e5201c" font-style="italic" style="fill:#e5201c">${i+1}</text>`;
+  const y=40+i*62, x=420;
+  const pts=curve(120,120,x,y,7);
+  out+=stroke(pts,2.4);
+  // a short side twig on some branches, ending without ornament
+  if(i%2===0){const m=pts[4];out+=stroke(curve(m[0],m[1],m[0]+40,m[1]+(i?18:-16),3),1.1)}
+  out+=`<text x="${x+16}" y="${y+6}" font-size="19">${q}</text>`;
+  out+=`<text x="${x+2}" y="${y-8}" font-size="14" font-style="italic" style="fill:#e5201c">${i+1}</text>`;
 });
-out+=`<text x="${root[0]-40}" y="${root[1]-6}" font-size="22" font-style="italic">How could a second</text><text x="${root[0]-40}" y="${root[1]+20}" font-size="22" font-style="italic">renaissance come about?</text>`;
-out+=`<text x="990" y="292" font-size="13" text-anchor="end" fill="#5d584f" style="fill:#5d584f">illustrative: the research map takes this place</text>`;
+out+=`<text x="990" y="292" font-size="13" text-anchor="end" style="fill:#5d584f">placeholder drawing: the research map takes this place</text>`;
 svg.innerHTML=out;
 }
 }
