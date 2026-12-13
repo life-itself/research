@@ -395,6 +395,7 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .rmap { font-size: 16.5px; }
   .rmap-in { padding: 0 16px; }
   .rmap-hero { padding: 32px 0 40px; }
+  .rmap-hero-map { display: none; }   /* the drawn labels drop to about 7px; the six branches listed below do the job */
   .rmap ul.rmap-list a { grid-template-columns: 1.8em minmax(0, 1fr); }
   .rmap-list .rmap-full { grid-column: 2; font-size: 17.5px; }
 }
