@@ -1,4 +1,5 @@
 {
+  "head": "<script defer src=\"/js/rmap-share.js\"></script>",
   "nav": {
     "logo": "https://seedsofrenaissance.org/img/logo.png",
     "title": "Seeds of Renaissance Research",
@@ -40,6 +41,8 @@
   },
   "theme": "lessflowery",
   "contentExclude": [
+    "/scripts",
+    "/tree/_src",
     "/raw",
     "/templates",
     "/docs/plans"
