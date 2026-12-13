@@ -26,7 +26,7 @@ layout: plain
         <a class="kb-card" href="/projects/2625-ai-sensemaking-group"><b>AI sense-making group</b><span>A small group making sense together of AI's risks and benefits, and looking for wise action.</span><em class="q">What?</em><em>From 29 Nov</em></a>
         <a class="kb-card" href="/projects/2626-thinking-well-together"><b>Thinking well together</b><span>What research says about how a group thinks well: graded findings and a guide for hosts.</span><em class="q">Path</em><em>From 7 Dec</em></a>
         <a class="kb-card" href="/tree"><b>The research map</b><span>What we need to find out for a civilisational rebirth: six branches, 35 questions. First draft is up.</span><em class="q">All branches</em><em>From 13 Dec</em></a>
-        <a class="kb-card" href="/projects/2629-dialogue-to-research"><b>From dialogue to research</b><span>How talk on calls, the forum and Discord gets recorded against the map, so it counts.</span><em class="q">Share</em><em>From 13 Dec</em></a>
+        <a class="kb-card" href="/projects/2629-dialogue-to-research"><b>From dialogue to research</b><span>How talk on calls, the forum and Discord gets harvested, mostly by AI, so it actually moves the research on. Led by David.</span><em class="q">Share</em><em>From 13 Dec</em></a>
         <div class="kb-card"><b>An outputs crew</b><span>A small, partly paid crew that turns calls into finished posts.</span><em class="q">Share</em></div>
         <div class="kb-card"><b>Forum on Forum Magnum</b><span>Moving the forum so good posts and comments rise.</span></div>
         <a class="kb-card" href="/projects/2628-research-site-redesign"><b>This website</b><span>A clearer home: what we're for, what we've shipped, and how to join in.</span><em>From 13 Dec</em></a>

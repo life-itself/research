@@ -3,7 +3,7 @@ title: From dialogue to research
 type: project
 description: How talk and other informal work, on the forum, on Discord, on calls and elsewhere, actually contributes to progress on the Seeds of Renaissance research, harvested effectively and largely automatically, in a way the people who did it can see.
 created: '2026-12-13'
-owner: rufus
+owner: david
 status: in-progress
 phase: shaping
 parent: life-itself-research
@@ -17,6 +17,7 @@ done_when:
 - item: "People can see their part: each record names who contributed and links back to where it was said, and that credit shows somewhere visible, such as the contributor ladder. (guess)"
 - item: "After a month of use, records have demonstrably moved the research on: new 'what is known' links or a changed working answer on at least three map questions, or a post that would not otherwise exist. (guess)"
 status_notes:
+- "2026-12-13 — Assigned to David Joseph by Rufus (David is interested in this). Epic sorr-fq9 carries the roadmap label."
 - "2026-12-13 — Created at Rufus's request (spoken note, which trailed off). Brief drafted by AI and critiqued by a second AI. Done-when items are guesses."
 - "2026-12-13 — Brief signed off by Rufus with changes: the point is real contribution to progress, not counting; harvesting should be effective and largely automatic; consent is light-touch, since the channels are semi-public and call recordings are published."
 ---
