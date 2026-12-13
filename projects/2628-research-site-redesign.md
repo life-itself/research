@@ -20,7 +20,7 @@ done_when:
 - item: "The research map has a slot it can fill later without a layout change."
 - item: "Checked on desktop and phone, no existing URL broken, and merged to main (which publishes) on Rufus's yes."
 status_notes:
-- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look. Round 2: Rufus chose Notebook with more colour. Built on the branch: home, kanban roadmap, join, contribute, papers; not merged. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
+- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look. Round 2: Rufus chose Notebook with more colour. Launched 13 Dec 2026: home, kanban roadmap, join, contribute, papers. Post-launch fixes tracked in Beads under sorr-4jw. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
 ---
 
 # Research site redesign
@@ -92,6 +92,8 @@ Out: rewriting the purpose, charter or history; building the map; Substack; the 
 - Local preview: `_preview-home.html`, `_preview-roadmap.html` (git-ignored) wrap the plain pages with `custom.css`; serve the repo root with `python3 -m http.server`.
 
 - 2026-12-13, after a fresh critique of the build: rebased on main and rebuilt "From question to action" on the six branches of the new research map (`/tree`), each with the paper that answers it and what's under way or open; Paper 7 (coming) added; Now merged into that section; purpose band moved up after the papers; Friday calls, Join in and Contribute in one row; sun band darkened for contrast; small red text darkened (#b51914); roadmap columns get picture headers, branch tags and paper covers, and match main's purpose LTP status. Nav: Research map · Roadmap · Papers · Join in · Contribute · About · Substack.
+
+- 2026-12-13, Rufus: roadmap headers should run seed → pot → growing → field (drawn as SVGs, `assets/img/roadmap/`); roadmap card titles and column notes in the plain sans; body plate out of the hero, research map in (to be replaced by Rufus's designed map image); "working out" too strong, so "exploring". Rebirth vs renaissance: the design system (`voice.md`) says rebirth on headlines; a plain-reader test (Fable) ranked "civilisational renaissance" first and found "rebirth" sounded religious. Kept renaissance for now; open. "Ship it": merged to main and live 13 Dec (effba9d), with live-render fixes (Flowershow hides a plain page's first h1 and adds anchor icons to h2s; theme navbar is uppercase).
 
 ## Notes for the build
 
