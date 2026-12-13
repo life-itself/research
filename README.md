@@ -1,6 +1,6 @@
 ---
 title: Seeds of Renaissance Research
-description: The research group of Seeds of Renaissance. We're working out how a civilisational renaissance could come about, in the open, and writing it up so others can use it.
+description: The research group of Seeds of Renaissance. We're exploring how a civilisational renaissance could come about, in the open, and writing it up so others can use it.
 layout: plain
 image: /assets/img/site/sun-spoor-1874.jpg
 ---
@@ -8,11 +8,11 @@ image: /assets/img/site/sun-spoor-1874.jpg
 <div class="nb">
   <section class="nb-wrap nb-hero">
     <div>
-      <h1>We're working out how a civilisational renaissance could come about.</h1>
+      <h1>We're exploring how a civilisational renaissance could come about.</h1>
       <p class="nb-sf">We are the research group of <a href="https://seedsofrenaissance.org/">Seeds of Renaissance</a>: an open group that thinks through the shift to a wiser culture together, and writes it up so others can use it.</p>
       <p class="nb-doors"><a href="#meet">Come to a Friday call</a><a href="https://sorresearch.substack.com/">Read us on Substack</a><a href="/roadmap">See what we're working on</a></p>
     </div>
-    <figure><img src="/assets/img/site/body.jpg" alt="An old anatomical plate of the human body, its organs drawn in colour and opened out in layers" /></figure>
+    <figure class="nb-map"><a href="/tree"><img src="/tree/img/research-map.png" alt="Our research map drawn as a tree: one root question, is a civilisational rebirth needed, what would it be and how could it come about, branching into six branches and 35 questions" /></a><figcaption><a href="/tree">Our research map</a>: what we need to find out.</figcaption></figure>
   </section>
   <div class="nb-wrap">
     <p class="nb-since"><span><b>Research since 2016</b>, open to all since 2023</span><span><b>Six papers</b>, a seventh coming</span><span><b>Part of</b> <a href="https://seedsofrenaissance.org/">Seeds of Renaissance</a></span></p>
