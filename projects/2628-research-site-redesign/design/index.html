@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research site redesign: brief</title>
+<meta name="claude:search" content="A design brief page for redesigning the Seeds of Renaissance research group's website. It shows the current site and the live front-door page beside it, a small mood board of reference sites with take and leave notes, and three options for what the site is for, with rough sketches. Like a designer's brief and mood board on one page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#171513);--ink:light-dark(#1b1916,#efebe3);--ink2:light-dark(#5d5850,#b4ada2);--line:light-dark(#1b191622,#efebe322);--card:light-dark(#fff,#211e1b);--red:#e5201c;--wire:light-dark(#f1ece2,#2a2622)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.read{max-width:44em}
+header.top{padding:56px 0 30px;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+h3{font-size:21px}
+.lede{font-size:19px;color:var(--ink2);max-width:42em}
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:30px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+figure{margin:0}
+.ref img{width:100%;display:block;border:1px solid var(--line);border-radius:4px;background:#fff}
+.ref h3{margin:14px 0 4px}
+.ref p{margin:2px 0;font-size:15.5px}
+.k{font-weight:700}
+.dir{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.dir.rec{outline:2px solid var(--red);outline-offset:-1px}
+.tag{display:inline-block;font-size:13px;background:var(--red);color:#fff;border-radius:3px;padding:1px 7px;margin-left:6px;vertical-align:middle;font-family:"Hanken Grotesk"}
+.wf{display:flex;flex-direction:column;gap:6px;margin:14px 0;font-size:12.5px;line-height:1.3;color:var(--ink2)}
+.wf div{background:var(--wire);border-radius:3px;padding:8px 9px}
+.wf .hero{padding:18px 9px;font-size:14px;color:var(--ink)}
+.wf .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;background:none;padding:0}
+.wf .slot{border:1.5px dashed var(--ink2);background:transparent}
+.dir p{font-size:15px;margin:6px 0}
+.q{background:var(--card);border-left:3px solid var(--red);padding:14px 18px;margin:14px 0;border-radius:0 4px 4px 0}
+.q b{display:block;margin-bottom:2px}
+footer{padding:32px 0 60px;color:var(--ink2);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<p style="margin:0 0 10px;color:var(--ink2);font-size:15px">Seeds of Renaissance research · site redesign · draft 13 December 2026</p>
+<h1>Redesigning research.seedsofrenaissance.org</h1>
+<p class="lede">The front door already exists: seedsofrenaissance.org/research is live, beautiful, and does the pitch (papers, stewards, next call). So this site's job is the next step in: say plainly what the group is for, then point to where things are (Substack, the questions, the roadmap, how to join) and hold the work itself. That fits the October web LTP and your two new tasks (a clear landing page; a hand-made roadmap).</p>
+</header>
+
+<section id="before">
+<h2>Before</h2>
+<div class="grid2">
+<figure class="ref"><img src="img/before.jpg" alt="The current research site home: a hero with the title and a group photo, then a file-tree sidebar and a long list of links">
+<h3>This site now</h3>
+<p>Flowershow's stock theme. The hero repeats the title; what the group is for is three links down; current projects (AI sense-making, Thinking well together, the research map) aren't on the page; joining is at the bottom; the file tree crowds the front.</p></figure>
+<figure class="ref"><img src="img/sor-research-top.jpg" alt="seedsofrenaissance.org/research: a large RESEARCH heading in capitals with a line drawing of a tree, a short statement, two buttons, and What, How and Why questions">
+<h3>The front door, live on the SoR site</h3>
+<p>Big heading, one line of purpose, the What / How / Why questions, then the papers as covers. This site should feel like the room behind this door, not a second door.</p></figure>
+</div>
+</section>
+
+<section id="board">
+<h2>Mood board</h2>
+<p class="lede" style="font-size:17px">Small on purpose, to get your reaction before I look further. Pictures, not options.</p>
+<div class="grid2" style="margin-top:24px">
+<figure class="ref"><img src="img/sor-research-papers.jpg" alt="The papers on seedsofrenaissance.org/research: six covers in a grid, each with a small paper number, a title in capitals and one line">
+<h3>SoR /research: the papers</h3>
+<p><span class="k">Take →</span> the family: covers as the face of the work, a quiet number and year, one line each. The publications index here could reuse these covers as they are.</p>
+<p><span class="k">Leave →</span> nothing to leave; the question is only how much of it Flowershow can carry.</p></figure>
+<figure class="ref"><img src="img/mai.jpg" alt="Meaning Alignment Institute: a Research heading over a row of glowing flower-photograph covers, then an About section and lists of names">
+<h3>Meaning Alignment Institute</h3>
+<p><span class="k">Take →</span> the soft flower-photograph covers, one per initiative (each project as an object); About and the people as plain lists; "Want to help? Reach us". (From your ux-patterns research sites.)</p>
+<p><span class="k">Leave →</span> monospace for all the text.</p></figure>
+<figure class="ref"><img src="img/excalidraw.jpg" alt="Excalidraw Plus roadmap: three columns, Backlog, In progress and Shipped, each a list of items with a small hand-drawn icon, a bold title and one line">
+<h3>Excalidraw roadmap (your pick)</h3>
+<p><span class="k">Take →</span> for the roadmap page: three plain columns, each item a bold title and one line, small hand-drawn icons. Readable in a minute; curated by hand while the tasks stay in Beads.</p>
+<p><span class="k">Leave →</span> the purple and the sales button.</p></figure>
+<figure class="ref"><img src="img/longnow.jpg" alt="Long Now Foundation: three clean line-drawn timelines labelled now, nowadays and the long now, on a dark ground">
+<h3>Long Now Foundation</h3>
+<p><span class="k">Take →</span> a simple line drawing that explains the idea sits at the heart of the page. The research map could earn that place once it exists.</p>
+<p><span class="k">Leave →</span> the dark purple ground.</p></figure>
+<figure class="ref"><img src="img/collective2.jpg" alt="collectiveaction.fyi: a numbered In short list of five lines, then dated case rows with a one-word outcome on the right">
+<h3>collectiveaction.fyi (a sibling SoR research site)</h3>
+<p><span class="k">Take →</span> the numbered "In short" list; dated rows with a one-word status on the right, a good shape for projects ("in progress", "published").</p>
+<p><span class="k">Leave →</span> the heavy poster type and the yellow; that's its own look.</p></figure>
+<figure class="ref"><img src="img/sfi.jpg" alt="Santa Fe Institute: a quote carousel with dots, a Learn more button and a grid of news cards">
+<h3>Santa Fe Institute <span style="color:var(--red);font:500 15px 'Hanken Grotesk'">— anti-reference</span></h3>
+<p><span class="k">Why not →</span> on your inspirations board, but the site is institutional: a quote carousel, "Learn more" buttons, a wall of news cards. Nothing on the first screen tells you what they think.</p></figure>
+</div>
+</section>
+
+<section id="options">
+<h2>What is this site for?</h2>
+<p class="lede" style="font-size:17px">The look follows from this, so I'd settle it first. Specimens for the look come next round.</p>
+<div class="grid3" style="margin-top:24px">
+<div class="dir rec">
+<h3>A · The room behind the door <span class="tag">recommended</span></h3>
+<div class="wf">
+<div class="hero">What the group is for, in two sentences. New here? → SoR /research</div>
+<div class="row"><div>Read · Substack</div><div>Join · Friday call</div><div>Roadmap</div></div>
+<div>Now: current projects, dated rows with status</div>
+<div class="slot">Questions: the research map (slot until it's ready)</div>
+<div>Papers and reports (the SoR covers) · About: purpose, how we work, history, stewards</div>
+</div>
+<p><b>Why:</b> what the October web LTP decided (SoR page as the way in, Substack for writing, this as the working base), and what your new landing-page task asks: purpose plus where to look. No duplicate pitch.</p>
+<p><b>Risk:</b> quieter than the front door; it depends on the Now and roadmap pages being kept fresh.</p>
+</div>
+<div class="dir">
+<h3>B · A second front door</h3>
+<div class="wf">
+<div class="hero">Near-copy of SoR /research: big heading, photo, What / How / Why</div>
+<div>Papers as covers</div>
+<div>Stewards, next call, join</div>
+</div>
+<p><b>Why:</b> the subdomain is public and people land here from search.</p>
+<p><b>Risk:</b> the two overlapping homes the web LTP set out to remove, kept in step by hand.</p>
+</div>
+<div class="dir">
+<h3>C · Members' dashboard</h3>
+<div class="wf">
+<div class="hero">One line, then straight to work</div>
+<div>Roadmap (kanban) first</div>
+<div>This week: calls, open questions, drafts in review</div>
+<div>Reference: charter, purpose, history</div>
+</div>
+<p><b>Why:</b> the regulars are the ones who come back.</p>
+<p><b>Risk:</b> a newcomer from search gets no answer; your landing-page task asks for one.</p>
+</div>
+</div>
+</section>
+
+<section id="decide">
+<h2>Two questions</h2>
+<div class="read">
+<div class="q"><b>1. Which job: A, B or C?</b>I recommend A: it is what the October web LTP decided and what your landing-page task asks for.</div>
+<div class="q"><b>2. The board.</b>Which of these speak to you and which don't, and any research-group sites you'd like me to look at?</div>
+<p>Next, on your answers: two or three look specimens for the home, roadmap and an inner page (the research house style and the SoR covers are the obvious starting points), then the build on a branch, merged (and so published) on your yes.</p>
+</div>
+</section>
+<footer>Project: <code>projects/2628-research-site-redesign.md</code> in life-itself/research · Beads <code>sorr-4jw</code>, <code>sorr-l57.35</code>, <code>sorr-l57.36</code> · Screenshots of other sites taken 13 December 2026 for internal reference.</footer>
+</div>
+</body>
+</html>

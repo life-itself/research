@@ -13,7 +13,7 @@
         "name": "Calls"
       },
       {
-        "href": "https://lifeitselfresearch.substack.com/",
+        "href": "https://sorresearch.substack.com/",
         "name": "Newsletter"
       },
       {
@@ -45,7 +45,8 @@
     "/tree/_src",
     "/raw",
     "/templates",
-    "/docs/plans"
+    "/docs/plans",
+    "/projects/2628-research-site-redesign/design"
   ],
   "showSidebar": true,
   "showEditLink": true

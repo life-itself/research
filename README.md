@@ -10,11 +10,11 @@ cta:
     label: Join in
 ---
 
-We are the **Seeds of Renaissance research group**: an open, para-academic community asking how a second renaissance could come about, and what a wiser, saner culture looks like. This site is our home base. It holds what we're for, how we work, our history and our past research. New writing goes out on our [Substack](https://lifeitselfresearch.substack.com/).
+We are the **Seeds of Renaissance research group**: an open, para-academic community asking how a second renaissance could come about, and what a wiser, saner culture looks like. This site is our home base. It holds what we're for, how we work, our history and our past research. New writing goes out on our [Substack](https://sorresearch.substack.com/).
 
 ## Where things are
 
-- **New writing and recordings:** our [Substack](https://lifeitselfresearch.substack.com/).
+- **New writing and recordings:** our [Substack](https://sorresearch.substack.com/).
 - **The wider community:** [Seeds of Renaissance](https://seedsofrenaissance.org/), which this group is part of. Start there if you're new.
 - **Reference and working material:** this site, and its source in the public [GitHub repo](https://github.com/life-itself/research).
 

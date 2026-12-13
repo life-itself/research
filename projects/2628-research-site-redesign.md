@@ -1,0 +1,82 @@
+---
+title: Research site redesign
+type: project
+description: Redesign research.seedsofrenaissance.org so it says what the group is for, shows current work and gives each visitor a clear next step, as part of Seeds of Renaissance.
+created: '2026-12-13'
+owner: rufus
+status: in-progress
+phase: shaping
+parent: life-itself-research
+tracker: beads
+beads:
+- sorr-4jw
+- sorr-l57.35
+- sorr-l57.36
+start: 2026-12-13
+done_when:
+- item: "Rufus has picked a structure and a look from the brief page."
+- item: "From the home page a newcomer can say what the group is for, and reach the next Friday call and the Substack in one click."
+- item: "Current projects and publications are one click from home, and a hand-made kanban roadmap page is linked from it."
+- item: "The research map has a slot it can fill later without a layout change."
+- item: "Checked on desktop and phone, no existing URL broken, and merged to main (which publishes) on Rufus's yes."
+status_notes:
+- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; awaiting Rufus's pick. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
+---
+
+# Research site redesign
+
+Planning: brief (draft 2026-12-13) > mood board and structure sketches (for Rufus's reaction) > build on branch `claude/site-redesign-6b60ef` > merge on Rufus's yes
+
+
+Beads: `sorr-4jw`, also covering `sorr-l57.35` (landing page clear on purpose and where to look), `sorr-l57.36` (roadmap page) and the old Substack links (`sorr-l57.29`). Branch: `claude/site-redesign-6b60ef`. Visual brief page (play-back, before, mood board, structure sketches): [design/index.html](2628-research-site-redesign/design/index.html), also published as a private artifact for review. The design folder is not published on the site (it holds screenshots of other sites).
+
+## Goal
+
+The site makes plain in a few seconds what the SoR research group is for, shows what it is working on and has made, and gives each kind of visitor one clear next step. It reads as part of Seeds of Renaissance.
+
+## Who it's for, and what each needs
+
+| Visitor | Arrives from | Needs |
+|---|---|---|
+| SoR member curious about research | SoR site, a call, the forum | What the group does, the next Friday call, how to join |
+| Possible contributor | A post, a friend | Which questions and projects need help, and a first small task |
+| Outside reader | Search, a paper, Substack | What the group is for, what it has published, who is behind it |
+| The group itself (stewards, members, agents) | Bookmarks | Charter, purpose, history, project pages: the reference base |
+
+## What's fixed
+
+- Flowershow, published from this repo; `layout: plain` and Tailwind for designed pages, `custom.css` for the theme (premium plan).
+- The front door already exists: [seedsofrenaissance.org/research](https://seedsofrenaissance.org/research) is live (pitch, papers as covers, stewards, next call from Luma), built in `sor-website`. This site should not duplicate it.
+- From the web LTP (26 Oct 2026, `projects/2026-10-research-community/`): Substack (now sorresearch.substack.com) is research's front of house for new writing; the SoR site's /research page is the way in from SoR (`sorr-l57.26`, not this work); this repo is the working base and reference.
+- Brand: the SoR design system (`life-itself/design/sor-design-system`) and its two Flowershow styles: the SoR style (flagship pages) and the research house style (reading pages, Inter). Decision there (2026-10-31): landing pages sit closer to the SoR style. No new identity.
+- Not edited here: `projects/2627-research-map*` (its own session) and `purpose-ltp/` (another session). The site leaves a slot for the map.
+
+## Scope
+
+In: home page; navbar and footer (`config.json`, fixing the old Substack link); a "Now" index of current projects; a hand-made, kanban-style roadmap page (Excalidraw's roadmap as the reference; tasks stay in Beads, the page is a curated public view: `sorr-l57.36`); a publications index; a join and contribute page; tidy the About cluster; a slot for the research map; theme CSS.
+
+Out: rewriting the purpose, charter or history; building the map; Substack; the SoR /research page; redirects for old research sites.
+
+## Done-check
+
+1. Rufus has picked a structure and a look from the brief page.
+2. From the home page a newcomer can say what the group is for, and reach the next Friday call and the Substack in one click.
+3. Current projects (AI sense-making, Thinking well together, research map) and the publications are one click from home.
+4. The map slot exists and the map can fill it without a layout change.
+5. A roadmap page, kanban style, is linked from the landing page.
+6. Checked in a browser on desktop and phone; no existing page URL breaks.
+7. Merged to main on Rufus's yes. This repo publishes on push, so merging is publishing.
+
+## Open questions for Rufus
+
+1. **What the site is for.** A: the room behind the door (purpose in two sentences, then signposts to SoR /research, Substack, the questions, the roadmap and joining, then the work itself). B: a second front door copying SoR /research. C: a members' dashboard. Recommended: A, as the web LTP decided and as `sorr-l57.35` asks.
+2. **Mood board.** Reactions, and any research-group sites he likes.
+
+## Notes for the build
+
+- Voice: drop "para-academic" (the SoR /research brief's voice rules rule it out).
+- Calls: `discovery-calls.md` says "most Fridays"; a `.md` page can't run scripts, so link to the Luma calendar or SoR /research for the next call rather than showing it live.
+- Joining: use the purpose LTP's ladder (anyone comments, visible contributors, Fellows, Fellows publish), and say where it isn't built yet.
+- "A first small task" needs a source: `sorr-cn9` (list of small newcomer tasks) or open branches of the map.
+- Before changing anything, save a list of current URLs and link-check it after.
+- Critique of the first draft (subagent, 2026-12-13) shaped the current brief page: front door already live, captions corrected, Antikythera dropped, page cut to two questions.
