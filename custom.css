@@ -424,3 +424,11 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
 .rmap-home p.rmap-home-cap { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 4px; }
 @media (max-width: 640px) { .rmap-home .tr-figure { display: none; } .rmap-home .rmap-phone { display: block; } }
 .nb-map figcaption { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 8px; }
+/* Navbar on mid-size screens: wordmark, seven links and five social icons must fit from 1024px */
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .site-navbar-inner { padding-inline: 24px !important; }
+  .site-navbar-links-container { margin-left: 12px !important; }
+  .site-navbar-links-container .site-navbar-link { margin-inline: 0 !important; padding-inline: 6px !important; font-size: 13.5px !important; }
+  .site-navbar-social-links-container { gap: 8px !important; margin-left: 10px !important; }
+  .site-navbar-site-title::before { width: 280px; height: 26px; }
+}
