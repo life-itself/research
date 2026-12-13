@@ -59,7 +59,7 @@
     "/templates",
     "/tree/_src"
   ],
-  "showSidebar": true,
+  "showSidebar": false,
   "showEditLink": true,
   "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>"
 }
