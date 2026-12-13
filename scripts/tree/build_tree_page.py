@@ -27,6 +27,7 @@ figure = subprocess.run(['node', TREE_RENDER + '/skills/tree-render/share/snippe
     '--title', SHARE_TITLE, '--text', SHARE_TEXT, '--name', 'seeds-of-renaissance-research-map.png',
     '--logo', '/img/brand/seeds-of-renaissance-logo.png|Seeds of Renaissance|https://seedsofrenaissance.org/'],
     check=True, capture_output=True, text=True).stdout.strip()
+figure = figure.replace('<rect width="100%" height="100%" fill="#ffffff"/>', '', 1)   # let the page's paper show
 figure = figure.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
 assert figure.count('class="tr-link"') == 6, 'expected six linked branches in the hero tree'
 
