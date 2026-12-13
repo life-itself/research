@@ -1,67 +1,53 @@
 ---
-title: Research collective — potted history
+title: A short history of the research group
 type: reference
 status: draft
-description: Short history of the Life Itself Research collective, 2016 to October 2026.
+description: Ten years of the research collective, from Life Itself's Research Community in 2016 to the Seeds of Renaissance research group. Covers 2016 to October 2026.
 ---
 
-# Research collective — potted history
+<!-- Timeline: raw HTML, so keep it free of blank lines and Markdown. One <li class="hist-y"> per year; every event has a hist-m span (empty if undated). Styles: custom.css, "History page timeline". -->
+<ol class="hist" aria-label="Timeline, 2016 to 2026">
+<li class="hist-y"><div class="hist-n">2016</div><div class="hist-c"><p class="hist-k">Phase 1 · Research Community</p><ul><li><span class="hist-m"></span><span><b>Research Community begins</b>, informally. Themes: Art/Earth/Tech, Open World, and calls on “wise” medicine, art and so on (“wise-X”).</span></li></ul></div></li>
+<li class="hist-y"><div class="hist-n">2019</div><div class="hist-c"><p class="hist-k">Phase 2 · Institute, then Labs</p><ul><li><span class="hist-m"></span><span><b>Life Itself Institute formed</b>: a core team, more formal, a less open community.</span></li><li><span class="hist-m">2020–22</span><span>Research programme for a Wiser World drafted.</span></li></ul></div></li>
+<li class="hist-y"><div class="hist-n">2022</div><div class="hist-c"><ul><li><span class="hist-m">Jun</span><span><b>Labs launched</b> (the Institute renamed). Research and consulting: web3, EU data sharing, ecosystem mapping.</span></li></ul></div></li>
+<li class="hist-y"><div class="hist-n">2023</div><div class="hist-c"><p class="hist-k">Phase 3 · Reboot</p><ul><li><span class="hist-m">Jan</span><span><b>Reboot as “Life Itself Research”</b>: an open community again, 10–20 people.</span></li><li><span class="hist-m">Apr</span><span>Open call; monthly open meetings.</span></li><li><span class="hist-m">Jun</span><span>First hackathon; forum.</span></li></ul></div></li>
+<li class="hist-y"><div class="hist-n">2024</div><div class="hist-c"><p class="hist-k">Phase 4 · Talks and retreat</p><ul><li><span class="hist-m">Apr</span><span><b>Talks series starts</b> (to May 2025).</span></li><li><span class="hist-m">May</span><span>Second hackathon.</span></li><li><span class="hist-m">Sep</span><span>Research retreat, France.</span></li></ul></div></li>
+<li class="hist-y"><div class="hist-n">2025</div><div class="hist-c"><p class="hist-k">Phase 5 · Diagnosis</p><ul><li><span class="hist-m">Jan</span><span><b>“Where Next” diagnosis</b> of what was holding the group back.</span></li><li><span class="hist-m">Jan</span><span>Research approach approved by WhatsApp poll.</span></li><li><span class="hist-m">Oct</span><span>“Reflections on the Future”.</span></li><li><span class="hist-m">Nov</span><span>Governance framework drafted.</span></li></ul></div></li>
+<li class="hist-y"><div class="hist-n">2026</div><div class="hist-c"><p class="hist-k">Phases 6–7 · Charter, then fellowship</p><ul><li><span class="hist-m">Jan</span><span>Mini-conference and residency with the Institute of Applied Meta Theory (IAM) planned; not held.</span></li><li><span class="hist-m">Apr</span><span><b>Charter signed off</b> (the <a href="/pattern">Research Circle Pattern</a>); members of the WhatsApp group enrolled to 31 Dec 2026.</span></li><li><span class="hist-m">Jun</span><span>Fellowship pivot proposed.</span></li><li><span class="hist-m">Jun–Oct</span><span>Stewards Rufus, Jonah and Bob; Discord; weekly speaker series.</span></li></ul></div></li>
+<li class="hist-y hist-now"><div class="hist-n">Now</div><div class="hist-c"><ul><li><span class="hist-m"></span><span>Under review for integration into <b>Seeds of Renaissance</b>.</span></li></ul></div></li>
+</ol>
 
-A first short pass, built from the [source inventory](ref/sources.md) (read 2026-10-22). Items marked (guess) are inferences, not sourced. Not yet reviewed by Rufus or Jonah.
-
-```
-2016  Research Community begins (informal)
- |    Art/Earth/Tech, Open World, "wise-X"
- |
-2019  Life Itself Institute formed
- |    core team, formal, less open community
- |    2020-22: Wiser World programme drafted
- |
-2022  Institute renamed Labs (Jun launch)
- |    research + consulting: web3, EU data
- |    sharing, ecosystem mapping
- |
-2023  Jan: reboot as "Life Itself Research"
- |    open community again, 10-20 people
- |    Apr: open call, monthly open meetings
- |    Jun: first hackathon, forum
- |
-2024  Apr: talks series starts (to May 2025)
- |    May: second hackathon
- |    Sep: research retreat, France
- |
-2025  Jan: "Where Next" diagnosis (SCQH)
- |    Jan: research approach approved (poll)
- |    Oct: "Reflections on the Future"
- |    Nov: governance framework drafted
- |
-2026  Jan: mini-conference + IAM residency
- |    planned (not held)
- |    Apr: Pattern signed off, WhatsApp
- |    members enrolled to 31 Dec 2026
- |    Jun: fellowship pivot proposed
- |    Jun-Oct: stewards Rufus, Jonah, Bob;
- |    Discord; weekly speaker series
- v
-now   review for integration into Seeds of
-      Renaissance
-```
+<p class="hist-note">A first draft, built from the <a href="/ref/sources">source inventory</a> (read 2026-10-22). Items marked (guess) are inferences, not sourced. Not yet reviewed by the stewards Rufus Pollock and Jonah Wilberg.</p>
 
 ## Phases
 
-**1. Research Community (2016–2019).** An informal programme under Life Itself, with themes (Art/Earth/Tech, Open World) and calls on "wise" medicine, art and so on. The collective's origin. Sources: the 2016 initiative post and the 2016–present meeting minutes.
+### 1. Research Community (2016–2019)
 
-**2. Institute, renamed Labs (2019–2022).** From 2019 the work was formalised as the Life Itself Institute, with a core team (Liam Kavanagh, Theo Cox, Rufus) rather than a general community. Labs is the Institute renamed (Liam's "Goodbye Institute, Hello Labs": from think-tank to "think-do" experiments); it launched in June 2022 as a subsidiary for research and consulting on alternative economics and governance, and technology and society. 2022 outputs: web3 sensemaking guide, EU environmental data-sharing incentives, ecosystem mapping with new EU funding. Also in 2020–22 a "Research Program for a Wiser World" was drafted (no sign it was funded, guess). The 2025 SCQH calls 2019–22 "in abeyance" for the community side.
+An informal programme under Life Itself, with themes (Art/Earth/Tech, Open World) and calls on "wise" medicine, art and so on. The collective's origin. Sources: the 2016 initiative post and the 2016–present meeting minutes.
 
-**3. The 2023 reboot.** Relaunched in January 2023 as an open community of 10–20 participants, called "Life Itself Research" (Rufus's own name history: Research Community, Institute, Labs, Research). Focal areas: inner development and cultural evolution; politics of paradigmatic change; systems transformation. Monthly open meetings, a forum, a June 2023 hackathon and a May 2024 one.
+### 2. Institute, renamed Labs (2019–2022)
 
-**4. Talks and the Sept 2024 retreat (2024–25).** A talks series ran from April 2024 to May 2025. One research retreat (France, September 2024) produced a manifesto, an SCQH and a position-paper skeleton. It covered developmental spaces, narrower than the whole collective.
+From 2019 the work was formalised as the Life Itself Institute, with a core team (Liam Kavanagh, Theo Cox, Rufus) rather than a general community. Labs is the Institute renamed (Liam's "Goodbye Institute, Hello Labs": from think-tank to "think-do" experiments); it launched in June 2022 as a subsidiary for research and consulting on alternative economics and governance, and technology and society. 2022 outputs: web3 sensemaking guide, EU environmental data-sharing incentives, ecosystem mapping with new EU funding. Also in 2020–22 a "Research Program for a Wiser World" was drafted (no sign it was funded, guess). The 2025 SCQH calls 2019–22 "in abeyance" for the community side.
 
-**5. The 2025 diagnosis.** In January 2025 Rufus's SCQH named the problem: too little output and visibility, with unclear membership, governance and agenda. Jonah's guide to the research approach was approved by WhatsApp poll the same month. In the autumn, "Reflections on the Future" took stock, and Naeema drafted a circle framework that became the governance Pattern.
+### 3. The 2023 reboot
 
-**6. Governance pattern (Nov 2025 – Apr 2026).** The Research Circle Pattern (stewardship circle, membership, cadence, sub-circles) was signed off in April 2026. A March 2026 mini-conference with IAM and an IAM scholar residency were planned in January but did not happen. Separately, the 2R movement side (Curators, the Oasis space) ran as its own group and the Oasis wound down in March 2026.
+Relaunched in January 2023 as an open community of 10–20 participants, called "Life Itself Research" (Rufus's own name history: Research Community, Institute, Labs, Research). Focal areas: inner development and cultural evolution; politics of paradigmatic change; systems transformation. Monthly open meetings, a forum, a June 2023 hackathon and a May 2024 one.
 
-**7. Fellowship pivot and stewards (Jun–Oct 2026).** On 5 June stewards agreed to move from an open model to a structured fellowship (selection, defined outputs), but no written plan was found. Jonah has less capacity at the moment; Bob Bunge, as lead steward, runs a weekly speaker series, and the stewards Rufus, Jonah and Bob meet fortnightly. Comms moved WhatsApp → Discord; forum moving to Forum Magnum. Rufus calls it the "Seeds of Renaissance research group".
+### 4. Talks and the Sept 2024 retreat (2024–25)
+
+A talks series ran from April 2024 to May 2025. One research retreat (France, September 2024) produced a manifesto, an SCQH and a position-paper skeleton. It covered developmental spaces, narrower than the whole collective.
+
+### 5. The 2025 diagnosis
+
+In January 2025 Rufus's SCQH (a situation, complication, question and hypothesis memo) named the problem: too little output and visibility, with unclear membership, governance and agenda. Jonah's guide to the research approach was approved by WhatsApp poll the same month. In the autumn, "Reflections on the Future" took stock, and Naeema drafted a circle framework that became the governance Pattern.
+
+### 6. Governance pattern (Nov 2025 – Apr 2026)
+
+The [Research Circle Pattern](/pattern) (stewardship circle, membership, cadence, sub-circles) was signed off in April 2026. A March 2026 mini-conference with IAM and an IAM scholar residency were planned in January but did not happen. Separately, the Second Renaissance (2R) movement side (Curators, the Oasis space) ran as its own group and the Oasis wound down in March 2026.
+
+### 7. Fellowship pivot and stewards (Jun–Oct 2026)
+
+On 5 June stewards agreed to move from an open model to a structured fellowship (selection, defined outputs), but no written plan was found. Jonah has less capacity at the moment; Bob Bunge, as lead steward, runs a weekly speaker series, and the stewards Rufus, Jonah and Bob meet fortnightly. Comms moved WhatsApp → Discord; forum moving to Forum Magnum. Rufus calls it the "Seeds of Renaissance research group".
 
 ## Threads that run through it
 
@@ -70,11 +56,6 @@ now   review for integration into Seeds of
 - **Relation to the 2R movement:** research and 2R have been run as separate groups, with overlapping people.
 - **Thin steward capacity:** a few volunteers (Jonah, Rufus, Naeema, now Bob).
 
-## Notes for the proper post
+## What's next
 
-Work is tracked in Beads in the research repo, epic `sorr-3kr` (tasks `.1`–`.5`); this file is the draft. Intent: a proper history post with a nicer timeline, where every entry links to its source.
-
-- Link the timeline to sources: posts, docs and presentations.
-- Pull out the visioning moments (2016 initiative post; 2023 relaunch post and original research community page; the vision talk in the presentations series; Jan 2025 research approach; Apr 2026 Pattern) as their own section, showing how the vision evolved (`sorr-3kr.2`).
-- Add a publications column: major outputs since 2024 (Second Renaissance white papers, Emergent Power, From Polycrisis to Metacrisis) and earlier Labs reports (`sorr-3kr.3`).
-- Keep guesses marked until Rufus or Jonah confirm.
+A fuller, sourced history post is planned: every timeline entry linked to its source, a section on how the vision evolved, and the group's publications alongside the timeline.

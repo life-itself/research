@@ -432,3 +432,32 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .site-navbar-social-links-container { gap: 8px !important; margin-left: 10px !important; }
   .site-navbar-site-title::before { width: 280px; height: 26px; }
 }
+
+/* History page timeline (history.md, ol.hist). A thin rule with a red pencil dot per year; years in Restora,
+   phase and month labels in Apfel; each event is a two-column grid (date, text). On phones the year sits above. */
+.rendered-mdx:not(.is-plain) > .hist { position: relative; list-style: none; margin: 2em 0 0.5em; padding: 0; }
+.rendered-mdx .hist::before { content: ""; position: absolute; top: 0.9em; bottom: 1.6em; left: 5.875rem; border-left: 1px solid var(--line-2); }
+.rendered-mdx:not(.is-plain) .hist > li.hist-y { position: relative; display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); column-gap: 2.25rem; padding: 0 0 1.6em; margin: 0; }
+.rendered-mdx:not(.is-plain) .hist > li.hist-y > * { margin: 0; }
+.rendered-mdx .hist-y::before { content: ""; position: absolute; left: calc(5.875rem - 4px); top: 0.65em; width: 8px; height: 8px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 4px var(--paper); }
+.rendered-mdx .hist-n { font: 300 30px/1 var(--serif); letter-spacing: -0.01em; color: var(--ink); text-align: right; white-space: nowrap; font-variant-numeric: lining-nums; }
+.rendered-mdx .hist-k { font: 500 13px/1.3 var(--label); color: var(--ink-2); margin: 0.35em 0 0.5em !important; }
+.rendered-mdx:not(.is-plain) .hist-c ul { list-style: none; margin: 0; padding: 0; }
+.rendered-mdx:not(.is-plain) .hist-c li { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); padding: 0; margin: 0; line-height: 1.5; }
+.rendered-mdx:not(.is-plain) .hist-c li + li { margin-top: 0.4em; }
+.rendered-mdx .hist-m { font: 500 13px/1.85 var(--label); color: var(--ink-2); white-space: nowrap; }
+.rendered-mdx .hist b { font-weight: 600; }
+.rendered-mdx .hist-y:not(:has(.hist-k)) .hist-c { padding-top: 0.3em; }
+.rendered-mdx .hist-now .hist-n { font-style: italic; color: var(--ink-2); }
+.rendered-mdx .hist-now::before { background: var(--paper); border: 1.5px solid var(--red); }
+.rendered-mdx .hist-note { font-size: 0.875em; color: var(--ink-2); }
+@media (max-width: 560px) {
+  .rendered-mdx .hist::before { left: 4px; top: 0.6em; }
+  .rendered-mdx:not(.is-plain) .hist > li.hist-y { grid-template-columns: minmax(0, 1fr); padding-left: 1.6rem; }
+  .rendered-mdx .hist-y::before { left: 0; top: 0.45em; }
+  .rendered-mdx .hist-n { text-align: left; font-size: 26px; }
+  .rendered-mdx:not(.is-plain) .hist-c li { grid-template-columns: 3.8rem minmax(0, 1fr); }
+  .rendered-mdx .hist-y:not(:has(.hist-k)) .hist-c { padding-top: 0; }
+  .rendered-mdx:not(.is-plain) .hist-c li:has(> .hist-m:empty) { grid-template-columns: minmax(0, 1fr); }
+  .rendered-mdx .hist-m:empty { display: none; }
+}
