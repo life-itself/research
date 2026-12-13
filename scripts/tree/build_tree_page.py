@@ -42,6 +42,7 @@ vbw, vbh = [float(v) for v in re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', psvg
 x0 = tx + 15.5 - 6                                                                           # just left of the dot
 psvg = psvg.replace(f'viewBox="0 0 {vbw:g} {vbh:g}"', f'viewBox="{x0:.1f} 0 {vbw - x0:.1f} {vbh:g}"', 1)
 psvg = psvg.replace('role="img" aria-label="', 'role="img" aria-label="The research map: ', 1)
+psvg = psvg.replace(' class="tr-anim"', '', 1)   # phones: drawn still. The draw-in left the labels blank on some phones (report 2026-12-13)
 assert psvg.count('class="tr-link"') == 6 and 'text-anchor="end"' not in psvg
 phone = '<div class="rmap-phone"><p class="rmap-phone-q">Is a civilisational rebirth needed, what would it be, and how could it come about?</p>\n' + '\n'.join(l for l in psvg.split('\n') if l.strip()) + '\n</div>'
 
