@@ -413,8 +413,7 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .rmap-list .rmap-full { grid-column: 2; font-size: 17.5px; }
 }
 /* Home hero: the one-level research map, animated and shareable (generated into README.md by scripts/tree/build_tree_page.py) */
-.nb-hero:has(.rmap-home) { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
-.rmap-home .tr-figure { max-width: 760px; }
+@media (min-width: 901px) { .nb-hero:has(.rmap-home) { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 40px; } }
 .rmap-home p.rmap-home-cap { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 4px; }
 @media (max-width: 640px) { .rmap-home .tr-figure { display: none; } .rmap-home .rmap-phone { display: block; } }
 .nb-map figcaption { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 8px; }
