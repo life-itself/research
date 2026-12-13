@@ -11,11 +11,11 @@ On 22–23 October 2026 the research stewards worked through one question: **wha
 
 - **Goal:** clarify the paradigm shift, and seed that clarity into the Seeds of Renaissance (SoR) community and the wider culture.
 - **Core problem:** good conversations rarely become finished, published work that travels. The group posts little medium-form writing, nobody actively distributes what it does publish, the forum can't surface quality, and attention is split across channels. The first two have a deeper cause: too few contributors, because there are no simple procedures volunteers can pick up.
-- **What we'll do:**
-  - one public "front of house" (Substack) plus an informal back room;
-  - an outputs crew, partly paid, that turns calls into posts;
-  - a ladder from open participation up to publishing;
-  - a living map of our research questions.
+- **What we'll do** (status at 13 December 2026):
+  - ✅ One public "front of house", the [Substack](https://sorresearch.substack.com/), plus an informal back room, the website [research.seedsofrenaissance.org](https://research.seedsofrenaissance.org/). Done.
+  - 🚧 An outputs crew, partly paid, that turns calls into posts. In progress.
+  - ⬜ A ladder from open participation up to publishing. Not started.
+  - 🚧 A living map of our research questions. In progress, as its own project: [Seeds of Renaissance research map](../projects/2627-research-map.md).
 - **When:** as soon as possible, from October 2026. Tracked in Beads epic `sorr-l57` in this repo.
 
 ## Goal tree
