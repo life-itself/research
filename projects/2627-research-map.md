@@ -20,16 +20,17 @@ done_when:
 - item: "There is at least one picture of the map good enough to post on LinkedIn or X. (Rufus, 2026-12-13; can come after the first version)"
 - item: "The stewards have reviewed the map, the core team has marked its priority areas, and there is a written decision on how the forum and the wiki follow it. (guess)"
 status_notes:
+- "2026-12-13 — Brief signed off by Rufus (with David Joseph on the call). Decided: start clean from the white papers; the map is a nested question tree; no LTP first. Next: thesis page and top of the tree."
 - "2026-12-13 — Created by Rufus as a major sub-goal of the research purpose LTP (injection 5, 'living question map'). Brief drafted by AI from Rufus's spoken notes; not yet signed off. SCQ polishing handed to its own session."
 ---
 
 # Seeds of Renaissance research map
 
-Planning: brief (draft 2026-12-13) > SCQ polish (second play-back 2026-12-13, awaiting sign-off) > answer the tree, branches 1 and 2 first (next, this thread; an LTP on "make a research map" is not recommended)
+Planning: brief (draft 2026-12-13) > SCQ polish (signed off 2026-12-13 by Rufus) > form chosen: nested question tree, no LTP first ([survey](2627-research-map/good-research-maps.md)) > thesis page and top of the tree (next, this thread)
 
 ## SCQ
 
-Status: draft, second play-back to Rufus 2026-12-13, not yet signed off
+Status: signed off 2026-12-13 by Rufus
 
 ### Situation
 
@@ -69,7 +70,7 @@ Criteria:
 - Living: cheap to keep up to date with AI help.
 - By when: a first version in days, by 2026-12-17 (date is a guess; Rufus said "today or in the next few days").
 - Effort: Rufus and David plus AI sessions, with steward review; no budget. (guess)
-- Off the table: an LTP for making the map (Rufus, 2026-12-13). A new LTP of the second renaissance as a precondition (recommended; to confirm).
+- Off the table: an LTP for making the map (Rufus, 2026-12-13). A new LTP of the second renaissance as a precondition (Rufus, 2026-12-13).
 
 ## Question tree
 
@@ -112,6 +113,6 @@ Full list with a take on each and how far it should shape the map: [inputs note]
 - The map structures the forum (categories/tags) and the wiki (one page per area).
 - Use the research map partly as a way of researching the second renaissance LTP itself.
 - An issue tree or hypothesis tree as the map's structure, possibly with sub-trees (Rufus, 2026-12-13).
-- A thematic view in big circles of areas, like an SVG Rufus made two or three years ago (not yet found), with clusters such as how people change and how culture changes.
+- A thematic view in big circles of areas, like the [old research areas diagram](2627-research-map/assets/research-areas-circles-old.png) from [old.lifeitself.org/research](https://old.lifeitself.org/research): three circles (future systems design; movement building; ontology and culturology), each with four or five sub-areas.
 - A research library, on Rufus's new library system (an aside, later).
 - A two-layer map: a short top tree to steer by, a fuller map beneath (from the inputs note).
