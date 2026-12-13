@@ -20,7 +20,7 @@ done_when:
 - item: "The research map has a slot it can fill later without a layout change."
 - item: "Checked on desktop and phone, no existing URL broken, and merged to main (which publishes) on Rufus's yes."
 status_notes:
-- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; awaiting Rufus's pick. Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
+- "2026-12-13 — Started by a side session at Rufus's request. Brief, mood board and three structure sketches drafted; Rufus chose A with some front door, and asked for a more intellectual, edgier take on the SoR look (next: specimens). Folds in sorr-l57.35 (landing page) and sorr-l57.36 (roadmap page)."
 ---
 
 # Research site redesign
@@ -71,6 +71,14 @@ Out: rewriting the purpose, charter or history; building the map; Substack; the 
 
 1. **What the site is for.** A: the room behind the door (purpose in two sentences, then signposts to SoR /research, Substack, the questions, the roadmap and joining, then the work itself). B: a second front door copying SoR /research. C: a members' dashboard. Recommended: A, as the web LTP decided and as `sorr-l57.35` asks.
 2. **Mood board.** Reactions, and any research-group sites he likes.
+
+## Decisions and feedback
+
+- 2026-12-13, Rufus on the first brief page:
+  - Job: "this is room behind the door but also a second front door to some extent ... the page on the main site is more for people joining in". So: option A, with enough of a front door for readers who land here first.
+  - Look: draw on the SoR design system, but "SoR does have quite an arty feel, and I wonder whether we want a bit more of the intellectual, edgy end". Look at wisdomandai.org (repo `ai-wise`, `site/`), already SoR-like and fully on Flowershow, which could be borrowed directly, and at the mock-ups in the design repo.
+  - Mood board: "i like longnow quite a bit and the hand drawn feeling"; collectiveaction.fyi "so-so".
+  - Roadmap page: Excalidraw's roadmap "got a bit complex and maybe obsidian roadmap is now better".
 
 ## Notes for the build
 
