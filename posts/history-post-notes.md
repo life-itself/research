@@ -36,7 +36,12 @@ Headers as questions, 4 or 5 sections, prose not bullets in the final.
 - 2019: work formalized as the Life Itself Institute – a core team (Liam Kavanagh, Theo Cox, me) rather than a community.
 - Jun 2022: [Labs launched](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/launch-announcement-life-itself-labs.md) as a subsidiary for research and consulting (Liam's [Goodbye Institute, Hello Labs](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/goodby-institute-hello-labs.md): think-tank to "think-do"). [Year-end review](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/life-itself-labs-year-end-review.md): web3 sensemaking guide, EU environmental data-sharing incentives, ecosystem mapping.
 - 2020–22: [Research Program for a Wiser World](https://docs.google.com/document/d/1xxFjwRN2C-MtGnHzhWedftD_f2MlBPAecRKh6YPBET8) drafted, aiming at a funder proposal. No sign it was funded (guess).
-- Papers on **collective wellbeing** and **collective wisdom** from this period – later the basis of Liam's book. Find them and publish them on the site (Beads task). `[need: titles, links – search under way]`
+- Papers on **collective wellbeing** and **collective wisdom** from this period, all by Liam (wisdom became his book). To publish on the site (`sorr-3kr.6`):
+  - [Well-being White Paper](https://docs.google.com/document/d/1ZcKxQZSqmfQQBodn8Y31v6jiIZf3w96PcujXkR4RLzU) (Liam Kavanagh and Laurie Parma, 2019–21); typeset PDF `Collective-Well-being-1-1.pdf` (Jun 2021) in Drive; once downloadable at lifeitself.org/download/4445
+  - Collective Wisdom white paper (2020–21) and an earlier "off-white paper" for comment; the book itself is already public on lifeitself.org
+  - A third Institute white paper, *The Fate of the Master and His Emissary* `[need: check]`
+- Other Institute work: Wiser Policy Forum, Dec 2021 hackathon, Institute workplan and meeting notes (2020 onwards). The Institute → Labs rename draft is dated Nov 2021.
+- Full list of what turned up in Drive: `history-sources-found.md` in the side-session notes (almost all new to [sources](../ref/sources.md)).
 - The point for the post: a small core team doing focused research and consulting – real outputs in a short time.
 
 ### How did the community come back? (2023–2024)
@@ -88,7 +93,7 @@ Also: the [inspirations board](../vision.md) (Frankfurt School, Bauhaus, Black M
 
 A second column next to the timeline. From [papers](../papers.md):
 
-- 2019–22 (Institute): collective wellbeing and collective wisdom papers `[need: list]`
+- 2019–22 (Institute): Well-being White Paper (2021); Collective Wisdom white paper (2021), later Liam's book
 - 2022 (Labs): environmental data-sharing incentives; environmental footprint database business models; [Making Sense of Web3](https://web3.lifeitself.org/)
 - 2023: polycrisis mapping (stakeholder needs; A Boundary Makes a Map); web3 for local government (2 reports)
 - 2024: Papers 1–3 (What and Why, How, From Polycrisis to Metacrisis); Emergent Power; Embodying Collective Transformation; Cohere+
