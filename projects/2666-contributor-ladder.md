@@ -1,7 +1,7 @@
 ---
 title: Contributor ladder
 type: project
-description: A clear path for people in the research group, from commenting to contributing to becoming a Fellow who publishes with us, with criteria for each step and a named person who decides, launched with the membership renewal.
+description: A clear path for people in the research group, from commenting to contributing to becoming a Fellow, for every kind of contribution (research, operations, and sharing the work), with criteria for each step and a named person who decides, launched with the membership renewal.
 created: '2026-12-17'
 owner: rufus
 status: in-progress
@@ -43,14 +43,16 @@ Status: draft, 2026-12-17
 
 - "Regulars attend but don't move into organizing or running things" is one of the undesirable effects in the purpose LTP (effect 7).
 - Other work waits on the ladder: [From dialogue to research](2629-dialogue-to-research.md) wants credit to show on it, and *Contribute* (sor-community project 2663) needs a first step to offer people.
+- The ladder as agreed only covers research: it ends in publishing. The group also needs people for operations (calls, harvesting, tech) and for sharing the work (Substack, social media, the forum, the channels with no owner yet), and they have no path to recognition. (Rufus, 2026-12-17)
 - It is unclear how the ladder relates to the membership in the pattern: whether Fellow is a kind of member, replaces it, or sits alongside it. (guess)
 
 ### Question
 
-**What contributor ladder should the research group launch, and when, so that regulars move from attending to contributing and publishing?**
+**What contributor ladder should the research group launch, and when, so that regulars move from attending to contributing, whether to the research itself, to running the group, or to sharing its work?**
 
 Criteria:
 
+- Covers every kind of contribution: research, operations, and sharing (marketing). Not only publishing research. (Rufus, 2026-12-17)
 - By when: launch with the 31 December 2026 renewal, unless the stewards set a later date. (guess)
 - For whom: people already coming to calls and the forum, and newcomers from the Seeds of Renaissance funnel.
 - Effort: light enough that the stewards can run it without a coordinator, and no heavier with one. (guess)
@@ -59,11 +61,12 @@ Criteria:
 
 ## Question tree
 
-1. **What are the rungs, and what does each ask and offer?** For example, does Fellow come with a byline, the title, a stipend, publishing rights, a vote?
-2. **How does someone move up, and who decides?** Is it automatic (votes, contributions counted), by nomination, or by steward approval? How fast?
-3. **How does the ladder fit membership and the renewal?** Is Fellow the same as a member, and what happens to existing members on 31 December?
-4. **How does it connect to the rest?** The Contribute form and welcomers (2663), harvest credit (2629), small tasks for newcomers (`sorr-cn9`), and stipends from the fund.
-5. **How will we know it works?** What do we count, and when do we review it? This links to throughput measures (`sorr-l57.20`).
+1. **One ladder with tracks, or several ladders?** Do research, operations and sharing share the same rungs, with different work and rewards on each, or does each have its own path?
+2. **What are the rungs, and what does each ask and offer?** For example, does Fellow come with a byline, the title, a stipend, publishing rights, a vote?
+3. **How does someone move up, and who decides?** Is it automatic (votes, contributions counted), by nomination, or by steward approval? How fast?
+4. **How does the ladder fit membership and the renewal?** Is Fellow the same as a member, and what happens to existing members on 31 December?
+5. **How does it connect to the rest?** The Contribute form and welcomers (2663), harvest credit (2629), small tasks for newcomers (`sorr-cn9`), and stipends from the fund.
+6. **How will we know it works?** What do we count, and when do we review it? This links to throughput measures (`sorr-l57.20`).
 
 ## Ideas offered (parked)
 
@@ -71,3 +74,4 @@ Criteria:
 - Fellows earn the right to publish on the front of house (purpose LTP).
 - Draw on the participation-ladder artifact Rufus referenced on 3 December.
 - A menu of graduated ways to contribute, a careers guide, and GiveWiser (sor-community `calls-6ud`).
+- One ladder with three tracks (research, operations, sharing). The rungs are the same in every track and measure commitment and trust: helper, contributor, Fellow. Each track has its own work and rewards, for example publishing for research, owning a channel for sharing, running a process for operations. The promotion subgroup and the outputs crew become the sharing and operations tracks. (AI suggestion, 2026-12-17)
