@@ -3,10 +3,10 @@ title: "Well-being: a white paper"
 subtitle: 
 description: "A true conviction that human well-being is the most important goal would imply revolutionary changes in our lives and our societies. This paper explores what has kept a well-being focus from shaping our private lives, our organisations and our society at large, and proposes ways to reorient ourselves."
 author: Liam Kavanagh and Laurie Parma
-year: 2021
+year: 2018
 project:
 ---
-A white paper from the Life Itself Institute (2021). [Download the PDF](/assets/well-being-white-paper-2021.pdf) (with figures). The text below is from that PDF; its figures are not reproduced here, only their captions.
+A white paper from the Life Itself Institute (2018). [Download the PDF](/assets/well-being-white-paper-2018.pdf) (with figures). The text below is from that PDF; its figures are not reproduced here, only their captions.
 
 ## Executive summary
 
