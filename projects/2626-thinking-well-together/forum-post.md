@@ -2,7 +2,8 @@
 title: "How to argue usefully about AI risk"
 author: Rufus Pollock
 date: 2026-12-17
-status: "draft preview: not yet posted on the forum"
+status: posted
+link: https://forum.seedsofrenaissance.org/posts/EgCRYspuByx9fcFnW/how-to-argue-usefully-about-ai-risk
 venue: forum.seedsofrenaissance.org
 ---
 
