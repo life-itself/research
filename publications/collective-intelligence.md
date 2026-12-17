@@ -6,7 +6,7 @@ author: Liam Kavanagh
 year: 2020
 project:
 ---
-Read and download the white paper [here](https://drive.google.com/file/d/1NHBDtw3MplEuleEQN5oyPJtJ-rfQCgmX/view?usp=sharing).
+[Download the white paper as a PDF](/assets/collective-intelligence-2020.pdf).
 
 ![[../assets/collective-intelligence-header.png]]
 ## Introduction

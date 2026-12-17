@@ -6,7 +6,7 @@ author: Liam Kavanagh and Laurie Parma
 year: 2021
 project:
 ---
-A white paper from the Life Itself Institute (2021). Figures from the original PDF are not reproduced here; their captions are kept.
+A white paper from the Life Itself Institute (2021). [Download the PDF](/assets/well-being-white-paper-2021.pdf) (with figures). The text below is from that PDF; its figures are not reproduced here, only their captions.
 
 ## Executive summary
 
