@@ -1,7 +1,7 @@
 ---
 title: "How to argue usefully about AI risk"
 author: Rufus Pollock
-date: 2026-12-12
+date: 2026-12-17
 status: "draft preview: not yet posted on the forum"
 venue: forum.seedsofrenaissance.org
 ---
@@ -10,16 +10,18 @@ venue: forum.seedsofrenaissance.org
 
 In 2022, superforecasters – people with proven records of accuracy on near-term questions – were asked when an AI would win gold at the International Mathematical Olympiad. Their median answer was 2035, and their forecasts implied a 2.3% chance of it happening by 2025. Domain experts' forecasts implied 8.6%. In July 2025 two AI labs reported gold-medal performance.[^xpt] The experts did little better than the superforecasters overall, and being right in the short run didn't go with any particular view of long-run risk.
 
-We've just started a group to make sense of AI risk, and our questions run to 2100. If the best forecasters miss this badly over 3 years, I don't trust anyone's number for the next 75 – mine included.
+We've just started a group to make sense of AI risk, and that forecast is a useful warning. But a warning about what, exactly? It isn't that nothing about AI can be predicted. Some things can be predicted with near certainty, the way you can be sure winter will be colder than summer without knowing which day will be cold. Computing power and AI capabilities have grown fast for years, and the simplest bet is that they keep growing. On AI, the forecasters erred by assuming change would be slow.
 
-Daniel Kahneman and Gary Klein spent years as intellectual opponents – Kahneman on the errors of intuition, Klein on the expertise of firefighters and intensive-care nurses – before agreeing on when an expert's judgment can be trusted. Two things must hold: the world must be regular enough to be predictable, and the person must get feedback on their calls.[^kk] Long-run AI risk has neither. Nobody has seen the end of this story, and nobody gets graded until it's over.
+What's hard to predict is timing and detail. A ski patroller can be nearly sure a loaded slope will avalanche some time this winter and still not know which day. Seismologists are confident the San Francisco Bay Area will have a major earthquake; nobody can tell you the year.
 
-So I don't think a group can hope to find the right number. What it can do is find where it disagrees and why, and turn that into things the world will reveal, so that in a few years we can see who was looking at it the right way. That creates a little of the feedback the subject lacks. The best evidence I know on how to do it comes from an experiment in which 22 people argued about exactly this for 8 weeks.
+Daniel Kahneman and Gary Klein spent years as intellectual opponents – Kahneman on the errors of intuition, Klein on the expertise of firefighters and intensive-care nurses – before agreeing on when an expert's gut can be trusted. Two things must hold: the world must be regular enough to be predictable, and the person must get feedback on their calls.[^kk] Gut judgments about what AI will do to us by 2100 fail both: there's no track record of regular patterns to learn from, and nobody gets graded until it's over. But the trends, and the logic of what follows from them, can be checked now.
+
+So I think a group should split its question in two. Whether AI will outdo us at almost everything may be closer to the avalanche than people assume, and it can be argued from evidence and logic. When, and what happens then, is where reasonable people differ – and there the aim is to find out why, and turn the disagreement into things the world will reveal, so that in a few years we can see who was reading it right. The best evidence I know on how this plays out comes from an experiment in which 22 people argued about exactly this for 8 weeks.
 
 > **In short**
 >
-> - On AI risk, nobody's judgment is backed by feedback, superforecasters' included. Aim to understand the disagreement.
-> - When skeptics and worriers argued for 8 weeks, they understood each other well and barely moved. But they agreed on far more than their headline numbers suggested. The real split was over *when*, and over basic assumptions about how the world works.
+> - Some things about AI are fairly predictable, such as capabilities continuing to grow. Others aren't, such as when the big changes come and what they lead to. Keep the two apart.
+> - When skeptics and worriers argued for 8 weeks, they barely moved. But both put about 90% on AI out-thinking humans by 2100. The real split was over *when* AI takes over as the main force shaping the future – 2045 or 2450 – and over basic assumptions about how the world works.
 > - What our group will try: write before talking; separate "whether" from "when"; ask what evidence would move each person; watch for arguments that cut both ways; write the cruxes down and check back.
 
 ## 22 people, 8 weeks
@@ -34,7 +36,7 @@ It wasn't for lack of understanding. At the end, each side was asked to list the
 
 The headline gap – a tenth of a percent against a fifth – hides a lot of common ground. Both groups put about 90% on AI out-thinking humans in over 95% of economically relevant domains by 2100. Asked about the next thousand years, they gave similar odds of something severely bad happening because of AI: 30% from the skeptics, 40% from the concerned. Many skeptics regarded their own numbers as worryingly high. One said that for them a 1% risk *is* a high risk.
 
-Where they really split was timing. Asked when, if ever, AI will displace humans as the main force shaping the future, the typical concerned participant said 2045. The typical skeptic said 2450 – four centuries later.
+So on whether AI gets there, they largely agreed. Where they split was timing. Asked when, if ever, AI will displace humans as the main force shaping the future, the typical concerned participant said 2045. The typical skeptic said 2450 – four centuries later.
 
 ## Where the disagreement lived
 
@@ -50,7 +52,7 @@ None of this is a recipe, but it points to some practical habits.
 
 **Write before you talk.** Kahneman was surprised that informed groups don't start with everyone writing their conclusion on a slip of paper. If they don't, he said, the discussion breeds conformity, and errors that should cancel out reinforce each other instead.[^kk]
 
-**Separate "whether" from "when".** A lot of what sounds like a fight about danger may be a fight about timing. Ask both questions, and keep the answers apart.
+**Separate "whether" from "when".** A lot of what sounds like a fight about danger may be a fight about timing. Ask both questions and keep the answers apart. Argue the first from trends and logic; for the second, look for what each person would need to see.
 
 **Ask each person what would move them.** The skeptics wanted demonstrations; several of the concerned were moved by how governments reacted. Knowing what evidence someone would accept tells you more than their number does.
 
