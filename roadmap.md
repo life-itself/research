@@ -17,7 +17,7 @@ layout: plain
       </div>
       <div class="kb-col kb-next">
         <div class="kb-h" role="heading" aria-level="2"><img src="/assets/img/roadmap/pot.svg" alt="A seedling in a pot" /><span>Next</span><small>Planned</small></div>
-        <div class="kb-card" data-bead="sorr-l57.19"><b>A ladder for contributors</b><span>From commenting, to visible contributor, to Fellows who publish with us.</span><em>With the 31 December renewal</em></div>
+        <a class="kb-card" data-bead="sorr-99r" href="/projects/2666-contributor-ladder"><b>A ladder for contributors</b><span>From commenting, to visible contributor, to Fellows who publish with us.</span><em>With the 31 December renewal</em></a>
         <div class="kb-card"><b>Paper 7: Cultural Evolution and Paradigmatic Change</b><span>What drives shifts in cultural paradigms, and why conscious cultural evolution is what this moment needs.</span><em class="q">How?</em><em>Coming</em></div>
         <div class="kb-card"><b>Small tasks for newcomers</b><span>About five small, self-contained tasks anyone can take after a call.</span></div>
       </div>
