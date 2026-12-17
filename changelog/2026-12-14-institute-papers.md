@@ -9,4 +9,4 @@ Three pieces from the Life Itself Institute's 2020–21 work are now on the rese
 - **[Collective Wisdom in the West](https://research.seedsofrenaissance.org/publications/collective-wisdom-in-the-west)** (2021), Liam Kavanagh's book on how Enlightenment ideals hardened into blind spots, with a preview and a link to order it.
 - **[The Fate of "The Master and His Emissary"](https://research.seedsofrenaissance.org/publications/master-and-his-emissary)** (2021), Liam's essay on how Iain McGilchrist's book was received and how later science bears on its thesis.
 
-They sit behind Paper 6, Wisdom and Wanting What's Good, and the collective wisdom branch of the research map.
+They sit behind Paper 6, Wisdom and Wanting What's Good, and the research map question [what is wisdom, in a person and in a culture?](https://research.seedsofrenaissance.org/tree/b6)
