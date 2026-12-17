@@ -38,7 +38,7 @@ Headers as questions, 4 or 5 sections, prose not bullets in the final.
 - 2020–22: [Research Program for a Wiser World](https://docs.google.com/document/d/1xxFjwRN2C-MtGnHzhWedftD_f2MlBPAecRKh6YPBET8) drafted, aiming at a funder proposal. No sign it was funded (guess).
 - Papers on **collective wellbeing** and **collective wisdom** from this period, all by Liam (wisdom became his book). To publish on the site (`sorr-3kr.6`):
   - [Well-being White Paper](https://docs.google.com/document/d/1ZcKxQZSqmfQQBodn8Y31v6jiIZf3w96PcujXkR4RLzU) (Liam Kavanagh and Laurie Parma, 2018); typeset PDF `Collective-Well-being-1-1.pdf` (Jun 2021) in Drive; once downloadable at lifeitself.org/download/4445
-  - Collective Wisdom white paper (2020–21) and an earlier "off-white paper" for comment; the book itself is already public on lifeitself.org
+  - Collective Wisdom white paper (2019–20) and an earlier "off-white paper" for comment; the book itself is already public on lifeitself.org
   - A third Institute white paper, *The Fate of the Master and His Emissary* `[need: check]`
 - Other Institute work: Wiser Policy Forum, Dec 2021 hackathon, Institute workplan and meeting notes (2020 onwards). The Institute → Labs rename draft is dated Nov 2021.
 - Full list of what turned up in Drive: `history-sources-found.md` in the side-session notes (almost all new to [sources](../ref/sources.md)).
@@ -93,7 +93,7 @@ Also: the [inspirations board](../vision.md) (Frankfurt School, Bauhaus, Black M
 
 A second column next to the timeline. From [papers](../papers.md):
 
-- 2018–22 (Institute): Well-being White Paper (2018); Collective Wisdom white paper (2021), later Liam's book
+- 2018–22 (Institute): Well-being White Paper (2018); Collective Wisdom white paper (2019–20), later Liam's book (2021)
 - 2022 (Labs): environmental data-sharing incentives; environmental footprint database business models; [Making Sense of Web3](https://web3.lifeitself.org/)
 - 2023: polycrisis mapping (stakeholder needs; A Boundary Makes a Map); web3 for local government (2 reports)
 - 2024: Papers 1–3 (What and Why, How, From Polycrisis to Metacrisis); Emergent Power; Embodying Collective Transformation; Cohere+
