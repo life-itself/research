@@ -6,7 +6,7 @@ author: Liam Kavanagh
 year: 2021
 project:
 ---
-A book that grew out of the Life Itself Institute's collective wisdom white paper (2020–21). [Order the book](https://www.amazon.co.uk/Collective-Wisdom-West-shadows-Enlightenment/dp/1914568028) or read more on [Life Itself](https://lifeitself.org/collective-wisdom).
+A book from the Life Itself Institute's research program, written by Liam while he was head of research there and funded by Life Itself. It grew out of the Institute's collective wisdom white paper (2020–21). [Order the book](https://www.amazon.co.uk/Collective-Wisdom-West-shadows-Enlightenment/dp/1914568028) or read more on [Life Itself](https://lifeitself.org/collective-wisdom).
 
 ## A preview
 
