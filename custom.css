@@ -461,3 +461,18 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
   .rendered-mdx:not(.is-plain) .hist-c li:has(> .hist-m:empty) { grid-template-columns: minmax(0, 1fr); }
   .rendered-mdx .hist-m:empty { display: none; }
 }
+
+/* Changelog page: Flowershow's own layout, given the page width and the house type */
+.layout-inner:has(.changelog) { max-width: 1120px !important; }
+.layout-inner:has(.changelog) .layout-inner-center { max-width: none !important; }
+.changelog { max-width: 1040px !important; margin-inline: auto; }
+.changelog-title { font: 400 clamp(40px, 5vw, 60px)/1.05 var(--serif) !important; letter-spacing: -.01em; color: var(--ink); }
+.changelog-entry { grid-template-columns: 180px minmax(0, var(--measure)) !important; column-gap: 48px; border-color: rgba(11,11,11,.12) !important; }
+.changelog-entry-date { font: 500 13.5px var(--label) !important; color: var(--red-ink) !important; text-decoration: none !important; }
+.changelog-entry-title { font: 400 30px/1.15 var(--serif) !important; letter-spacing: -.005em; }
+.changelog-entry-title a { color: var(--ink) !important; text-decoration: none !important; }
+.changelog-entry-body.rendered-mdx { font-size: 17.5px !important; line-height: 1.6 !important; }
+.changelog-entry-body img { border-radius: 6px; border: 1px solid rgba(11,11,11,.1); }
+@media (max-width: 760px) {
+  .changelog-entry { grid-template-columns: 1fr !important; row-gap: 6px; }
+}
