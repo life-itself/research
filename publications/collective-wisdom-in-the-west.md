@@ -16,5 +16,6 @@ I feel the most skillful response is not found in new ideas, but new approaches 
 
 ## Related
 
+- [The Equality Complex](the-equality-complex.md) – Liam's companion essay (2021) and the 2020 pamphlet *Questioning Equality*
 - [Collective Intelligence: towards a conversation](collective-intelligence.md) – the sibling Institute white paper (2020)
 - [Collective Wisdom vs Collective Intelligence – some reflections](https://lifeitself.org/blog/collective-wisdom-reflections) (2020)

@@ -26,6 +26,7 @@ The Seeds of Renaissance papers, each on its own page on the SoR site.
 - [What's the Real Deal on Web3?](publications/real-deal-on-web-3-gfoa.md) and [Cryptocurrency: Fairy Tale or Future?](publications/cryptocurrency-gfoa.md) (2023)
 - [Incentivising Environmental Data Generation and Access](publications/incentivising-environmental-data-sharing.md) and [Business Model Options for an Environmental Footprint Database](publications/business-models-environmental-footprint-data.md) (2022)
 - [Collective Wisdom in the West: Beyond the Shadows of the Enlightenment](publications/collective-wisdom-in-the-west.md) (2021, book, from the Institute's collective wisdom work)
+- [The Equality Complex](publications/the-equality-complex.md) (2021, essay, with the 2020 pamphlet *Questioning Equality*)
 - [Well-being: a white paper](publications/collective-wellbeing.md) (2021, Life Itself Institute)
 - [The Fate of "The Master and His Emissary"](publications/master-and-his-emissary.md) (2021, Life Itself Institute)
 - [Collective Intelligence: towards a conversation](publications/collective-intelligence.md) (2020, Life Itself Institute)
