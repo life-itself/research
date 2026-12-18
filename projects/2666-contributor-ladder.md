@@ -34,6 +34,7 @@ Status: draft, 2026-12-17
 - The [purpose LTP](../purpose-ltp/README.md) (signed off 23 October 2026) chose a ladder as its answer to "open or selective membership?": anyone can comment, upvoted people become visible contributors, then Fellows, and Fellows earn the right to publish on the front of house.
 - [/contribute](../contribute.md) lists three rungs (comment, contribute, become a Fellow) and says Fellows are "being set up with the membership renewal at the end of 2026".
 - Two Beads tasks cover it, both open since 23 October: define the rungs and criteria (`sorr-l57.24`), and launch the ladder at the 31 December renewal (`sorr-l57.19`).
+- Rung names are settled: comment, contribute, Fellow. (Rufus, 2026-12-18)
 - The [pattern](../pattern.md) already sets out membership, with benefits and approval by the stewards.
 - The forum now has voting (ForumMagnum), and the Open Collective fund could pay small stipends.
 
@@ -74,4 +75,4 @@ Criteria:
 - Fellows earn the right to publish on the front of house (purpose LTP).
 - Draw on the participation-ladder artifact Rufus referenced on 3 December.
 - A menu of graduated ways to contribute, a careers guide, and GiveWiser (sor-community `calls-6ud`).
-- One ladder with three tracks (research, operations, sharing). The rungs are the same in every track and measure commitment and trust: helper, contributor, Fellow. Each track has its own work and rewards, for example publishing for research, owning a channel for sharing, running a process for operations. The promotion subgroup and the outputs crew become the sharing and operations tracks. (AI suggestion, 2026-12-17)
+- One ladder with three tracks (research, operations, sharing). The rungs are the same in every track and measure commitment and trust: comment, contribute, Fellow. Each track has its own work and rewards, for example publishing for research, owning a channel for sharing, running a process for operations. The promotion subgroup and the outputs crew become the sharing and operations tracks. (AI suggestion, 2026-12-17)
