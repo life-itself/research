@@ -24,7 +24,8 @@ status_notes:
 
 **Start here**
 
-- [Forum post](2626-thinking-well-together/forum-post.md): the readable version, with stories and footnotes (draft).
+- [Forum post](2626-thinking-well-together/forum-post.md): the readable version, posted on the [forum](https://forum.seedsofrenaissance.org/posts/EgCRYspuByx9fcFnW/how-to-argue-usefully-about-ai-risk) on 17 Dec 2026.
+- [Since 2023](2626-thinking-well-together/since-2023.md): what has happened to the 2023 AI risk cruxes, checked Dec 2026.
 - [Guide for hosts](2626-thinking-well-together/guide.md): six habits and a 90-minute session plan.
 - [Full report](2626-thinking-well-together/report.md): 20 graded findings; the first page stands alone.
 

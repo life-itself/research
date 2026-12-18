@@ -71,7 +71,51 @@ We'll report back on how this goes. Meanwhile:
 - Has anyone kept a list of cruxes in a group and come back to it years later?
 - The superforecasters underestimated AI badly in the short run. Should that change how much weight we give their low long-run numbers?
 
-The wider review behind this, of 181 sources on how groups think together, is [here](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/report), with a [short guide for hosts](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/guide). The [notes on the three sources above](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/close-reading-notes) give page references.[^how]
+Two appendices follow, for anyone who wants more: what has happened to the 2023 group's cruxes since, and what a wider review of research on group thinking found.[^how]
+
+## Appendix A: what has happened since 2023
+
+The 2023 group named questions that would resolve by 2030 and would shift their views. Three and a half years on, here is what the world has shown on the main ones. The [full note, with sources](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/since-2023), has the detail.
+
+**Whether.** Nothing needed to move: both groups already put about 90% on AI outdoing people at nearly all economic work by 2100.
+
+**When.** This has moved most, towards the concerned. AI passed milestones years ahead of forecasts, the maths olympiad among them. In the Forecasting Research Institute's 2026 panel, superforecasters put general AI slightly *earlier* than the experts do (2047 against 2050, if it arrives). A date four centuries out – the typical skeptic's 2450 – is now the hardest position to hold, though capable AI and AI in charge are different things.
+
+**Danger.** Mixed, and each side can read it its own way. The concerned can point to deception and shutdown resistance in lab tests, and a few rare cases of a model hiding what it did in real use. Skeptics can point out that nearly all of this was provoked in tests, that the harm so far has come from people using AI, and that no model has copied itself, seized resources or resisted shutdown in the wild.
+
+**Would it move them?** By their own cruxes, not much yet. None has resolved. Even a full "yes" on the best one, evaluators finding AI that can replicate itself, would take the typical skeptic from 0.1% to about 1%.
+
+| Crux (2023 odds by 2030: concerned / skeptic) | What has happened | Favours so far |
+|---|---|---|
+| Evaluators find AI can replicate itself and evade shutdown (25% / 1%) | UK government testers: success on replication sub-tasks rose from under 5% to over 60% (report, Dec 2025). METR, May 2026: small rogue deployments plausible, robust ones not; no agent seen paying its own way | Concerned, weakly |
+| A developer tries to shut down a $10m+ model for power-seeking (30% / 5%) | Anthropic held one model back for its hacking skill (Apr 2026), then released the same class with safeguards. None destroyed | Neither |
+| Sustained deception of experts (15% / 5%) | Deception in designed tests at several labs (2025); rare cover-ups in internal use (2026); no sustained real-world case | Concerned, weakly |
+| AI writes and deploys better AI without permission (10% / 2%) | AI now does much lab engineering, under human direction. METR can't rule out sharp acceleration but sees none yet | Neither as worded |
+| Warning shot: 10,000 deaths or $10bn damage in three days (17% / 3%) | AI-run hacking campaigns growing; nothing near the threshold | Skeptics |
+| 10,000 lines of bug-free code (65% / 70%); a famous maths problem solved (10% / 20%) | Software tasks that take people roughly 27–40 hours (wide error bars); partial progress on maths, not the famous problem | Concerned on timing; coding close, maths not |
+| US law requiring testing before deployment (80% / 10%) | Biden order rescinded (Jan 2025); June 2026 order voluntary | Skeptics' prediction, though it had no bearing on either side's risk number |
+| Enforced pause, or a safety body including the US and China (5–25% / 3–15%) | Non-binding New Delhi declaration (Feb 2026); no pause, no body | Neither |
+| Corporate AI investment collapses (12% / 5%) | Record $582bn in 2025 | Neither |
+| Peers change their minds (30% / 5% for superforecasters reaching 5% risk) | No re-survey found | Unknown |
+
+## Appendix B: what the wider review found
+
+Behind this post is a [review of 181 sources](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/report) on how groups think together. The main points:
+
+**Talking does less for a group's thinking than it feels like it does.** When a question has an answer that can be shown to be right, discussion spreads it fast. When it hasn't, the best small experiment we found had free-talking groups reasoning no better than people on their own.
+
+**Six cheap habits fit the best evidence:**
+
+1. Write alone before talking, then share everything at once.
+2. Start with reasons and questions, not positions, and keep first numbers private.
+3. Talk in fours or fives, and mix people who see the question differently. By about ten, the main speaker sets the view.
+4. Keep every point in view: one person keeps a simple shared picture, with a box for what doesn't fit.
+5. Stop and sum up before moving on, including what is still disputed.
+6. The host runs the process and keeps their own view back.
+
+**Three caveats.** Almost nothing has been tested on a group like ours – unpaid, online, meeting for weeks on a question nobody can check. More sharing, more agreement and more enjoyment are not the same as better thinking: in the largest facilitation experiment, groups shared more and chose no better. And no one has tested a question tree in a live discussion group; use one to find and arrange questions, not to multiply probabilities along its branches.
+
+**Several famous ideas have weaker evidence than their reputation suggests:** groupthink as a model, equal turn-taking as the key to "group intelligence", diversity as a reliable performance boost, and the idea that deliberation changes minds for good (shifts mostly faded within a year).
 
 [^xpt]: Simas Kučinskas and others, [*Assessing Near-Term Accuracy in the Existential Risk Persuasion Tournament*](https://forecastingresearch.org/near-term-xpt-accuracy), Forecasting Research Institute, 2025. The forecasts were made in June–October 2022, before ChatGPT. The question asked by what year an AI would win gold; the 2.3% and 8.6% are the probabilities for 2025 implied by each group's forecasts, and about 30 superforecasters answered each AI question. The question was not formally resolved when the report came out. Across four AI benchmarks, superforecasters gave an average of 9.7% to what actually happened, and experts 24.6%. Both groups were too optimistic about green technology. Being accurate on the short-term questions did not go with any particular view of long-term risk.
 
@@ -79,4 +123,4 @@ The wider review behind this, of 181 sources on how groups think together, is [h
 
 [^roots]: Josh Rosenberg and others, [*Roots of Disagreement on AI Risk*](https://forecastingresearch.org/pdf/roots-of-disagreement-on-ai-risk.pdf), Forecasting Research Institute, 2024. The figures are medians. "Catastrophe" here means extinction or an unrecoverable collapse. The 1,000-year question covered extinction, a halving of the population, or a collapse in well-being caused by AI. The "conjunctive" summaries are from the end-of-project survey (pages 20–21). The 5% figure is for the median pair: 1.2 of 22.7 percentage points.
 
-[^how]: These three sources were read in full for this post. The wider review was done largely by AI research agents, working to a [written brief](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/brief), with other agents checking citations; about a quarter of its 181 sources were seen only as an abstract or summary.
+[^how]: The three sources in the main post were read in full; [notes with page references](https://research.seedsofrenaissance.org/projects/2626-thinking-well-together/close-reading-notes). The wider review and Appendix A were done largely by AI research agents, with other agents checking the facts against the sources; about a quarter of the review's 181 sources were seen only as an abstract or summary.
