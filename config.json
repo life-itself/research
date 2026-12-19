@@ -16,6 +16,10 @@
         "name": "Papers"
       },
       {
+        "href": "/posts",
+        "name": "News"
+      },
+      {
         "href": "/join",
         "name": "Join in"
       },
