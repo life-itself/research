@@ -105,18 +105,18 @@ B  WHAT  What would the emerging paradigm, or paradigms,
 
 - **Status:** argued. White paper 1 and a book sketch define it; a forum thread proposes seven differences from the first Renaissance. No outside test, and the group has not agreed a wording (the 2024 calls asked "what do we count?").
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), sections 6 and 10.
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), sections 6 and 10.
   - [First sketch from the book draft](https://forum.seedsofrenaissance.org/posts/3RvYp44rXWrq4f9bY/what-is-the-second-renaissance-first-sketch-from-book-draft).
-  - [Distinguishing the first and second renaissance](https://forum.seedsofrenaissance.org/posts/Rj7KHReWy2xNBZafM/distinguishing-between-the-first-and-second-renaissance) and thread [#960](https://github.com/orgs/life-itself/discussions/960).
+  - [Distinguishing the first and second renaissance](https://forum.seedsofrenaissance.org/posts/Rj7KHReWy2xNBZafM/distinguishing-between-the-first-and-second-renaissance) (the thread moved there from GitHub).
 - **Good first questions:**
-  - B1.3: take the seven proposed differences in #960 and mark each as well supported, disputed or a guess, with one source.
+  - B1.3: take the seven proposed differences in that post and mark each as well supported, disputed or a guess, with one source.
 
 ### B2 What are its views and values, what do they look like when lived, and what does it keep from modernity?
 
 - **Status:** argued. White paper 1 gives a table (modern, postmodern, emerging) and six marks. It is a sketch from a few authors, not a tested account, and the "when lived" part is thin.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), sections 11 and 12.
-  - [Primacy of being](https://lifeitself.org/primacy-of-being) and [#994](https://github.com/orgs/life-itself/discussions/994) (what the new society looks like).
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), sections 11 and 12.
+  - [Primacy of being](https://lifeitself.org/primacy-of-being) and [What is the Second Renaissance? first sketch from book draft](https://forum.seedsofrenaissance.org/posts/3RvYp44rXWrq4f9bY/what-is-the-second-renaissance-first-sketch-from-book-draft) (what the new society looks like).
   - The 2022 outline of what we are transitioning to: [Cultivating an Emerging Paradigm](https://lifeitself.org/blog/cultivating-an-emerging-paradigm).
 - **Good first questions:**
   - B2.4: list ten gains of modernity (rights, medicine, science) and how an emerging paradigm would keep each.
@@ -126,9 +126,9 @@ B  WHAT  What would the emerging paradigm, or paradigms,
 
 - **Status:** untouched, apart from scattered threads. The papers say "new social and economic institutions" and stop. A sub-tree on future systems is likely.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), section 12, last mark.
-  - Threads on Buddhist economics ([#48](https://github.com/orgs/life-itself/discussions/48)) and a PPE of the future ([#487](https://github.com/orgs/life-itself/discussions/487)).
-  - The teal organisations thread: [#968](https://github.com/orgs/life-itself/discussions/968).
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), section 12, last mark.
+  - Threads on Buddhist economics ([#48](https://github.com/orgs/life-itself/discussions/48)) and a PPE of the future ([A curriculum for the leaders of the future](https://forum.seedsofrenaissance.org/posts/dtCQczjyPLzneezDb)).
+  - The teal organisations thread: [What does a teal organization look like?](https://forum.seedsofrenaissance.org/posts/EEynqLxqwGdDvRCGT/what-does-a-teal-organization-look-like).
 - **Good first questions:**
   - B3.1: collect five proposals for an economy beyond growth (doughnut, Buddhist, steady-state and others) and list what each measures instead of GDP.
 
@@ -136,8 +136,8 @@ B  WHAT  What would the emerging paradigm, or paradigms,
 
 - **Status:** argued thinly. White paper 1 says religion in some form is near-inevitable and calls for a non-dogmatic return of the sacred, and that art leads. These are claims with little evidence offered.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), sections 5 and 11 (religion and spirituality; art leads, with the Cimabue, Perugino and Picasso images).
-  - Thread on religion and spirituality in the future: [#994](https://github.com/orgs/life-itself/discussions/994).
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), sections 5 and 11 (religion and spirituality; art leads, with the Cimabue, Perugino and Picasso images).
+  - Thread on religion and spirituality in the future: [What is the Second Renaissance? first sketch from book draft](https://forum.seedsofrenaissance.org/posts/3RvYp44rXWrq4f9bY/what-is-the-second-renaissance-first-sketch-from-book-draft).
 - **Good first questions:**
   - B4.4: list ten cases where art showed a new view before politics or business did, and ten where it followed.
 
@@ -155,8 +155,8 @@ B  WHAT  What would the emerging paradigm, or paradigms,
 
 - **Status:** argued. The 2026 wisdom paper sets out the problem (decisions by measurement, the role of felt judgement, who is wise) with one case study (Alexander). "Who decides" and the measures are open.
 - **What is known:**
-  - [Wisdom and Wanting What's Good](https://seedsofrenaissance.org/papers/wisdom) ([source](https://github.com/life-itself/papers/blob/main/wisdom/essay.md)).
-  - On inner development goals and who decides: [#1154](https://github.com/orgs/life-itself/discussions/1154).
+  - [Wisdom and Wanting What's Good](https://seedsofrenaissance.org/papers/wisdom).
+  - On inner development goals and who decides: [Inner Development Goals and Lene Rachel Andersen](https://forum.seedsofrenaissance.org/posts/bpuKc8SxtSes7WMvv/inner-development-goals-and-lene-rachel-andersen).
 - **Good first questions:**
   - B6.4: list ten existing indices of wellbeing or good government and note what each leaves out.
 
@@ -164,7 +164,7 @@ B  WHAT  What would the emerging paradigm, or paradigms,
 
 - **Status:** untouched as research. The papers admit the risk ("it will meet its downfall") but offer no cases or guards.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), section 11 opening, and section 12 on the Integral movement.
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), section 11 opening, and section 12 on the Integral movement.
   - Call notes, 15 March 2024 (a movement can fail by being ignored or adopted too loosely): [2024 Q1](https://github.com/orgs/life-itself/discussions/962). See also D7.
 - **Good first questions:**
   - B7.2: list five ideologies that began as liberation and ended as coercion, and note the step where each turned.

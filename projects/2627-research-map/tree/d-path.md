@@ -128,43 +128,43 @@ D  What is the path from where we are to the emerging
 ## D1 Stepping stones
 
 - **Status:** argued. The How paper sets out pockets, a wider community and a movement, and a worst case where pockets carry ideas through collapse. It does not lay out stones one by one, and Unger's argument is not in the repo.
-- **What is known:** [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (levels, "where are we", bottom-up thinking); [Darkness before dawn](https://github.com/life-itself/papers/blob/main/dark-renaissance/essay.md) (what to do given breakdown); [seed map, item 9](../../../question-map.md); [2024-04-12 call, theory of change](https://github.com/orgs/life-itself/discussions/1072).
+- **What is known:** [How, paper 2](https://seedsofrenaissance.org/papers/how) (levels, "where are we", bottom-up thinking); [Darkness before dawn](https://seedsofrenaissance.org/blog/darkness-before-dawn) (what to do given breakdown); [seed map, item 9](../../../question-map.md); [2024-04-12 call, theory of change](https://github.com/orgs/life-itself/discussions/1072).
 - **Good first questions:** D1.2 (take the How paper's end state and write the three steps before it, as a list). D1.4 (list five groups that carried ideas through a collapse and what they kept).
 
 ## D2 Where effort goes first
 
 - **Status:** argued. The How paper says pockets first, movement from early on, depth before scale. The group split on this in 2024 and nothing tests it. It hangs on C1.4, C4.1 and C4.2.
-- **What is known:** [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (bottom-up thinking; building a movement); [seed map, item 9](../../../question-map.md); [2024 calls](https://github.com/orgs/life-itself/discussions/1072) (theory of change versus theory of intervention).
+- **What is known:** [How, paper 2](https://seedsofrenaissance.org/papers/how) (bottom-up thinking; building a movement); [seed map, item 9](../../../question-map.md); [2024 calls](https://github.com/orgs/life-itself/discussions/1072) (theory of change versus theory of intervention).
 - **Good first questions:** D2.5 (list what in our plans would change if C4.1 came back "views follow"). D2.1 (put the theories of change heard on the calls in a table and mark each as systems, individuals or relationships).
 
 ## D3 Spaces, communities and practices
 
 - **Status:** evidence gathered, for D3.3 only (some survival data on communities); argued for the rest. Case studies were proposed in 2023 and not written.
-- **What is known:** [Developmental Spaces paper](https://seedsofrenaissance.org/papers/developmental-spaces); [Building the Field for Developmental Spaces](../../../projects/building-the-field-developmental-spaces.md); [survival data on communities (#144)](https://github.com/orgs/life-itself/discussions/144); [Embodying Collective Transformation report](../../../publications/embodying-collective-transformation-report.md); [case studies proposed (#872)](https://github.com/orgs/life-itself/discussions/872).
+- **What is known:** [Developmental Spaces (paper 4)](https://seedsofrenaissance.org/papers/developmental-spaces); [Building the Field for Developmental Spaces](../../../projects/building-the-field-developmental-spaces.md); [open database of intentional communities, with survival data](https://forum.seedsofrenaissance.org/posts/Tq7Rqi58HhKt2Pu2A/open-database-of-intentional-communities-and-coliving); [Embodying Collective Transformation report](../../../publications/embodying-collective-transformation-report.md); [case studies proposed (#872)](https://github.com/orgs/life-itself/discussions/872).
 - **Good first questions:** D3.3 (take 20 communities from the open database and code how long each lasted and whether it was religious). D3.2 (list how three programmes check their own effect).
 
 ## D4 Groups thinking and deciding well
 
 - **Status:** evidence gathered for D4.1 to D4.5, which come from the sub-tree; D4.6 is argued in the wisdom paper and otherwise untouched. The sub-tree finds modest effects so far and a large gap on whether any sign predicts who is right.
-- **What is known:** [thinking well together, question tree](../../2626-thinking-well-together/question-tree.md) and its [report](../../2626-thinking-well-together/report.md); [Collective Intelligence](../../../publications/collective-intelligence.md); [Wisdom paper](https://seedsofrenaissance.org/papers/wisdom); [AI sensemaking group](../../2625-ai-sensemaking-group.md).
+- **What is known:** [thinking well together, question tree](../../2626-thinking-well-together/question-tree.md) and its [report](../../2626-thinking-well-together/report.md); [Collective Intelligence](../../../publications/collective-intelligence.md); [Wisdom and Wanting What's Good (paper 6)](https://seedsofrenaissance.org/papers/wisdom); [AI sensemaking group](../../2625-ai-sensemaking-group.md).
 - **Good first questions:** D4.6 (list three cases where a group knew the answer and still did not act, with what stopped it). For D4.1 to D4.5, start from the open leaves in the sub-tree, not here.
 
 ## D5 Movements and the field
 
 - **Status:** evidence gathered, in part: 12 interviews on the field's power, and a first mapping. Why it is small and what happened to Integral are only listed reasons.
-- **What is known:** [Emergent Power report](../../../publications/emergent-power-report.md); [Cohere+ ecosystem mapping](../../../projects/cohere-plus-ecosystem-mapping.md); [What happened to Integral (#937)](https://github.com/orgs/life-itself/discussions/937); [2022 tree, cultivating an emerging paradigm](https://lifeitself.org/blog/cultivating-an-emerging-paradigm); [pre-survey of the literature on social paradigm shifts](https://lifeitself.org/blog/social-paradigm-shifts-a-pre-survey-of-the-literature).
-- **Good first questions:** D5.2 (sort the reasons heard in #937 into causes inside the movement and causes outside). D5.3 (pick three movements, such as abolition or the environmental movement, and write each one's stages and dates).
+- **What is known:** [Emergent Power report](../../../publications/emergent-power-report.md); [Cohere+ ecosystem mapping](../../../projects/cohere-plus-ecosystem-mapping.md); [What happened to Integral?](https://forum.seedsofrenaissance.org/posts/L25CAS4JnCxqRmgrY/what-happened-to-integral-why-isn-t-the-integral-movement-a); [2022 tree, cultivating an emerging paradigm](https://lifeitself.org/blog/cultivating-an-emerging-paradigm); [pre-survey of the literature on social paradigm shifts](https://lifeitself.org/blog/social-paradigm-shifts-a-pre-survey-of-the-literature).
+- **Good first questions:** D5.2 (sort the reasons heard in the "What happened to Integral?" post into causes inside the movement and causes outside). D5.3 (pick three movements, such as abolition or the environmental movement, and write each one's stages and dates).
 
 ## D6 Politics, economics and technology
 
 - **Status:** untouched. The How paper says the shift is a political project; no one has worked out what that means in practice.
-- **What is known:** [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (political aim from early on); [Technology paper](https://github.com/life-itself/papers/blob/main/tech/essay.md); [Making Sense of Web3](../../../projects/making-sense-of-web3.md); [AI sensemaking](../../2622-ai-sensemaking.md); [governance and new technology proposal](https://lifeitself.org/blog/can-new-social-and-digital-technologies-transform-governance).
+- **What is known:** [How, paper 2](https://seedsofrenaissance.org/papers/how) (political aim from early on); [In Tech We Trust (paper 5)](https://seedsofrenaissance.org/papers/tech); [Making Sense of Web3](../../../projects/making-sense-of-web3.md); [AI sensemaking](../../2622-ai-sensemaking.md); [governance and new technology proposal](https://lifeitself.org/blog/can-new-social-and-digital-technologies-transform-governance).
 - **Good first questions:** D6.4 (list five reforms that cost a powerful group something, and how that group fought back). D6.2 (list three parts of old systems that new ones reused).
 
 ## D7 What could go wrong
 
 - **Status:** argued. The How paper names the risk of scaling badly and points to Kibbutz and Auroville; the lessons are not written up.
-- **What is known:** [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (emerging intentional communities); [What happened to Integral (#937)](https://github.com/orgs/life-itself/discussions/937); [utopias (#523)](https://github.com/orgs/life-itself/discussions/523); [Blind Spots](../../../projects/blind-spots.md); [Emergent Power report](../../../publications/emergent-power-report.md).
+- **What is known:** [How, paper 2](https://seedsofrenaissance.org/papers/how) (emerging intentional communities); [What happened to Integral?](https://forum.seedsofrenaissance.org/posts/L25CAS4JnCxqRmgrY/what-happened-to-integral-why-isn-t-the-integral-movement-a); [utopias (#523)](https://github.com/orgs/life-itself/discussions/523); [Blind Spots](../../../projects/blind-spots.md); [Emergent Power report](../../../publications/emergent-power-report.md).
 - **Good first questions:** D7.2 (list ten utopian or communal projects and the stated cause of each one's end). D7.6 (draft five warning signs and ask the group which it would accept).
 
 ## Long-list questions with no home

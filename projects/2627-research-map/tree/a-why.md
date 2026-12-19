@@ -86,21 +86,21 @@ A  WHY  What crises do we face, and why is a civilisational
 
 - **Status:** argued. The first white paper and the metacrisis paper set out the crises and their links. Nobody has checked the trends against data, and A1.3 (are things getting worse?) is the weak point.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), section 1 ("cracks in the walls").
-  - [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md) ([full text](https://github.com/life-itself/papers/blob/main/metacrisis/essay.md)): polycrisis, three layers.
-  - A started list of cracks: [#922](https://github.com/orgs/life-itself/discussions/922) and the [forum post](https://forum.seedsofrenaissance.org/posts/ctrLTKyrZjq37c2Tf).
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), section 1 ("cracks in the walls").
+  - [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md) ([full text](https://seedsofrenaissance.org/papers/metacrisis)): polycrisis, three layers.
+  - A started list of cracks, in the course outline [Second Renaissance 101: get a handle on the metacrisis in seven days](https://forum.seedsofrenaissance.org/posts/ctrLTKyrZjq37c2Tf).
   - On the sense-making gap: [#811](https://github.com/orgs/life-itself/discussions/811).
 - **Good first questions:**
-  - A1.2: take the cracks list in #922, add one source per crack, and mark each as surface or foundation.
+  - A1.2: take the cracks list in the Second Renaissance 101 post, add one source per crack, and mark each as surface or foundation.
   - A1.3: pick five risk measures (emissions, biodiversity, trust in institutions, inequality, conflict deaths) and chart ten years of each.
 
 ### A2 Do the crises share roots in views and values, or in human nature, bad incentives or something else?
 
 - **Status:** argued. This is the subject of the metacrisis paper, which gives a model of four causes (culture, institutions, technology, environment) and three case studies. It is a view, not a test: the rival answers (A2.2, A2.3) are named but not worked through.
 - **What is known:**
-  - [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md) and [full text](https://github.com/life-itself/papers/blob/main/metacrisis/essay.md): case studies on climate, AI and populism.
+  - [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md) and [full text](https://seedsofrenaissance.org/papers/metacrisis): case studies on climate, AI and populism.
   - [Blind Spots](../../../projects/blind-spots.md): three essays on what holds us back.
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), section 2: views and values as foundations.
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), section 2: views and values as foundations.
   - Study-group doubts: Rufus on human nature, Nicholas on psychological drivers ([long list](../../../raw/research-questions-long-list.md), section 2).
 - **Good first questions:**
   - A2.1: take one crisis (climate) and write a one-page trace of how each of the four causes feeds it, with one source each.
@@ -111,9 +111,9 @@ A  WHY  What crises do we face, and why is a civilisational
 
 - **Status:** argued. The first white paper sets out modernity, its decline and the emerging paradigm (sections 6 to 10), mostly as a story with some data (Inglehart). It does not say how we would tell.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), sections 3 to 9: the Inglehart chart, the spiral, modernity in decline.
-  - [The cultural evolution paper](https://github.com/life-itself/papers/blob/main/cultural-evolution/essay.md).
-  - Thread with a three-wave sketch of modernity: [#994](https://github.com/orgs/life-itself/discussions/994).
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), sections 3 to 9: the Inglehart chart, the spiral, modernity in decline.
+  - The cultural evolution paper (draft, not yet public).
+  - Thread with a three-wave sketch of modernity: [What is the Second Renaissance? first sketch from book draft](https://forum.seedsofrenaissance.org/posts/3RvYp44rXWrq4f9bY/what-is-the-second-renaissance-first-sketch-from-book-draft).
   - [2022 tree: Cultivating an Emerging Paradigm](https://lifeitself.org/blog/cultivating-an-emerging-paradigm): a guess that we are very early.
 - **Good first questions:**
   - A3.4: find what the World Values Survey shows on post-material values since 1981, and write one page on what it can and cannot say about a paradigm.
@@ -123,10 +123,10 @@ A  WHY  What crises do we face, and why is a civilisational
 
 - **Status:** argued for the shape of the answer (the dark renaissance paper); untouched for probabilities. The AI part has a draft sub-tree and a group starting on 9 December 2026.
 - **What is known:**
-  - [The dark renaissance paper](https://github.com/life-itself/papers/blob/main/dark-renaissance/essay.md): breakdown, "terminal modernity", and a third way.
+  - [Darkness before dawn](https://seedsofrenaissance.org/blog/darkness-before-dawn): breakdown, "terminal modernity", and a third way.
   - [p(doom) question tree](../../2625-ai-sensemaking-group/pdoom-tree.md) and the [AI sensemaking project](../../../projects/2622-ai-sensemaking.md).
-  - Metacrisis paper, case study on runaway AI: [full text](https://github.com/life-itself/papers/blob/main/metacrisis/essay.md).
-  - On enforcing a halt to AI: [#403](https://github.com/orgs/life-itself/discussions/403).
+  - Metacrisis paper, case study on runaway AI: [full text](https://seedsofrenaissance.org/papers/metacrisis).
+  - On enforcing a halt to AI: [Position on AI and AI research](https://forum.seedsofrenaissance.org/posts/YoCPk46DgnRykxWho/position-on-ai-and-ai-research-the-only-wise-approach-is-to).
 - **Good first questions:**
   - A4.1: collect five published estimates of civilisational collapse risk this century, with who made them and how.
   - A4.2: list past regional collapses and note what let people recover that a global collapse would remove.
@@ -135,9 +135,9 @@ A  WHY  What crises do we face, and why is a civilisational
 
 - **Status:** untouched. It is the strongest outside objection ("modern societies correct themselves") and nobody has answered it with cases. The papers argue that reform inside modernity's logic keeps failing, without a list of reforms that worked.
 - **What is known:**
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md), section 1: the argument against plastering over cracks.
-  - [Dark renaissance paper](https://github.com/life-itself/papers/blob/main/dark-renaissance/essay.md): the case against "stubborn optimism".
-  - On cooperation failures: [Blind Spots](../../../projects/blind-spots.md); on grassroots limits: [#1174](https://github.com/orgs/life-itself/discussions/1174).
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why), section 1: the argument against plastering over cracks.
+  - [Darkness before dawn](https://seedsofrenaissance.org/blog/darkness-before-dawn): the case against "stubborn optimism".
+  - On cooperation failures: [Blind Spots](../../../projects/blind-spots.md); on grassroots limits: [The Phenomenon of Complicity Remediation Paradox](https://forum.seedsofrenaissance.org/posts/aa3cczfHCxWpwAot8).
 - **Good first questions:**
   - A5.1: list ten cases of reform that worked (ozone, leaded petrol, smallpox and so on) and code what moved first: law, technology, norms or prices.
   - A5.6: draft a test, in five lines, for telling a deep reform from a paradigm change, and try it on three cases.

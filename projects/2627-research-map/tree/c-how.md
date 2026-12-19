@@ -228,9 +228,9 @@ C  HOW  How do new civilisational paradigms come about?
 - **What is known:**
   - [The evolution of developmental psychology frameworks](https://forum.seedsofrenaissance.org/posts/iYicbBBdJfPKN3rcK/the-evolution-of-developmental-psychology-frameworks-and): the forum survey thread.
   - [Domains, maps and rafts](https://lifeitself.org/blog/domains-maps-rafts) (2023): the framing.
-  - [Cultural evolution paper](https://github.com/life-itself/papers/blob/main/cultural-evolution/essay.md), Appendix II: three layers from child to adult to worldview development.
+  - Cultural evolution paper (draft, not yet public), Appendix II: three layers from child to adult to worldview development.
   - [Correlation in the Wilber-Combs matrix](https://forum.seedsofrenaissance.org/posts/ZqrJDqtRPiuL4Pifh/correlation-in-the-integral-wilber-coombs-matrix) and [evidence for stage models](https://forum.seedsofrenaissance.org/posts/vMGtXWkZhFe3dMiKL).
-  - Spiral dynamics evidence: [discussion 444](https://github.com/orgs/life-itself/discussions/444); measurement: [discussion 1017](https://github.com/orgs/life-itself/discussions/1017).
+  - Spiral dynamics evidence: [Empirical research and evidence for spiral dynamics stages](https://forum.seedsofrenaissance.org/posts/vMGtXWkZhFe3dMiKL); measurement: [The evolution of developmental psychology frameworks and assessment tools](https://forum.seedsofrenaissance.org/posts/iYicbBBdJfPKN3rcK/the-evolution-of-developmental-psychology-frameworks-and).
 - **Good first questions:**
   - C1.1.4: for one model (say Kegan's), list the main studies behind it and the main critiques, one line each.
   - C1.1.6: list the ten most used measures of adult development, with what each measures and whether it has been tested for reliability.
@@ -240,7 +240,7 @@ C  HOW  How do new civilisational paradigms come about?
 
 - **Status:** argued. The Developmental Spaces paper argues for practice plus community. We have thin evidence on which practices work, and none on harm.
 - **What is known:**
-  - [Developmental Spaces paper](https://seedsofrenaissance.org/papers/developmental-spaces) and [Building the Field for Developmental Spaces](../../../projects/building-the-field-developmental-spaces.md).
+  - [Developmental Spaces (paper 4)](https://seedsofrenaissance.org/papers/developmental-spaces) and [Building the Field for Developmental Spaces](../../../projects/building-the-field-developmental-spaces.md).
   - [Deliberately developmental spaces: follow-up](https://forum.seedsofrenaissance.org/posts/kcycbW3whwntjsJQT/deliberately-developmental-spaces-follow-up).
   - [Assessment of transformative programs](https://forum.seedsofrenaissance.org/posts/56JM2wxufaPA6mxik/assessment-of-transformative-programs).
   - [Embodying Collective Transformation report](../../../publications/embodying-collective-transformation-report.md).
@@ -255,8 +255,8 @@ C  HOW  How do new civilisational paradigms come about?
 - **Status:** untouched. We cite Kegan's finding that few adults reach later stages (2024 call) but have not checked it. Scale and cost have only been raised as a worry.
 - **What is known:**
   - 2024 calls: "What learning can help people become more developed in less time?" in [discussion 1072](https://github.com/orgs/life-itself/discussions/1072).
-  - [Developmental Spaces paper](https://seedsofrenaissance.org/papers/developmental-spaces) on funding and the luxury risk.
-  - [Wisdom paper](https://github.com/life-itself/papers/blob/main/wisdom/essay.md) on how wisdom is grown.
+  - [Developmental Spaces (paper 4)](https://seedsofrenaissance.org/papers/developmental-spaces) on funding and the luxury risk.
+  - [Wisdom and Wanting What's Good (paper 6)](https://seedsofrenaissance.org/papers/wisdom) on how wisdom is grown.
   - Nothing found on adult change at population scale.
 - **Good first questions:**
   - C1.3.1: trace the claim that few adults reach later stages back to its source data, and say how strong it is.
@@ -266,9 +266,9 @@ C  HOW  How do new civilisational paradigms come about?
 
 - **Status:** argued. The How paper and the Wisdom paper say inner growth is needed. The test is whether it changes action on shared problems, and that has not been looked at here.
 - **What is known:**
-  - [How paper](https://github.com/life-itself/papers/blob/main/how/essay.md), "Deliberately developmental spaces": inner development as foundational.
+  - [How of a Second Renaissance (paper 2)](https://seedsofrenaissance.org/papers/how), "Deliberately developmental spaces": inner development as foundational.
   - [Primacy of being](https://lifeitself.org/primacy-of-being) states the thesis.
-  - [How does "inner" transformation link to broader systemic change?](https://github.com/orgs/life-itself/discussions/186) (discussion 186).
+  - [Proposing research / reading group on personal and collective transformation](https://forum.seedsofrenaissance.org/posts/hELa2kvxscHZj5aGK/proposing-research-reading-group-on-personal-and-collective).
   - [Emergent Power report](../../../publications/emergent-power-report.md) on the inner capacities change agents need.
   - The objection ("a way to avoid politics"): [alternative tree](../tree-alternative.md), link 5.
 - **Good first questions:**
@@ -281,8 +281,8 @@ C  HOW  How do new civilisational paradigms come about?
 - **Status:** argued. It is the group's hinge ("does inner change lead?"). The papers say "necessary", not "first", and nothing has been tested.
 - **What is known:**
   - [Seed map](../../../question-map.md), question 4: the hinge, with the 2024 doubt ("how sure are we that the inner stuff is needed?").
-  - [Primacy of being](https://lifeitself.org/primacy-of-being) and [discussion 613](https://github.com/orgs/life-itself/discussions/613).
-  - [Do self-actualised individuals shape societies, or the reverse?](https://github.com/orgs/life-itself/discussions/1178) (discussion 1178).
+  - [Primacy of being](https://lifeitself.org/primacy-of-being) and [The New Culturology and Why It's a Big Deal](https://rufuspollock.com/The+New+Culturology+and+Why+It%27s+a+Big+Deal).
+  - [Self-actualisation and its place in the building of a better world](https://forum.seedsofrenaissance.org/posts/yKHSNeKvZdkzgpzRS).
   - [What would political theory look like if it took human development seriously?](https://forum.seedsofrenaissance.org/posts/DBYGfdbwYSpsqkmrg)
   - See also C4.1: the same question at the level of cultures.
 - **Good first questions:**
@@ -297,8 +297,8 @@ C  HOW  How do new civilisational paradigms come about?
 
 - **Status:** argued. We hold a view (paradigms exist and move in stages) and a 2021 literature survey, but no case work and no test of the "stories told afterwards" objection.
 - **What is known:**
-  - [Cultural evolution paper](https://github.com/life-itself/papers/blob/main/cultural-evolution/essay.md): what culture is, layers of culture, historical analogues, "maturing" as a society.
-  - [What is the Second Renaissance?](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md): the spiral of stages and the paradigm story.
+  - Cultural evolution paper (draft, not yet public): what culture is, layers of culture, historical analogues, "maturing" as a society.
+  - [What and Why of a Second Renaissance](https://seedsofrenaissance.org/papers/what-and-why): the spiral of stages and the paradigm story.
   - [A pre-survey of the literature on social paradigm shifts](https://lifeitself.org/blog/social-paradigm-shifts-a-pre-survey-of-the-literature) (2021).
   - [How do paradigms arise in society](https://forum.seedsofrenaissance.org/posts/SWvmRJkZFXT9josqm/research-and-overview-how-do-paradigms-arise-in-society-and) (forum overview).
   - Slavery thread: [discussion 373](https://github.com/orgs/life-itself/discussions/373).
@@ -311,7 +311,7 @@ C  HOW  How do new civilisational paradigms come about?
 - **Status:** untouched in our own work. The questions are on the long list and the 2024 calls ("why does it not land?"), but no one has collected the research on diffusion, persuasion or paradigm lock-in.
 - **What is known:**
   - [Why is transition from the current dominant paradigm hard?](https://forum.seedsofrenaissance.org/posts/GHuHysxnob4Wb4nMs/why-is-transition-from-current-dominant-paradigm-hard)
-  - [Metacrisis essay](https://github.com/life-itself/papers/blob/main/metacrisis/essay.md): why a worldview is hard to see, and why a frame needs practice, not only facts.
+  - [From Polycrisis to Metacrisis (paper 3)](https://seedsofrenaissance.org/papers/metacrisis): why a worldview is hard to see, and why a frame needs practice, not only facts.
   - 2024 call notes (26 July: "why is information un-impactful?"): [discussion 1072](https://github.com/orgs/life-itself/discussions/1072).
   - See also E (sharing): C2.2 is the science, E is our practice.
 - **Good first questions:**
@@ -339,9 +339,9 @@ C  HOW  How do new civilisational paradigms come about?
 
 - **Status:** argued. The four-cause model (culture, structures or institutions, technology, environment, interwoven) is the main existing work. It is argued and illustrated with three case studies, not tested against rival theories.
 - **What is known:**
-  - [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md): the model of four causes; [full essay](https://github.com/life-itself/papers/blob/main/metacrisis/essay.md), with case studies on climate, AI and populism, and a warning against a too-linear "root cause".
+  - [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md): the model of four causes; [full paper](https://seedsofrenaissance.org/papers/metacrisis), with case studies on climate, AI and populism, and a warning against a too-linear "root cause".
   - [The New Culturology and Why It's a Big Deal](https://rufuspollock.com/The+New+Culturology+and+Why+It%27s+a+Big+Deal): being, structure and technology evolving together.
-  - [Primacy of being](https://lifeitself.org/primacy-of-being) and [discussion 613](https://github.com/orgs/life-itself/discussions/613) ("what has primacy?").
+  - [Primacy of being](https://lifeitself.org/primacy-of-being) and [The New Culturology and Why It's a Big Deal](https://rufuspollock.com/The+New+Culturology+and+Why+It%27s+a+Big+Deal) ("what has primacy?").
   - The objection in its sharpest form: [alternative tree](../tree-alternative.md), link 2.
 - **Good first questions:**
   - C4.1.1: take the casebook from C2.1.3 and, for each case, record which of the four causes shifted first.
@@ -350,11 +350,12 @@ C  HOW  How do new civilisational paradigms come about?
 
 ### C4.2: Have small groups ever turned a culture? ★
 
-- **Status:** argued. The How paper and the cultural evolution paper name famous cases (Reformation, Renaissance city-states, civil rights). Nobody has looked for the failures or counted a base rate.
+- **Status:** argued. The How paper and the cultural evolution paper name famous cases (Reformation, Renaissance city-states, civil rights). A December 2026 essay did look at failures as well as successes (about 20 groups, a fifth of them failures), but nobody has counted a base rate.
 - **What is known:**
-  - [How paper](https://github.com/life-itself/papers/blob/main/how/essay.md): the "pockets first" argument.
-  - [Cultural evolution paper](https://github.com/life-itself/papers/blob/main/cultural-evolution/essay.md), "From the margins to the mainstream".
-  - [Success and failure of intentional communities](https://github.com/orgs/life-itself/discussions/144) (discussion 144) and the [open database of intentional communities](https://forum.seedsofrenaissance.org/posts/Tq7Rqi58HhKt2Pu2A/open-database-of-intentional-communities-and-coliving).
+  - [How of a Second Renaissance (paper 2)](https://seedsofrenaissance.org/papers/how): the "pockets first" argument.
+  - Cultural evolution paper (draft, not yet public), "From the margins to the mainstream".
+  - [How do you cultivate community, and even a movement?](https://seedsofrenaissance.org/blog/cultivating-community-and-movement) (essay, 3 December 2026) and its research report, [Community and movement building: what the research says](https://seedsofrenaissance.org/blog/cultivating-community-and-movement/report): some 20 groups from the Quakers to Wikipedia, a fifth of them failures.
+  - [Open database of intentional communities, and how they fare](https://forum.seedsofrenaissance.org/posts/Tq7Rqi58HhKt2Pu2A/open-database-of-intentional-communities-and-coliving).
   - [Cultivating an Emerging Paradigm](https://lifeitself.org/blog/cultivating-an-emerging-paradigm) (2022 tree): tipping points and "few or many".
 - **Good first questions:**
   - C4.2.1: list ten claimed cases, with a source each, and mark which also have a well-known failed twin.
@@ -364,8 +365,8 @@ C  HOW  How do new civilisational paradigms come about?
 
 - **Status:** argued. The cultural evolution paper makes the case for "cultivation, not control". It does not check the record of deliberate efforts or what went wrong.
 - **What is known:**
-  - [Cultural evolution paper](https://github.com/life-itself/papers/blob/main/cultural-evolution/essay.md), "Towards conscious cultural evolution" and "On crisis and cultivation".
-  - [Dark Renaissance paper](https://github.com/life-itself/papers/blob/main/dark-renaissance/essay.md): a shift that goes the wrong way.
+  - Cultural evolution paper (draft, not yet public), "Towards conscious cultural evolution" and "On crisis and cultivation".
+  - [Darkness before dawn](https://seedsofrenaissance.org/blog/darkness-before-dawn): a shift that goes the wrong way.
   - [Research update on preparing for a transition](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/research-update-new-years.md).
 - **Good first questions:**
   - C4.3.1: list five deliberate culture-shaping efforts (for example Meiji Japan, abolition campaigns, the Soviet "new person") and score each: worked, backfired, mixed.

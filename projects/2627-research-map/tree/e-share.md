@@ -112,31 +112,31 @@ E  How do we share these ideas so that they spread and land?
 ## E1 Pie in the sky
 
 - **Status:** untouched. The How paper names "pragmatic utopianism" as a stance; no one has studied how the charge is made or answered. Unger's argument is not in the repo and must be read at source.
-- **What is known:** [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (last section, "pragmatic utopianism"); [Technology paper](https://github.com/life-itself/papers/blob/main/tech/essay.md) (the charge of being "hopelessly utopian" and a reply); [2024-04-05 call, "why does it not land?"](https://github.com/orgs/life-itself/discussions/1072); [utopia thread (#522)](https://github.com/orgs/life-itself/discussions/522).
+- **What is known:** [How, paper 2](https://seedsofrenaissance.org/papers/how) (last section, "pragmatic utopianism"); [In Tech We Trust (paper 5)](https://seedsofrenaissance.org/papers/tech) (the charge of being "hopelessly utopian" and a reply); [2024-04-05 call, "why does it not land?"](https://github.com/orgs/life-itself/discussions/1072); [Utopia, Eutopia and Protopia](https://forum.seedsofrenaissance.org/posts/pTqqcxYgzhHyPnpHK/utopia-eutopia-and-protopia-what-term-to-use).
 - **Good first questions:** E1.1 (collect 20 real dismissals from the forum, calls and emails, and sort by kind). E1.3 (list five visions that were mocked first and later taken up, and note what the dismissers said).
 
 ## E2 Stories, analogies and images
 
 - **Status:** argued. The papers use the cracked house, the saucepan and pockets, and the forum has a metaphors thread with no replies. None has been tested on a reader.
-- **What is known:** [What is the Second Renaissance? (paper 1)](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md) (house and foundations; "back-story"); [How, paper 2](https://github.com/life-itself/papers/blob/main/how/essay.md) (saucepan); [metaphors thread (#1008)](https://github.com/orgs/life-itself/discussions/1008); [the book's core message](https://github.com/life-itself/papers/blob/main/book-2r-short/core-message.md); [2024-03-01 call on narrative](https://github.com/orgs/life-itself/discussions/962).
+- **What is known:** [What and Why of a Second Renaissance (paper 1)](https://seedsofrenaissance.org/papers/what-and-why) (house and foundations; "back-story"); [How, paper 2](https://seedsofrenaissance.org/papers/how) (saucepan); [metaphors thread (#1008)](https://github.com/orgs/life-itself/discussions/1008); the book's core message (draft, not yet public); [2024-03-01 call on narrative](https://github.com/orgs/life-itself/discussions/962).
 - **Good first questions:** E2.1 (list every metaphor used across the papers and talks, with one line on what each hides). E2.4 (collect five true stories of people changing their view and note what each turned on).
 
 ## E3 Audiences
 
 - **Status:** untouched. Calls named some audiences in passing; no one has listed them or asked what each needs.
-- **What is known:** [2024-03-08 call on names and the average person](https://github.com/orgs/life-itself/discussions/962); [Four Noble Beliefs intro talk](https://github.com/life-itself/papers/blob/main/intro-talks/second-renaissance-4-noble-beliefs-nov-2025.md) (a version for a general audience); [sharing note for the cultural evolution paper](https://github.com/life-itself/papers/blob/main/cultural-evolution/SHARING.md) (one audience, one message).
+- **What is known:** [2024-03-08 call on names and the average person](https://github.com/orgs/life-itself/discussions/962); Four Noble Beliefs intro talk (draft, not yet public; a version for a general audience); sharing note for the cultural evolution paper (draft, not yet public; one audience, one message).
 - **Good first questions:** E3.1 (list ten audiences and rank them by how many we already reach and how much they could do). E3.4 (write each sceptic's strongest objection in their own words, from the tree's list).
 
 ## E4 Forms beyond papers
 
 - **Status:** untouched as research, though some work exists: slides, a short book, an art lineage deck.
-- **What is known:** [Art of the second renaissance, lineage deck](https://github.com/life-itself/papers/blob/main/art/slides-art-of-the-second-renaissance-lineage-2026-04-03.md); [book, short version](https://github.com/life-itself/papers/blob/main/book-2r-short/README.md); [manifestos](https://github.com/life-itself/papers/blob/main/manifesto/README.md); [2R 101 course idea (call, 2024-01-12)](https://github.com/orgs/life-itself/discussions/962); [What is the Second Renaissance? (paper 1)](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md) (art takes the lead in past shifts).
+- **What is known:** Art of the second renaissance, lineage deck (draft, not yet public); book, short version (draft, not yet public); [Seeds of Renaissance Manifesto](https://seedsofrenaissance.org/manifesto); [2R 101 course idea (call, 2024-01-12)](https://github.com/orgs/life-itself/discussions/962); [What and Why of a Second Renaissance (paper 1)](https://seedsofrenaissance.org/papers/what-and-why) (art takes the lead in past shifts).
 - **Good first questions:** E4.2 (list ten cases where art or story moved a culture before argument did, and code what each did). E4.1 (find out how many people read each of our papers to the end, if the data exists).
 
 ## E5 Names and metaphors
 
 - **Status:** argued. Paper 1 defends "second renaissance" as imperfect and Eurocentric; calls found no agreed term; no one has asked an audience.
-- **What is known:** [What is the Second Renaissance? (paper 1)](https://github.com/life-itself/papers/blob/main/what-is-2r/essay.md) (the term, and why); [2024-01-12 and 2024-03-08 calls](https://github.com/orgs/life-itself/discussions/962); [utopia, protopia, eutopia (#522)](https://github.com/orgs/life-itself/discussions/522); [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md) (the name "metacrisis").
+- **What is known:** [What and Why of a Second Renaissance (paper 1)](https://seedsofrenaissance.org/papers/what-and-why) (the term, and why); [2024-01-12 and 2024-03-08 calls](https://github.com/orgs/life-itself/discussions/962); [Utopia, Eutopia and Protopia](https://forum.seedsofrenaissance.org/posts/pTqqcxYgzhHyPnpHK/utopia-eutopia-and-protopia-what-term-to-use); [From Polycrisis to Metacrisis](../../../publications/polycrisis-to-metacrisis-white-paper.md) (the name "metacrisis").
 - **Good first questions:** E5.1 (put five candidate names to ten people outside the group and note their first reaction). E5.6 (list the jargon in paper 1 and mark the words a newcomer would trip on).
 
 ## E6 Has it landed
