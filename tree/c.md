@@ -57,7 +57,7 @@ How new paradigms come about is the key question of the map: the answer decides 
 - **Lower left**, inner and collective: culture, the views, values and meaning a group shares.
 - **Lower right**, outer and collective: social systems, such as institutions, the economy, technology and law.
 
-A paradigm shift is a shift in all four, so C has a sub-tree for each: how people change (C1: upper left, with upper right), how cultures change (C2: lower left), how social systems change (C3: lower right), and how all four move together into a new equilibrium (C4).
+A paradigm shift is a shift in all four, so C has a sub-tree for each: how people change (C1: upper left, with upper right), how cultures, or strictly cultural paradigms, change (C2: lower left), how social systems change (C3: lower right), and how all four move together into a new equilibrium (C4).
 
 Changed in v0.4 (2026-12-13). Until then C was a flat list of ten questions, five on people and five on cultures, which mixed the quadrants. Those ten are now one level down, each with its own sub-questions nested beneath it, so C is the one branch drawn to four levels. No question was dropped. The old ids map like this: C1 to C5 are C1.1 to C1.5; C6 is C2.1; C9 is C2.2; C7 is C4.1; C8 is C4.2; C10 is C4.3. Their sub-questions keep their last number (old C7.3 is C4.1.3). New in v0.4: C2.3, all of C3, and C4.4.
 
