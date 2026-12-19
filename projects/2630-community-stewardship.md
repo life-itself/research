@@ -23,7 +23,7 @@ status_notes:
 
 # Stewarding our community discussion
 
-Planning: brief (signed off 2026-12-19 by Rufus, refocused from "communications") > answer the tree's branches (next)
+Planning: brief (signed off 2026-12-19 by Rufus, refocused from "communications") > answer the tree's branches (next) > done 2026-12-19 (first actions sorr-vci.1, sorr-vci.2, sorr-vci.3, sorr-vci.4, sorr-l57.37 reworded)
 
 ## Scope
 
