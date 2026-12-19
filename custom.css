@@ -481,7 +481,6 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
    Lessflowery theme's white cards. Selectors carry [data-view] to outrank the theme's. */
 .list-component[data-view="list"] { row-gap: 0; }
 .list-component[data-view="list"] .list-component-item { background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: 22px 0; margin: 0; }
-.list-component[data-view="list"] .list-component-item:first-child { border-top: 1px solid var(--line); }
 .list-component[data-view] .list-component-item-content .list-component-item-headline { font: 400 26px/1.15 var(--serif); color: var(--ink); margin: 0 0 8px; }
 .list-component[data-view] .list-component-item-content .list-component-item-headline a:is(:hover, :focus) { color: var(--red-ink); }
 .list-component[data-view] .list-component-item-content .list-component-item-summary { font: 16px/1.5 var(--sans); color: var(--ink-2); margin: 0 0 10px; }
