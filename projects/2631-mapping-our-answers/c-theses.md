@@ -7,6 +7,8 @@ status: draft
 
 # Branch C: where we disagree with ourselves, and draft theses
 
+> **Draft, not yet reviewed.** An AI first pass drawn from our own papers (19 December 2026). Rufus and the stewards have not yet reviewed these tensions or theses.
+
 This page has two parts. Part 1 lists the main places where our own work says two different things about how change happens. Part 2 gives a draft [thesis card](answer-card.md) for each of the 18 questions in [branch C](/tree/c). Every thesis here is an AI draft, made on 2026-12-19 from [the claims table](c-claims.md). No person has checked it yet. Each one is for the group to accept, change or reject. To give a view, name the tension or question id (for example "C1.5") and say accept, change or reject, with a line on why. Do this on the [forum](https://forum.seedsofrenaissance.org) or at a stewards call.
 
 Claim ids such as C1.5-a point to rows in [the claims table](c-claims.md), where each has a checked quote. Part of [Mapping our answers](../2631-mapping-our-answers.md) (Beads sorr-jyx.4).

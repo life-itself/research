@@ -17,6 +17,7 @@ done_when:
 - item: "Readers can see the answers on the site: each question page shows its card, and the map shows at a glance where we are confident and where questions are open. (guess)"
 - item: "Rufus has reviewed a pilot on one branch before the rest is done. (guess)"
 status_notes:
+- "2026-12-19 — Paused at Rufus's request (no more capacity). Pilot drafts done and live, flagged as unreviewed; follow-ups in Beads under sorr-jyx."
 - "2026-12-19 — Rufus OK'd the design as a first pass: a thesis per question with two ratings, coherence (wider group) and confidence (core team), not one tested-or-not scale; no \"hunch\" or \"argued\". Mockup made public: https://claude.ai/artifact/CNGyGisP2ZUwuuezXbKKKX. Changelog entry invites comment on the approach."
 - "2026-12-19 — Created at Rufus's request as a project separate from the research map (2627): the map holds the questions, this holds our answers. Brief drafted by AI from Rufus's notes; done-when items are guesses."
 ---
@@ -24,6 +25,8 @@ status_notes:
 # Mapping our answers onto the research map
 
 Planning: brief (draft 2026-12-19, written on Rufus's yes; criteria gaps open) > pilot on branch C > done 2026-12-19 (first actions sorr-jyx.1 to sorr-jyx.5)
+
+Where it stands (2026-12-19): the branch C pilot has a [source list](2631-mapping-our-answers/c-sources.md), a [claims table](2631-mapping-our-answers/c-claims.md) and [nine tensions plus 18 draft theses](2631-mapping-our-answers/c-theses.md). All are AI drafts not yet reviewed by Rufus or the stewards. Next: Rufus's review (sorr-jyx.6), then a stewards call.
 
 The [research map](/tree) (project [2627](2627-research-map.md)) sets out what we are exploring. This project fills in what we think so far.
 
