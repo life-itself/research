@@ -44,6 +44,8 @@ Headers as questions, 4 or 5 sections, prose not bullets in the final.
 - Full list of what turned up in Drive: `history-sources-found.md` in the side-session notes (almost all new to [sources](../ref/sources.md)).
 - The point for the post: a small core team doing focused research and consulting – real outputs in a short time.
 
+- Collective wisdom collaboration with Geoff Mulgan (2019–21), led by Rufus: Wisdom Gap seminars from June 2020, [Bridging the Wisdom Gap](https://lifeitself.org/blog/bridging-the-wisdom-gap), Rufus's [collective wisdom reflections](https://lifeitself.org/blog/collective-wisdom-reflections), Geoff's loop theory of wisdom and [Loops for Wisdom](https://demoshelsinki.fi/julkaisut/loops-for-wisdom-cultivate-wisdom-in-society/), and the Wiser Policy Forum (2021). Background: [collaboration doc](https://docs.google.com/document/d/1mH-uPjvlggg6VQ8iN-o_2-oz5Dj4iJS-t20H2lHzqOI).
+
 ### How did the community come back? (2023–2024)
 
 - Jan 2023: [Research activities at Life Itself and Renovating the Research Community](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/research-at-life-itself-2023.md). Two spaces: an informal community anyone can join, and a smaller formal team. Focus: "ontology and culturology", i.e. inner development and cultural evolution. Revised in March 2023 to make the community distinct from Labs rather than under it – worth a sentence, it's the moment the community became its own thing.
