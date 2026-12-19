@@ -22,7 +22,7 @@ status_notes:
 
 # Mapping our answers onto the research map
 
-Planning: brief (draft 2026-12-19, written on Rufus's yes; criteria gaps open) > answer the tree's branches, starting with a pilot on branch C (next)
+Planning: brief (draft 2026-12-19, written on Rufus's yes; criteria gaps open) > pilot on branch C > done 2026-12-19 (first actions sorr-jyx.1 to sorr-jyx.5)
 
 The [research map](/tree) (project [2627](2627-research-map.md)) sets out what we are exploring. This project fills in what we think so far.
 
