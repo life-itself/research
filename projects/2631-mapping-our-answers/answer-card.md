@@ -77,11 +77,11 @@ The existing Status words ("argued", "evidence gathered" and so on) stay for now
 ## 4. Worked example: C4.1
 
 ```markdown
-- **Thesis:** Mostly drive. Shared worldviews are the root that institutions and technologies are built on, though those structures feed back and reinforce them, so it is not a one-way chain.
+- **Thesis:** Views and values and the outer structures shape each other, so there is no simple "first". But views and values are the deeper layer, and the point of most leverage.
   - Coherence: not yet asked.
-  - Confidence: medium. Argued at length in our papers, with three case studies; no cases coded for what moved first, and the economist's objection is not answered in writing.
+  - Confidence: medium. Argued at length in our papers, with three case studies; no cases coded for what moved first, and the objection below is not answered in writing.
   - Rests on: [From Polycrisis to Metacrisis](https://seedsofrenaissance.org/papers/metacrisis) (Paper 3), the thesis section: collective worldviews "lie at the root of systemic failures", and "structures and behaviours likewise shape worldviews"; claim T2 in [the claims table](../thesis-and-tree.md#3-our-current-answers-as-claims).
-  - Strongest objection: "Culture follows technology, energy and institutions. Fix prices and rules, not worldviews." (the economist, in the [alternative tree](../tree-alternative.md))
+  - Strongest objection: "Culture follows technology, energy and institutions. Fix prices and rules, not worldviews." (the view of most classic social theory, that material conditions and not culture drive change, as reported in our [pre-survey](https://lifeitself.org/blog/social-paradigm-shifts-a-pre-survey-of-the-literature); C4.1-o)
   - What would change our mind: a casebook of past shifts showing tools or institutions moving before views in most cases (C4.1.1), or no sign of what we would expect if culture were a driver (C4.1.6).
   - Last reviewed: not yet (AI draft, 2026-12-19).
 ```
