@@ -14,6 +14,15 @@ An inbox of prior material on the Life Itself research initiative, used as backg
 - **Comment** is for Rufus or a later reader: corrections, "still true?", what matters. Blank means no comment yet.
 - Gemini meeting notes can mis-transcribe names (e.g. "NASA" in the 9 Apr 2026 notes, probably Naeema).
 
+## Meeting minutes (logged, not processed)
+
+The research meetings' minutes, in three places. Mostly routine; not processed into this inventory.
+
+- **2016–2020:** [Meeting minutes - Research Program 2016-Present](https://docs.google.com/document/d/1Bx15z--nrtvsO1UcgK74pi_8COL6YDCJRPeDoFCvMHU). First meeting logged 10 Sep 2016; most active in the early years.
+- **2023–2025:** [Life Itself Research Collective / Community Meetings [2023 onwards]](https://docs.google.com/document/d/1A3bTDHVrlVH7OxpOJadM8Jk65hTf2JKOHn05yukfx1A) (large doc, about 20MB).
+- **2023–2025, also:** many meetings' minutes are posted as [GitHub Discussions in the life-itself org](https://github.com/orgs/life-itself/discussions).
+- From 2026: stewards meetings are in [Meetings – Research Circle Stewards](https://docs.google.com/document/d/1WY4vfwe6NuV2bgeo_qr5zidnaRRXYG_Htlna10n9knk/edit).
+
 Key Drive folders: [Circle - Research](https://drive.google.com/drive/folders/1OkTssNEtEUcD1XvH2baVm9MCfkplYUp1) and the [stewards folder](https://drive.google.com/drive/folders/1pwiP98PBicaxpvshB-T457U_t_ksZph9).
 
 ## Jun–Oct 2026: stewards circle, speaker series, "SoR research group"
