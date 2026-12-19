@@ -17,6 +17,7 @@ done_when:
 - item: "Readers can see the answers on the site: each question page shows its card, and the map shows at a glance where we are confident and where questions are open. (guess)"
 - item: "Rufus has reviewed a pilot on one branch before the rest is done. (guess)"
 status_notes:
+- "2026-12-19 — Rufus OK'd the design as a first pass: a thesis per question with two ratings, coherence (wider group) and confidence (core team), not one tested-or-not scale; no \"hunch\" or \"argued\". Mockup made public: https://claude.ai/artifact/CNGyGisP2ZUwuuezXbKKKX. Changelog entry invites comment on the approach."
 - "2026-12-19 — Created at Rufus's request as a project separate from the research map (2627): the map holds the questions, this holds our answers. Brief drafted by AI from Rufus's notes; done-when items are guesses."
 ---
 
@@ -25,6 +26,8 @@ status_notes:
 Planning: brief (draft 2026-12-19, written on Rufus's yes; criteria gaps open) > pilot on branch C > done 2026-12-19 (first actions sorr-jyx.1 to sorr-jyx.5)
 
 The [research map](/tree) (project [2627](2627-research-map.md)) sets out what we are exploring. This project fills in what we think so far.
+
+Working files: [the thesis card design](2631-mapping-our-answers/answer-card.md) ([mockup](https://claude.ai/artifact/CNGyGisP2ZUwuuezXbKKKX)) and [the branch C source list](2631-mapping-our-answers/c-sources.md).
 
 ## SCQ
 
