@@ -11,6 +11,7 @@ Convention:
     closed      -> Shipped
 
 Cards without data-bead are fine (things not tracked in Beads).
+A labelled bead whose parent is also labelled is skipped: children inherit labels.
 
 Usage: python3 scripts/roadmap_check.py   (from the repo root; exits 1 if anything is off)
 """
@@ -53,6 +54,8 @@ def beads(*args):
 def main():
     cards = cards_by_bead(ROADMAP.read_text())
     labelled = beads("--label", "roadmap")
+    # Children made with --parent inherit their parent's labels; only the parent needs a card.
+    labelled = {k: v for k, v in labelled.items() if v.get("parent") not in labelled}
     problems = 0
 
     for bid, b in sorted(labelled.items()):
