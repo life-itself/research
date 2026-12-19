@@ -1,6 +1,7 @@
 ---
 title: Life Itself Research – Where Next for 2025
 date: 2025-01-14
+description: The group's strategic plan for 2025, set out as an SCQH – where we are, what we could improve and where next.
 ---
 
 *This is an SCQH (situation, complication, question, hypothesis) to prompt reflection on where we are, what we could improve and where next  for the group.* 

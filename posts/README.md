@@ -1,10 +1,10 @@
 ---
 title: News
-description: Write-ups from the research group, newest first – plans, decisions, retreats and other news about how the group is run.
+description: News from the research group – plans, decisions and milestones, newest first.
 layout: list
 list:
   where:
     date: past
 ---
 
-Updates on the group itself: strategy, decisions, gatherings and other milestones. For essays and talk write-ups see our [Substack](https://sorresearch.substack.com/); for the longer story see the [history](/history); for changes to this site see the [changelog](/changelog).
+Essays and talk write-ups are on our [Substack](https://sorresearch.substack.com/); for the longer story see the [history](/history); for changes to this site see the [changelog](/changelog).
