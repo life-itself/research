@@ -6,6 +6,8 @@ description: The group's strategic plan for 2025, set out as an SCQH – where w
 
 *This is an SCQH (situation, complication, question, hypothesis) to prompt reflection on where we are, what we could improve and where next  for the group.* 
 
+*Companion document: the group's [research approach](/posts/second-renaissance-research-approach-2025), approved on 22 January 2025.*
+
 ## **Situation**
 
 The Life Itself research group ([https://lifeitself.org/research](https://lifeitself.org/research)) is a para-academic collective and community focusing on pathways to a radically wiser world and a second renaissance, with a focus on themes like cultural evolution and ontological/inner development. The aim is to produce summary research and, potentially, novel work, whilst developing sense-making capacity within the group. Finally, the aim is to disseminate this research in order to inform and influence the broader community and society.
@@ -23,7 +25,7 @@ Specifically …
 * Issues with producing outputs relative to the collective potential of the group …  
   * \[? Challenge of "grassroots" self-organising. How do we make decisions and make things happen? Who has what responsibilities and what decision-making powers and responsibilities in the group?\]  
   * Plus maybe unclarity  around what this group wants to create or produce. \+ who can source or define projects and how.  
-* Lack an overall, “agreed” research plan (though note [recent progress](https://docs.google.com/document/d/18a2GcdWv0-22nIdHQDTd_aQcU2T48nlqUWzC-ZQxFBo/edit?tab=t.0#heading=h.ngi0ppktbft8) thanks to Jonah and others …) or, rather, lacks a plausible and effective strategy for encouraging and supporting the development of particular pieces of research work, output and dissemination.
+* Lack an overall, “agreed” research plan (though note [recent progress](/posts/second-renaissance-research-approach-2025) thanks to Jonah and others …) or, rather, lacks a plausible and effective strategy for encouraging and supporting the development of particular pieces of research work, output and dissemination.
 
 More specifically:
 
@@ -81,7 +83,7 @@ Specifically:
 5. **\[V,P\] Regular Events**: Host hackathons or similar events to foster output production beyond regular meetings.  
 6. **\[V,P\] Annual Journal / Essay compendium(?)**: Maybe create a journal or some kind of annual or even twice yearly special output that contains essays that people have written on particular themes and have that particularly printed and promoted  
    * Jonah created separate doc: [Research Dissemination Ideas](https://docs.google.com/document/d/1D62Bl_B-R-tSs8Yz0cexA5xEaGNC4SHHnm3OMZ2wJWs/edit?usp=sharing)  \[and folks agree this seems good and recommendations there supersede any specific suggestion here\]  
-7. **\[P\] Organizing Framework**: Create a research plan and perhaps specific SCQH (Situation-Complication-Question-Hypothesis) with structured set of questions to structure the inquiry we are engaging in … and use it to organize research efforts and track how individual outputs contribute to overarching questions (e.g. in any given session, talk or paper we could see what part of the inquiry it relates to) **Note we already have[Draft Second Renaissance Research Plan](https://docs.google.com/document/d/18a2GcdWv0-22nIdHQDTd_aQcU2T48nlqUWzC-ZQxFBo/edit?tab=t.0#heading=h.ngi0ppktbft8) \[Discussion below in appendix\]**
+7. **\[P\] Organizing Framework**: Create a research plan and perhaps specific SCQH (Situation-Complication-Question-Hypothesis) with structured set of questions to structure the inquiry we are engaging in … and use it to organize research efforts and track how individual outputs contribute to overarching questions (e.g. in any given session, talk or paper we could see what part of the inquiry it relates to) **Note we already have[Draft Second Renaissance Research Plan](/posts/second-renaissance-research-approach-2025) \[Discussion below in appendix\]**
 
 Additionally
 
@@ -99,7 +101,7 @@ Additionally
 
 *Hypothesis: Create a research plan and perhaps specific SCQH (Situation  Complication Question Hypothesis) with structured set of questions to structure the inquiry we are engaging in … and use it to organize research efforts and track how individual outputs contribute to overarching questions (e.g. in any given session, talk or paper we could see what part of the inquiry it relates to)*
 
-**Note we already have [Draft Second Renaissance Research Plan](https://docs.google.com/document/d/18a2GcdWv0-22nIdHQDTd_aQcU2T48nlqUWzC-ZQxFBo/edit?tab=t.0#heading=h.ngi0ppktbft8)**
+**Note we already have [Draft Second Renaissance Research Plan](/posts/second-renaissance-research-approach-2025)**
 
 ### What is status of Jonah’s draft doc (which people have reviewed/commented on)?
 
