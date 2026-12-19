@@ -20,6 +20,7 @@ done_when:
 - item: "There is at least one picture of the map good enough to post on LinkedIn or X. (Rufus, 2026-12-13; can come after the first version)"
 - item: "The stewards have reviewed the map, the core team has marked its priority areas, and there is a written decision on how the forum and the wiki follow it. (guess)"
 status_notes:
+- "2026-12-17 — Stewards reviewed v0.4 ([minutes](/meetings/2026-12-17-stewards)). Seen as a research programme, not yet a theory of change. Gaps raised (David): no rules for where a question belongs or how to expand one; picking sub-questions already reflects a worldview; no link yet to current issues (AI, climate). Agreed: the tree is a living document, debated on the forum and updated. Next: David posts an intro and critique on the forum (sorr-0mu.10)."
 - "2026-12-13 — Brief signed off by Rufus (with David Joseph on the call). Decided: start clean from the white papers; the map is a nested question tree; no LTP first. Next: thesis page and top of the tree."
 - "2026-12-13 — Created by Rufus as a major sub-goal of the research purpose LTP (injection 5, 'living question map'). Brief drafted by AI from Rufus's spoken notes; not yet signed off. SCQ polishing handed to its own session."
 ---
@@ -110,6 +111,8 @@ Full list with a take on each and how far it should shape the map: [inputs note]
 
 ## Ideas offered (parked)
 
+- Apply the map to current issues (an SoR view on AI, climate), as the tech white paper and collective action work did; not one position, but how the questions bear on them (Rufus, stewards 2026-12-17).
+- Work towards a more concrete theory of change, for research or SoR as a whole (Jonah, stewards 2026-12-17).
 - The map structures the forum (categories/tags) and the wiki (one page per area).
 - Use the research map partly as a way of researching the second renaissance LTP itself.
 - An issue tree or hypothesis tree as the map's structure, possibly with sub-trees (Rufus, 2026-12-13).

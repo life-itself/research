@@ -35,6 +35,7 @@ Status: draft, 2026-12-17
 - [/contribute](../contribute.md) lists three rungs (comment, contribute, become a Fellow) and says Fellows are "being set up with the membership renewal at the end of 2026".
 - Two Beads tasks cover it, both open since 23 October: define the rungs and criteria (`sorr-l57.24`), and launch the ladder at the 31 December renewal (`sorr-l57.19`).
 - Rung names are settled: comment, contribute, Fellow. (Rufus, 2026-12-18)
+- Stewards call 2026-12-17 ([minutes](/meetings/2026-12-17-stewards)): support for tracks beyond research, with marketing as the first operations case (a volunteer, Jim, has offered); a 2027 goal of more people moving from talks to essays, mini-papers and white papers, so there are authors other than Rufus and Rosie (Margaret's talk series as the model); David asked for a public page of where help is needed (`sorr-99r.1`). Nobody has taken on leading the ladder yet.
 - The [pattern](../pattern.md) already sets out membership, with benefits and approval by the stewards.
 - The forum now has voting (ForumMagnum), and the Open Collective fund could pay small stipends.
 
