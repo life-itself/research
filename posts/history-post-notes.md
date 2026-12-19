@@ -27,7 +27,7 @@ Headers as questions, 4 or 5 sections, prose not bullets in the final.
 
 ### Where did it start? (2016–2019)
 
-- Sep 2016: [Community Research Initiative](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/community-research-initiative.md) post. Why research: "What is to be done / What is doable?"; a shared understanding across Art / Earth / Tech; collaborative research outside normal incentives. Criteria: not too hard, accessible, replicable. Primers on memes, mindfulness, non-attachment to views (1–5 pages, "friendly, succinct, informative, not too academic").
+- Sep 2016: first meeting 10 Sep 2016 (minutes doc). [Community Research Initiative](https://github.com/life-itself/next.lifeitself.org/blob/main/blog/community-research-initiative.md) post. Why research: "What is to be done / What is doable?"; a shared understanding across Art / Earth / Tech; collaborative research outside normal incentives. Criteria: not too hard, accessible, replicable. Primers on memes, mindfulness, non-attachment to views (1–5 pages, "friendly, succinct, informative, not too academic").
 - Themes: Art/Earth/Tech, Open World, "wise-X" calls (wise medicine, wise art). Source: [meeting minutes 2016–present](https://docs.google.com/document/d/1Bx15z--nrtvsO1UcgK74pi_8COL6YDCJRPeDoFCvMHU).
 - Nice detail for the post: the 2016 voting on research topics with Fibonacci numbers for cost and value. Very us. `[need: the research_topics_overview_2016.png image, if we can find it]`
 
