@@ -21,6 +21,7 @@ The research meetings' minutes, in three places. Mostly routine; not processed i
 - **2016–2020:** [Meeting minutes - Research Program 2016-Present](https://docs.google.com/document/d/1Bx15z--nrtvsO1UcgK74pi_8COL6YDCJRPeDoFCvMHU). First meeting logged 10 Sep 2016; most active in the early years.
 - **2023–2025:** [Life Itself Research Collective / Community Meetings [2023 onwards]](https://docs.google.com/document/d/1A3bTDHVrlVH7OxpOJadM8Jk65hTf2JKOHn05yukfx1A) (large doc, about 20MB).
 - **2023–2025, also:** many meetings' minutes are posted as [GitHub Discussions in the life-itself org](https://github.com/orgs/life-itself/discussions).
+- **Index:** [meetings.csv](meetings.csv) lists 106 meetings, 2016–2025 (date, kind, a rough one-line description, source, link), built 2026-12-19 from the two docs above and the GitHub master threads ([2024 Q1](https://github.com/orgs/life-itself/discussions/962), [2024 Q2+](https://github.com/orgs/life-itself/discussions/1072), [study group](https://github.com/orgs/life-itself/discussions/1022)) plus the 2024 DDS study group schedule. Gaps: nothing logged for 2018, 2021–22, or most of 2025, whose notes are elsewhere (Gemini notes, WhatsApp).
 - From 2026: stewards meetings are in [Meetings – Research Circle Stewards](https://docs.google.com/document/d/1WY4vfwe6NuV2bgeo_qr5zidnaRRXYG_Htlna10n9knk/edit).
 
 Key Drive folders: [Circle - Research](https://drive.google.com/drive/folders/1OkTssNEtEUcD1XvH2baVm9MCfkplYUp1) and the [stewards folder](https://drive.google.com/drive/folders/1pwiP98PBicaxpvshB-T457U_t_ksZph9).
