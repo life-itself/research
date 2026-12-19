@@ -75,5 +75,9 @@
   ],
   "showSidebar": false,
   "showEditLink": true,
-  "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>"
+  "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>",
+  "umami": {
+    "websiteId": "121f7b8b-4063-4ed7-b401-e8368e8b5fad",
+    "src": "https://umami.lifeitself.org/script.js"
+  }
 }
