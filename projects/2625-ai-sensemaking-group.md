@@ -40,7 +40,7 @@ Co-led by Rufus Pollock and Akhil Puri. We meet online on Wednesdays, 16:30–18
 
 **At the least** (draft, 22 December; the date is a proposal): by the end of January, Rufus and Akhil have each written down how likely they think doom is, by when and why, and can explain where they differ. Those who commit to the sessions do the same. Along the way, we note what helps people make sense together.
 
-**What we mean by doom** (settled 22 December): everyone dies because of what autonomous AI does, not because a person directed it. Other bad outcomes matter too, such as lasting AI-enabled tyranny, humans surviving but no longer in charge, mass death short of extinction, or people using AI to kill everyone. Each needs its own reasoning, so each gets its own tree, and anyone is welcome to make one.
+**What we mean by doom** (settled 22 December): everyone dies because of what autonomous AI does, not because a person directed it. Other bad outcomes matter too, such as lasting AI-enabled tyranny, humans surviving but no longer in charge, mass death short of extinction, or people using AI to kill everyone. Each needs its own reasoning, so each gets its own tree, and anyone is welcome to make one. More in [what we mean by p(doom), p(bad) and other terms](2625-ai-sensemaking-group/definitions.md).
 
 ## Where we are
 
