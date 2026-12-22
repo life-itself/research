@@ -1,5 +1,7 @@
 # p(doom) question tree (draft, 9 December 2026)
 
+**A record of the first call.** The map we work from now is the [p(doom) map](/projects/2625-ai-sensemaking-group/pdoom).
+
 Built from the group's questions in the [working doc](https://docs.google.com/document/d/1yBgFiPWo4s5_x2uSYjnyijR6rYdMXP6m8x1184T_18Y/edit?tab=t.0) (Your questions, Pair picks, The tree). Root plus up to three levels. (+) marks a question no one asked that fills a gap.
 
 ## Picture

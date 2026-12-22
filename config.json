@@ -81,7 +81,11 @@
   "showEditLink": true,
   "enableSearch": true,
   "redirects": [
-    { "from": "/projects", "to": "/roadmap" }
+    { "from": "/projects", "to": "/roadmap" },
+    {
+      "from": "/pdoom",
+      "to": "/projects/2625-ai-sensemaking-group/pdoom"
+    }
   ],
   "head": "<script defer src=\"/js/tree-share.js\"></script><script defer src=\"/js/house.js\"></script>",
   "umami": {

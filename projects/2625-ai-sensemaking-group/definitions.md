@@ -14,7 +14,7 @@ Working definitions for the [AI sense-making group](../2625-ai-sensemaking-group
 
 ### p(doom)
 
-**The probability that everyone dies because of what autonomous AI does, not because a person directed it.** This is the question we're working on in this round. Others use "p(doom)" more loosely, sometimes for any catastrophe, so say so if you mean something else.
+**The probability that everyone dies because of what autonomous AI does, not because a person directed it.** This is the question we're working on in this round. Others use "p(doom)" more loosely, sometimes for any catastrophe, so say so if you mean something else. The case for it is on the [p(doom) map](/projects/2625-ai-sensemaking-group/pdoom).
 
 - "Everyone" means everyone. If most of humanity dies but some survive, that is terrible, but it is mass death and not doom in this sense.
 - A number needs a date: "by 2050" and "ever" are different questions.
@@ -46,4 +46,4 @@ The list isn't complete. **We'd love people to explore these.** Each has differe
 - **Alignment.** Aligned with whom: its makers, its users, or all of humanity? And does "aligned" mean certainly, or probably?
 - **Autonomous.** How far must AI be acting on its own goals? What if a person sets it going and it then does something they never wanted?
 - **"If we carry on" or "all things considered"?** Does a p(doom) number assume nobody changes course, or does it include the chance that people slow or stop AI? Until we settle it, say which you mean.
-- **Losing control.** Humans could permanently lose control of the future without everyone dying. Getting from one to the other is a separate step in the argument.
+- **Losing control.** Humans could permanently lose control of the future without everyone dying. Getting from one to the other is a separate step in the argument: see [column F of the p(doom) map](pdoom/claims.md#why-extinction-is-its-own-step).

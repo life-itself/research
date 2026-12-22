@@ -52,7 +52,7 @@ Co-led by Rufus Pollock and Akhil Puri. We meet online on Wednesdays, 16:30–18
 | 30 December | No session |
 | January | Wednesdays again, from the 6th |
 
-Alongside the question tree, we're trying a [map of claims](https://wayintoai.com/ref/ai-catastrophic-risk-argument-map), because it's easier to say where you disagree with a claim than with a question.
+**Our main reference is now the [p(doom) map](/projects/2625-ai-sensemaking-group/pdoom).** It sets out the case for doom as claims, because it's easier to say where you disagree with a claim than with a question. It's a case to test, not the group's view. It grew out of the question tree and Rufus's [argument map](https://wayintoai.com/ref/ai-catastrophic-risk-argument-map).
 
 ## Situation, complication, question
 
