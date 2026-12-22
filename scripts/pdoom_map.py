@@ -8,7 +8,7 @@ The version is in the file name because Flowershow lets browsers keep a file for
 Usage: python3 scripts/pdoom_map.py   (from anywhere; standard library only)
 
 Layout and style come from the argument map on wayintoai.com. Columns A to E lead to loss of control;
-column F goes past it, straight to doom.
+column F comes in from the side, straight to doom. Black, with only doom in red.
 """
 import base64
 import hashlib
@@ -89,19 +89,19 @@ def draw(top, cols):
     loss_x, loss_w = X[1], X[n - 3] + BW - X[1]
     loss_mid = loss_x + loss_w / 2
     last_mid = X[-1] + BW / 2
-    # Doom spans every column, so both arrows go straight up into it.
-    R("bf", M, 24, W - 2 * M, 40)
-    T("tf", W / 2, 49, "Doom: " + top["Doom"][0].lower() + top["Doom"][1:], text_anchor="middle", font_weight=600, font_size=15)
+    # Doom is as wide as its words, centred over loss of control. The last column's arrow comes in from the side.
+    doom = "Doom: " + top["Doom"][0].lower() + top["Doom"][1:]
+    dw = len(doom) * 9.05 + 44
+    R("bf", loss_mid - dw / 2, 24, dw, 40)
+    T("tf", loss_mid, 49, doom, text_anchor="middle", font_weight=600, font_size=15)
     LY = 108
     R("bl", loss_x, LY, loss_w, 36)
     T("tl", loss_mid, LY + 22.5, top["Loss of control"], text_anchor="middle", font_weight=600)
     A(f"M{loss_mid:g},{LY - 2} L{loss_mid:g},68")
 
-    T("and", (loss_x + loss_w + last_mid) / 2, LY + 23, "and", text_anchor="middle")  # doom needs both
-
     HY = LY + 36 + 66
     CY = HY + 12
-    A(f"M{last_mid:g},{HY - 16} L{last_mid:g},68")
+    A(f"M{last_mid:g},{HY - 16} L{loss_mid + dw / 2 + 4:g},46")
     ch = height(max(len(wrap(c[1])) for _, c, _, _ in cols))
     rows = max(len(ps) for _, _, ps, _ in cols)
     ph = [height(max(len(wrap(ps[r][1], FIRST - 1)) for _, _, ps, _ in cols if r < len(ps))) for r in range(rows)]
@@ -142,10 +142,10 @@ def draw(top, cols):
     mark = base64.b64encode(WORDMARK.read_bytes()).decode()
     fy = bottom + 14
     out.append(f'<image x="{M}" y="{fy:g}" width="195" height="18" href="data:image/png;base64,{mark}"/>')
-    T("tm", W - M, fy + 14, "A case to test, not the group's view", text_anchor="end")
+    T("tm", W - M, fy + 14, "A hypothesis tree to test, not necessarily our view", text_anchor="end")
     H = int(fy + 18 + 20)
 
-    desc = f"Doom: {top['Doom']}. It needs two things: that {top['Loss of control'][0].lower() + top['Loss of control'][1:]}, and {cols[-1][1][0]}. "
+    desc = f"Doom: {top['Doom']}. It needs two things: that {top['Loss of control'][0].lower() + top['Loss of control'][1:]}, and that {cols[-1][1][1][0].lower() + cols[-1][1][1][1:]}. "
     desc += " ".join(f"{name}: {c[0]} {c[1]}, because " + "; ".join(f"{a} {b}" for a, b in ps) + "." for name, c, ps, _ in cols)
     desc += " Where sceptics push back: " + "; ".join(f"{a} ({b})" for *_, ob in cols for a, b in ob) + "."
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W:g} {H}" width="{W:g}" height="{H}" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" role="img" aria-labelledby="t d">
@@ -154,12 +154,11 @@ def draw(top, cols):
 <style>
   .bg{{fill:#fbfaf6}}
   .t1{{fill:#0b0b0b}}.tm{{fill:#52514e}}.hd{{fill:#52514e;font-size:11px;letter-spacing:.08em}}
-  .ta{{fill:#a8231c}}.tf{{fill:#fbfaf6}}.tl{{fill:#a8231c}}.tag{{fill:#66645f;font-size:10px}}.taga{{fill:#a8231c;font-size:10px}}
-  .and{{fill:#52514e;font-size:14px;font-style:italic}}
+  .ta{{fill:#0b0b0b}}.tf{{fill:#fbfaf6}}.tl{{fill:#0b0b0b}}.tag{{fill:#66645f;font-size:10px}}.taga{{fill:#52514e;font-size:10px}}
   .bp{{fill:#fff;stroke:#c9c5bb;stroke-width:1}}
-  .bc{{fill:#fff;stroke:#a8231c;stroke-width:1.5}}
-  .bf{{fill:#a8231c;stroke:#a8231c}}
-  .bl{{fill:#fbe9e4;stroke:#a8231c;stroke-width:1.5}}
+  .bc{{fill:#fff;stroke:#0b0b0b;stroke-width:1.5}}
+  .bf{{fill:#b51914;stroke:#b51914}}
+  .bl{{fill:#fff;stroke:#0b0b0b;stroke-width:1.5}}
   .be{{fill:none;stroke:#c9c5bb;stroke-width:1;stroke-dasharray:4 3}}
   .ar{{stroke:#52514e;stroke-width:1.2;fill:none}}
   #h path{{fill:#52514e}}

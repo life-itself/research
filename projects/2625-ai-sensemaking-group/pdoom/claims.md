@@ -6,7 +6,7 @@ created: '2026-12-22'
 
 # The p(doom) map: every claim in words
 
-This is the text behind the [p(doom) map](/projects/2625-ai-sensemaking-group/pdoom). It sets out the case that AI leads to [doom](../definitions.md) as separate claims, so you can say which ones you doubt. **It's a case to test, not the group's view.**
+This is the text behind the [p(doom) map](/projects/2625-ai-sensemaking-group/pdoom). It sets out the case that AI leads to [doom](../definitions.md) as separate claims, so you can say which ones you doubt. **It's a hypothesis tree to test, not necessarily our view.**
 
 **To disagree,** name the claim ("I doubt P11, because…") or say what's missing. When a claim changes, we change it here and list it at the bottom.
 
@@ -16,7 +16,7 @@ Claims A to E come from Rufus's [argument map on Way Into AI](https://wayintoai.
 
 ## The conclusions
 
-- **Doom:** Everyone dies because of what autonomous AI does
+- **Doom:** Everyone dies because of autonomous AI
 - **Loss of control:** Humans permanently lose control of their future
 
 ## The claims
