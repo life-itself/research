@@ -12,19 +12,47 @@ beads:
 - sorr-8g0
 start: 2026-11-29
 done_when:
-- item: "The group has a shared, written set of questions about AI that members recognise as the ones that matter."
-- item: "Each active member can state their p(doom) and the reasoning that backs it up, and has shared it with the group."
-- item: "A half-day or one-day seminar has brought the wider group up to date."
-- item: "We have written up what we learned about making sense together with rigour but without over-constraining people, and decided whether to run another cycle."
+- item: "Each active member has shared their answer and reasons, or why they reject the question."
+- item: "One shared map shows where we agree, where we differ, and what each difference rests on."
+- item: "Each of us can explain a view we disagree with so its holder says 'yes, that's it'."
+- item: "We've decided what to do about action, written up what we learned, and chosen whether to run another round."
 status_notes:
 - "2026-12-07 — Moved here from the sor-community repo (was 2652 there), at Rufus's suggestion. The p(doom) goal is agreed by Rufus and Akhil; the other done_when items are a draft."
+- "2026-12-22 — Rufus and Akhil reviewed the first two sessions. Objective and done_when rewritten and moved to the top of the page; doom narrowed to extinction caused by autonomous AI; first learnings added. The seminar for the wider group is no longer a done_when item."
 ---
 
 # AI sense-making group
 
-Planning: brief (draft 2026-12-07)
+Co-led by Rufus Pollock and Akhil Puri. We meet online on Wednesdays, 16:30–18:00 CET (10:30 EST).
 
-Co-led by Rufus Pollock and Akhil Puri. **Kick-off call: Wed 9 December, 16:30–18:00 CET (10:30 EST).** Public event on Luma: ["AI: Making Sense and Taking Action"](https://luma.com/second-f1lf).
+## Objective
+
+**Over about six weeks, each of us reaches our own reasoned, felt answer to "how likely is it that AI leads to doom, by when, and why?", and understands how the others reach theirs. Then we ask what would be wise to do.**
+
+"Each of us" means the people who come to the sessions. "Felt" is there because this is a heavy question, and what we fear, hope and have lived through shapes how we reason about it.
+
+**Done when**
+
+1. Each active member has shared their answer and reasons, or why they reject the question.
+2. One shared map shows where we agree, where we differ, and what each difference rests on.
+3. Each of us can explain a view we disagree with so its holder says "yes, that's it".
+4. We've decided what to do about action, written up what we learned, and chosen whether to run another round.
+
+**At the least** (draft, 22 December; the date is a proposal): by the end of January, Rufus and Akhil have each written down how likely they think doom is, by when and why, and can explain where they differ. Those who commit to the sessions do the same. Along the way, we note what helps people make sense together.
+
+**What we mean by doom** (settled 22 December): everyone dies because of what autonomous AI does, not because a person directed it. Other bad outcomes matter too, such as lasting AI-enabled tyranny, humans surviving but no longer in charge, mass death short of extinction, or people using AI to kill everyone. Each needs its own reasoning, so each gets its own tree, and anyone is welcome to make one.
+
+## Where we are
+
+| Date | Session |
+|---|---|
+| 9 December | Kick-off: we built the [question tree](/projects/2625-ai-sensemaking-group/tree) |
+| 16 December | What the alignment problem is, and why it's hard |
+| 23 December | From misaligned AI to extinction: how likely is that path? |
+| 30 December | No session |
+| January | Wednesdays again, from the 6th |
+
+Alongside the question tree, we're trying a [map of claims](https://wayintoai.com/ref/ai-catastrophic-risk-argument-map), because it's easier to say where you disagree with a claim than with a question.
 
 ## Situation, complication, question
 
@@ -34,7 +62,7 @@ Co-led by Rufus Pollock and Akhil Puri. **Kick-off call: Wed 9 December, 16:30�
 
 **Question.** How can a small group of volunteers make real sense of a question like this together, with enough rigour but without over-constraining people, and move from there towards wise action?
 
-**Working papers:** [plan for the kick-off call](2625-ai-sensemaking-group/kickoff-2026-12-09.md) · [note on ephemeral group process](2625-ai-sensemaking-group/ephemeral-group-process.md) · research on good group thinking, now its own project: [Thinking well together](2626-thinking-well-together.md) For the kick-off: [slides](2625-ai-sensemaking-group/deck/index.html), and [Taking on a question](2625-ai-sensemaking-group/taking-on-a-question.md), with a template for people looking into one.
+**Working papers:** planning brief (this page, first drafted 7 December) · [plan for the kick-off call](2625-ai-sensemaking-group/kickoff-2026-12-09.md) · [note on ephemeral group process](2625-ai-sensemaking-group/ephemeral-group-process.md) · research on good group thinking, now its own project: [Thinking well together](2626-thinking-well-together.md) For the kick-off: [slides](2625-ai-sensemaking-group/deck/index.html), and [Taking on a question](2625-ai-sensemaking-group/taking-on-a-question.md), with a template for people looking into one.
 
 ## Rigour without over-constraining
 
@@ -72,9 +100,26 @@ This is central to the project in two ways.
 
 After each session, ask two questions: **Where did we need more structure? Where did structure get in the way?** Keep the answers here.
 
-## What success looks like
+### What we've learned so far (22 December, after two sessions)
 
-**The group's goal: each of us can say "what is my p(doom), and the reasoning that backs it up".** Proposed by Akhil on 7 December; Rufus agrees. In full: **what is your estimate, as a rough probability, that AI kills all of humanity, on what timeline, and why?**
+**Where more structure would have helped**
+
+- **Say what the group is for in the invitation,** and ask people to join on that basis. We invited people to a topic, not to an aim.
+- **Settle the key words first.** "Doom" and "alignment" each meant several things, and some disagreements were about the word.
+- **Give breakout groups a definite task.** For example: which of these claims do you disagree with, and what's missing?
+- **Say what happens to suggestions.** When someone proposes a change to the tree, tell them whether it's in and why.
+- **Share the material after each session,** so people who missed it can follow.
+
+**Where structure got in the way**
+
+- **Too much presenting.** Keep talks to about 10 minutes, put anything longer in a deck to read, and use the time to talk.
+- **Straight into analysis.** We hadn't made room for how the question feels. From 23 December we start with that.
+
+**Still open: prepare a tree first, or start from a blank board?** Rufus would prepare one, let the group build its own, then compare the two. Akhil would start blank, gather everything people care about, then choose what this round covers.
+
+## Where the objective came from
+
+**The goal as first agreed: each of us can say "what is my p(doom), and the reasoning that backs it up".** Proposed by Akhil on 7 December; Rufus agrees. In full: **what is your estimate, as a rough probability, that AI kills all of humanity, on what timeline, and why?**
 
 Rufus's wider hopes (7 December):
 
@@ -107,7 +152,7 @@ Rufus's wider hopes (7 December):
 ## Open questions
 
 1. Final ground rules, length and rhythm: proposals are in the [kick-off plan](2625-ai-sensemaking-group/kickoff-2026-12-09.md).
-2. When is the seminar for the wider group?
+2. Do we still hold a seminar for the wider group, and when?
 3. Do we publish anything (essays, videos, recommendations), and for whom?
 
 ## Related
