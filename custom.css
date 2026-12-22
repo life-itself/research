@@ -426,6 +426,11 @@ html[data-tr-native] .tr-share-menu .tr-js-native { display: flex; }
 .nb-map figcaption { font: 500 13.5px var(--label); color: var(--ink-2); margin-top: 8px; }
 /* Navbar: wordmark, nine links and search must fit from 1024px. The social icons only show when there is room; the footer always has them. */
 @media (max-width: 1535px) { .site-navbar-social-links-container { display: none !important; } }
+@media (max-width: 1280px) {   /* search shrinks to its icon */
+  .site-navbar-search-container .search-button { width: 40px; min-width: 0; height: 40px; padding: 0; margin: 0; justify-content: center; }
+  .site-navbar-search-container .search-button > :not(svg) { display: none; }
+}
+@media (max-width: 420px) { .site-navbar-site-title::before { width: 225px; height: 21px; } }
 @media (min-width: 1024px) and (max-width: 1280px) {
   .site-navbar-inner { padding-inline: 24px !important; }
   .site-navbar-links-container { margin-left: 12px !important; }
