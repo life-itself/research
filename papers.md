@@ -41,6 +41,7 @@ The Seeds of Renaissance papers, each on its own page on the SoR site.
 - [[projects/environmental-data-sharing-incentives|Designing Incentive Mechanisms for Environmental Data Sharing]] 2022
 - [[projects/environmental-footprint-database-design|Environmental Footprint Database Design]] 2022
 - [Making Sense of Web3 and Crypto](https://web3.lifeitself.org/) 2022
+- [[projects/blind-spots|Blind Spots]] 2019
 
 ## Talks
 
