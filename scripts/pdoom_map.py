@@ -2,7 +2,8 @@
 """Draw the p(doom) map from its text.
 
 Source: projects/2625-ai-sensemaking-group/pdoom/claims.md
-Writes: pdoom/map.svg, and the ?v= on the picture in pdoom/index.md (so browsers fetch the new one).
+Writes: pdoom/map-<version>.svg, replacing the last one, and its name in pdoom/index.md.
+The version is in the file name because Flowershow lets browsers keep a file for hours and escapes "?v=".
 
 Usage: python3 scripts/pdoom_map.py   (from anywhere; standard library only)
 
@@ -170,12 +171,14 @@ def draw(top, cols):
 
 def main():
     svg = draw(*parse((DIR / "claims.md").read_text(encoding="utf8")))
-    (DIR / "map.svg").write_text(svg, encoding="utf8")
     v = hashlib.sha1(svg.encode()).hexdigest()[:8]
+    for old in DIR.glob("map-*.svg"):
+        old.unlink()
+    (DIR / f"map-{v}.svg").write_text(svg, encoding="utf8")
     page = DIR / "index.md"
     if page.exists():
         s = page.read_text(encoding="utf8")
-        page.write_text(re.sub(r"map\.svg(\?v=\w+)?", f"map.svg?v={v}", s), encoding="utf8")
+        page.write_text(re.sub(r"map-\w+\.svg", f"map-{v}.svg", s), encoding="utf8")
     print(re.search(r'viewBox="0 0 (\S+ \d+)"', svg).group(1), v)
 
 
